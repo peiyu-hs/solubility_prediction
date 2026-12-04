@@ -42,8 +42,8 @@ fifth.
        width="500">
 </p>
 
-The additive model collapses below 0.4 Tanimoto similarity to the training set —
-worse than predicting the training mean — while the non-linear model stays near
+The additive model collapses below 0.4 Tanimoto similarity to the training set,
+worse than predicting the training mean, while the non-linear model stays near
 0.9 RMSE across the whole range. Non-additivity matters most exactly where
 generalisation is hardest.
 
