@@ -1,0 +1,5 @@
+,RMSE,MAE,bias,R2,Spearman,within_0.5
+Ridge (96 group counts),1.516,1.171,-0.066,0.532,0.748,0.269
+XGBoost (2056 feat + logP),0.924,0.64,0.014,0.826,0.909,0.556
+"GNN, 5-model ensemble",0.936,0.638,-0.074,0.822,0.908,0.558
+"Transformer, 5-model ensemble",0.947,0.657,0.01,0.817,0.91,0.528
