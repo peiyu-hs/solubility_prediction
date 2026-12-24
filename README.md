@@ -1,6 +1,6 @@
-# Molecular Aqueous Solubility Prediction with Machine Learning and GNNs
+# Aqueous Solubility Prediction with Graph Neural Networks and Atom-Level Transformers
 
-**Status:** notebooks 01–04 complete; reliability analysis (notebook 05) in progress.
+**Status:** notebooks 01–06 complete; reliability analysis (notebook 07) in progress.
 
 Predicting aqueous solubility (logS) from molecular structure on the AqSolDB dataset,
 with an evaluation designed to avoid the usual leaks: a label-blind, structure-based
@@ -8,7 +8,8 @@ split, results reported separately for mixtures, and every comparison backed by 
 paired bootstrap or a multi-seed spread rather than a single run.
 
 The models are built from the ground up in PyTorch (no Chemprop, no torch-geometric):
-classical baselines, a message-passing GNN, and an atom-level transformer.
+classical baselines, a message-passing GNN, an atom-level transformer and a hybrid of
+the two.
 
 ## Results
 
@@ -23,9 +24,11 @@ well-defined target for any model.
 | Ridge | 96 group counts | 1.516 | 0.532 |
 | XGBoost | 2,056 incl. Crippen logP, TPSA | 0.924 | 0.826 |
 | GNN, single model (mean of 5 seeds) | molecular graph only | 0.976 ± 0.012 | 0.806 |
-| **GNN, 5-model ensemble** | molecular graph only | **0.936** | **0.822** |
-| Transformer, single model (mean of 5 seeds) | molecular graph only | 1.057 ± 0.031 | 0.772 |
-| Transformer, 5-model ensemble | molecular graph only | 0.947 | 0.817 |
+| GNN, 5-model ensemble | molecular graph only | 0.936 | 0.822 |
+| Transformer, single model (mean of 5 seeds) | molecular graph only | 1.063 ± 0.023 | 0.770 |
+| Transformer, 5-model ensemble | molecular graph only | 0.956 | 0.814 |
+| Hybrid, single model (mean of 5 seeds) | molecular graph only | 1.015 ± 0.014 | 0.790 |
+| Hybrid, 5-model ensemble | molecular graph only | 0.924 | 0.826 |
 
 Training on Apple MPS is not bit-for-bit reproducible. Across reruns the GNN ensemble
 moved between 0.915 and 0.936 RMSE, so differences between models smaller than that
@@ -43,10 +46,16 @@ split); the GNN receives none of that and learns from 6,635 training molecules.
 between comparisons and between reruns, and is smaller than run-to-run variation.
 
 **Attention did not beat message passing.** The transformer ensemble minus the GNN
-ensemble is +0.011 RMSE (95% CI [-0.027, +0.052]), again indistinguishable. The
-transformer is less stable: single models are about 0.08 RMSE worse and about 2.5
-times as variable across seeds, and shrinking the model did not help. Notebook 04
-documents the sweep.
+ensemble is +0.019 RMSE (95% CI [-0.014, +0.055]), again indistinguishable. The
+transformer is less stable: single models are about 0.09 RMSE worse and about twice as
+variable across seeds, and shrinking the model did not help. Notebook 04 documents the
+sweep.
+
+**Summing before attending helps single models, not clearly the ensemble.** In
+notebook 05, two message-passing layers in front of the transformer give a single-model
+RMSE of 1.015 ± 0.014 and a five-model ensemble of 0.924. The paired bootstrap gives
+-0.023 (95% CI [-0.059, +0.014]) against the transformer and -0.012 ([-0.047, +0.021])
+against the GNN. Both intervals include zero, so no improvement is claimed.
 
 **Non-additivity matters.** A linear group-contribution model (Ridge, R² 0.53) is far
 behind non-linear models on the same kind of information (R² 0.83). A per-group
@@ -74,17 +83,66 @@ identifiable even when predictions are good.
 ### Per-atom attribution
 
 The transformer's additive head is not a faithful per-atom attribution: attention mixes
-information across atoms, so for 1-butanol it gives the hydroxyl oxygen +1.10 where
-hiding the atom (occlusion) changes the prediction by +3.09. Occlusion is used instead.
+information across atoms, so for 1-butanol it gives the hydroxyl oxygen +0.72 where
+hiding the atom (occlusion) changes the prediction by +3.17. Occlusion is used instead.
 
 ![Alcohol series: dataset versus prediction, and hydroxyl occlusion](results/figures/alcohol_series.png)
 
 On the linear alcohol series the model captures the steady fall in solubility from
-butanol to octanol (about -0.59 per CH2 predicted, -0.65 in the data) and a positive,
-broadly stable hydroxyl contribution. It also shows two failures: predictions sit
-0.2–0.5 logS above the data for C4–C8, and below propanol the predicted trend runs the
-wrong way (methanol is underpredicted by 1.3). Occlusion values describe the model,
-not real chemistry.
+butanol to octanol (about -0.57 per CH2 predicted, -0.65 in the data) and a positive,
+broadly stable hydroxyl contribution. It also shows a failure below butanol, where the
+predicted trend runs the wrong way (methanol is underpredicted by 1.5). Errors for
+C4–C8 lie between -0.07 and +0.25 in the latest run; an earlier run sat 0.2–0.5 logS
+above the data, so such offsets depend on the training run. Occlusion values describe
+the model, not real chemistry.
+
+### Functional-group effects
+
+Notebook 06. Each group is removed from test molecules and the model's change in
+predicted logS is compared with the change observed in matched pairs, where the edited
+molecule is also in AqSolDB (6,680 pairs). Eight groups are editable: methyl,
+methylene, alcohol OH, phenol OH, carboxylic acid, primary amine, chlorine and nitro.
+`n` counts removals (up to three per molecule), not molecules. Three ways of removing a
+group are compared:
+
+- **atoms one by one**: hide each atom of the group in turn (padding mask) and sum the effects
+- **group hidden**: hide all atoms of the group at once (padding mask)
+- **group to H**: replace the group by hydrogen and predict the edited molecule
+
+For a one-atom group the first two are identical.
+
+![Predicted effect of each group](results/figures/group_effects_distribution.png)
+
+**Atoms versus the whole group.** Test RMSE of the predicted effect, subset A (the
+original molecule is in the test set). Lower is better.
+
+| Group | n | Atoms one by one | Group hidden | Group to H |
+|---|---:|---:|---:|---:|
+| alcohol OH | 99 | 0.97 | 0.97 | 0.86 |
+| carboxylic acid | 123 | 1.23 | 1.12 | 0.80 |
+| chlorine | 151 | 0.78 | 0.78 | 0.47 |
+| methyl | 545 | 0.81 | 0.81 | 0.58 |
+| methylene | 491 | 0.70 | 0.70 | 0.69 |
+| nitro | 67 | 1.08 | 1.14 | 0.81 |
+| phenol OH | 69 | 0.77 | 0.77 | 0.63 |
+| primary amine | 29 | 1.11 | 1.11 | 1.03 |
+
+![RMSE of the three removal methods](results/figures/group_effects_rmse.png)
+
+Replacing the group by hydrogen has the lowest RMSE in every group in subset A. Hiding
+the whole group instead of its atoms one by one helps only for the carboxylic acid
+(1.23 to 1.12) and is mixed for nitro. In subset B, where the edited molecule is also
+absent from the training set, the advantage of group-to-H disappears for alcohol OH,
+methylene and primary amine, so it should not be read as a general rule.
+
+![Model against data, typical effect](results/figures/group_effects_real_vs_model.png)
+
+![Effect against molecule size](results/figures/group_effects_by_size.png)
+
+The effect of a group depends on molecule size: removing an alcohol OH changes the
+observed logS by about +1.7 for molecules of 7–10 heavy atoms and about +0.55 above
+25 heavy atoms, and methyl and methylene effects shrink with size too. The values
+describe the model's behaviour; they are not measured group contributions.
 
 ### Reliability
 
@@ -93,8 +151,8 @@ not real chemistry.
   RMSE), but the rank correlation with absolute error is only 0.19, and the mean spread
   (0.24) understates the mean absolute error (about 0.64) by a factor near 2.7. It
   needs recalibration before it can be shown as an interval.
-- **Error grows with molecule size**: for the transformer ensemble, RMSE is 0.66–0.68
-  up to 10 heavy atoms and 1.44 above 40.
+- **Error grows with molecule size**: for the transformer ensemble, RMSE is 0.66–0.72
+  up to 10 heavy atoms and 1.42 above 40.
 - **Mixtures** are the dominant failure mode. The GNN reaches an RMSE of roughly 4–5 on
   the 32 mixtures (it varies between runs) against 1.76 for XGBoost, because sum pooling
   scales with atom count and extrapolates, while trees degrade gracefully.
@@ -120,7 +178,11 @@ Message-passing GNN, deep ensemble            (03)
    ↓
 Atom-level transformer, occlusion attribution (04)
    ↓
-Calibration, applicability domain, ionisation (05, in progress)
+Hybrid: message passing + transformer         (05)
+   ↓
+Functional-group effects                      (06)
+   ↓
+Calibration, applicability domain, ionisation (07, in progress)
 ```
 
 ## Notebooks
@@ -131,6 +193,8 @@ Calibration, applicability domain, ionisation (05, in progress)
 | `02_split_and_baseline.ipynb` | Murcko-scaffold group split with structure-only regrouping, overlap and similarity checks, mean / Ridge / XGBoost baselines |
 | `03_gnn.ipynb` | Hand-written message-passing GNN, descriptors ablation, five-seed spread, deep ensemble, uncertainty check; saves the ensemble weights |
 | `04_transformer.ipynb` | Graph-biased atom transformer, size sweep, paired bootstrap against the GNN, occlusion attribution, alcohol-series check |
+| `05_hybrid_transformer.ipynb` | Two summing message-passing layers in front of the transformer; five seeds, ensemble, paired bootstrap against notebooks 03 and 04 |
+| `06_functional_groups.ipynb` | Removal of eight functional groups from test molecules; three removal methods compared against matched pairs in AqSolDB |
 
 ## Reproducing
 
@@ -145,7 +209,8 @@ through Therapeutics Data Commons on first run and stored under `data/raw/`, whi
 not tracked.
 
 Run the notebooks in order, from the `notebooks/` folder, with Restart and Run All:
-`01`, `02`, `03`, `04`. Notebook 02 writes the frozen split to
+`01`, `02`, `03`, `04` and `05`. Notebook 06 documents the functional-group analysis and its
+saved outputs; it cannot be re-run from the top (see its Limitation section). Notebook 02 writes the frozen split to
 `data/processed/split_stratified.csv`; notebook 03 writes
 `results/tables/gnn_ensemble_test.csv` and the model weights to `models/`
 (git-ignored); notebook 04 reads that CSV. On an Apple-silicon laptop (MPS) 03 takes
@@ -159,15 +224,20 @@ roughly 10–15 minutes and 04 roughly 25–30 minutes. The code falls back to C
 │   ├── 01_data_exploration.ipynb
 │   ├── 02_split_and_baseline.ipynb
 │   ├── 03_gnn.ipynb
-│   └── 04_transformer.ipynb
+│   ├── 04_transformer.ipynb
+│   ├── 05_hybrid_transformer.ipynb
+│   └── 06_functional_groups.ipynb
 ├── src/
-│   └── evaluate.py
+│   ├── evaluate.py
+│   └── predict.py
 ├── data/
 │   └── processed/            # frozen split; raw and interim data are not tracked
 ├── results/
 │   ├── figures/
 │   └── tables/
 ├── models/                   # trained weights, not tracked
+├── LICENSE
+├── DATA_LICENSE.txt
 ├── requirements.txt
 └── README.md
 ```
@@ -182,13 +252,11 @@ chemical limits of structure-based prediction.
 
 ## Next steps
 
-- Notebook 05: recalibrate the ensemble spread, define an applicability domain from
+- Notebook 07: recalibrate the ensemble spread, define an applicability domain from
   similarity to the training set, and flag ionisable compounds, each with stratified
   error.
 - External validation on compounds outside AqSolDB (ChEMBL solubility assays), after
   removing overlap by InChIKey and reporting by applicability-domain bin.
-- Functional-group contributions by occluding whole groups, with the GNN ensemble as the
-  main model and the transformer as a cross-check.
 - Wrap the prediction, applicability-domain and attribution functions behind a small
   app.
 
@@ -201,6 +269,9 @@ Therapeutics Data Commons
 
 This project uses the **AqSolDB (Aqueous Solubility Database)** dataset.
 **Source:** [AqSolDB: A Curated Aqueous Solubility Dataset](https://www.kaggle.com/datasets/sorkun/aqsoldb-a-curated-aqueous-solubility-dataset)
+
+AqSolDB is distributed under the MIT License (Copyright (c) 2019 Murat Cihan Sorkun);
+see `DATA_LICENSE.txt`.
 
 - Sorkun, M. C., Khetan, A., Er, S. **AqSolDB, a curated reference set of aqueous
   solubility and 2D descriptors for a diverse set of compounds.** *Scientific Data* 6,

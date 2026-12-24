@@ -1,0 +1,1897 @@
+Drug_ID,Drug,Y,n_fragments,pred_hybrid_ens,pred_hybrid_sd
+"N,N,N-trimethyloctadecan-1-aminium bromide",CCCCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-],-3.6161271205000003,2,-3.4635894,0.4928993
+Benzo[cd]indol-2(1H)-one,O=C1Nc2cccc3cccc1c23,-3.2547670983,1,-3.7325928,0.23159325
+4-(dimethylamino)benzaldehyde,CN(C)c1ccc(C=O)cc1,-2.2827688499,1,-1.6427994,0.09312792
+2-methyl-1-phenylpropan-2-yl acetate,CC(=O)OC(C)(C)Cc1ccccc1,-2.3946499685,1,-2.9393954,0.35862854
+"2,3-dimethylphenol; 2,4-dimethylphenol; 2,5-dimethylphenol; 2,6-dimethylphenol; 3,4-dimethylphenol; 3,5-dimethylphenol",Cc1cc(C)cc(O)c1.Cc1ccc(C)c(O)c1.Cc1ccc(O)c(C)c1.Cc1ccc(O)cc1C.Cc1cccc(C)c1O.Cc1cccc(O)c1C,-1.9803097957,6,-4.3914986,1.9462765
+2-methylheptyl 3-sulfanylpropanoate,CC(C)CCCCCOC(=O)CCS,-4.4543816995,1,-4.6929617,0.3348867
+3-[2-(ethylamino)-1-hydroxyethyl]phenol,CCNCC(O)c1cccc(O)c1,-3.4541026398000003,1,-0.8481024,0.16695882
+dodecyl 2-hydroxypropanoate,CCCCCCCCCCCCOC(=O)C(C)O,-4.6341446203,1,-4.7014437,0.5063951
+benzyl-tributylazanium; 4-hydroxynaphthalene-1-sulfonate,CCCC[N+](CCCC)(CCCC)Cc1ccccc1.O=S(=O)([O-])c1ccc(O)c2ccccc12,-2.6418192727000003,2,-1.5712343,0.4918207
+"carboxymethyldimethyl-3-[[(3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctyl)sulphonyl]amino]propylammonium hydroxide",C[N+](C)(CCCNS(=O)(=O)CCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F)CC(=O)[O-],-4.0571851475,1,-2.575992,0.9394674
+"4-(4,6-dimethylheptan-2-yl)phenol; 4-(5,6-dimethylheptan-2-yl)phenol; 4-(5,6-dimethylheptyl)phenol; 4-(7-methyloctyl)phenol",CC(C)CCCCCCc1ccc(O)cc1,-4.587250024599999,1,-4.6681914,0.24014997
+"ethenyl 2,2-dimethyloctanoate",C=COC(=O)CCCCCC(C)(C)C,-4.581332510899999,1,-5.2867727,0.33305845
+"N,N'-bis(3-phenylprop-2-en-1-ylidene)hexane-1,6-diamine",C(/C=C/c1ccccc1)=NCCCCCCN=C/C=C/c1ccccc1,-3.8937390711,1,-4.220922,0.34412
+"tetrasodium 7-[(E)-2-[2-(carbamoylamino)-4-{[4-chloro-6-({3-[2-(sulfonatooxy)ethanesulfonyl]phenyl}amino)-1,3,5-triazin-2-yl]amino}phenyl]diazen-1-yl]naphthalene-1,3,6-trisulfonate",NC(=O)Nc1cc(Nc2nc(Cl)nc(Nc3cccc(S(=O)(=O)CCOS(=O)(=O)[O-])c3)n2)ccc1N=Nc1cc2c(S(=O)(=O)[O-])cc(S(=O)(=O)[O-])cc2cc1S(=O)(=O)[O-].[Na+].[Na+].[Na+].[Na+],-0.4261364852,5,-0.68309677,0.69305235
+"disodium 7-{[4-chloro-6-(dodecylamino)-1,3,5-triazin-2-yl]amino}-4-hydroxy-3-(2-{4-[2-(4-sulfonatophenyl)diazen-1-yl]phenyl}diazen-1-yl)naphthalene-2-sulfonate",CCCCCCCCCCCCNc1nc(Cl)nc(Nc2ccc3c(O)c(N=Nc4ccc(N=Nc5ccc(S(=O)(=O)[O-])cc5)cc4)c(S(=O)(=O)[O-])cc3c2)n1.[Na+].[Na+],-3.3589112119999998,3,-1.9064821,0.82156247
+S-ethyl dipropylthiocarbamate,CCCN(CCC)C(=O)SCC,-2.7031744039,1,-2.1248977,0.27531025
+"6H-dibenzo[c,e][1,2]oxaphosphinine 6-oxide",O=[p+]1oc2ccccc2c2ccccc21,-1.7796231349,1,-4.06129,0.4366668
+methyl 4-tert-butylbenzoate,COC(=O)c1ccc(C(C)(C)C)cc1,-3.7398163758,1,-4.3599024,0.5294338
+"3-[(3-sulfanylpropanoyl)oxy]-2,2-bis({[(3-sulfanylpropanoyl)oxy]methyl})propyl 3-sulfanylpropanoate",O=C(CCS)OCC(COC(=O)CCS)(COC(=O)CCS)COC(=O)CCS,-5.1231687481,1,-4.667762,0.42161313
+2-propylpentanoic acid,CCCC(CCC)C(=O)O,-1.8579774272,1,-1.6511933,0.2429145
+vinyl 2-ethylhexanoate,C=COC(=O)C(CC)CCCC,-4.1519109764,1,-3.6976905,0.20817868
+(3-isocyanatopropyl)trimethoxysilane,CO[Si](CCCN=C=O)(OC)OC,-3.2569810012000002,1,-1.7408247,0.6561936
+"1,2-dibutyl benzene-1,2-dicarboxylate",CCCCOC(=O)c1ccccc1C(=O)OCCCC,-4.3876832538,1,-4.6327796,0.46914512
+3-methylbutyl (2E)-3-(4-methoxyphenyl)prop-2-enoate,COc1ccc(/C=C/C(=O)OCCC(C)C)cc1,-5.4919252104,1,-4.255676,0.42141888
+"1,4-dibutyl benzene-1,4-dicarboxylate",CCCCOC(=O)c1ccc(C(=O)OCCCC)cc1,-6.40319542,1,-4.9229517,0.34178236
+"2-(2,6-dimethylphenoxy)acetic acid",Cc1cccc(C)c1OCC(=O)O,-2.2566445306,1,-1.9668967,0.19236214
+"6,10-dimethylundeca-3,5,9-trien-2-one",CC(=O)/C=C/C=C(\C)CCC=C(C)C,-3.2972120668000002,1,-3.7528,0.5193254
+5-methyl-5-phenylhexan-3-one,Cc1ccc(S(=O)(=O)/C(C#N)=C/N2CC(=O)NC2=S)cc1,-3.5292992951,1,-4.1289144,0.454322
+1-chloro-2-methyl-3-nitrobenzene,Cc1c(Cl)cccc1[N+](=O)[O-],-3.2706864295,1,-3.2981439,0.23740968
+1-chlorohexane,CCCCCCCl,-3.1223887331999998,1,-3.7337372,0.23233218
+"2-(prop-1-en-1-yl)-2,3,3-tripropylbutanedioic acid",C/C=C/C(CCC)(C(=O)O)C(CCC)(CCC)C(=O)O,-3.4953596006,1,-2.9182112,0.5266891
+2-ethylhexyl prop-2-enoate,C=CC(=O)OCC(CC)CCCC,-4.2832046138,1,-4.1458297,0.2842977
+ethanethiol,CCS,-0.8459165595999999,1,-0.835266,0.26005915
+3-[4-(propan-2-yl)phenyl]propanal,CC(C)c1ccc(CCC=O)cc1,-3.3026567858999996,1,-3.4701724,0.2733542
+sodium hydrogen (2S)-2-dodecanamidopentanedioate,CCCCCCCCCCCC(=O)N[C@@H](CCC(=O)O)C(=O)[O-].[Na+],-3.6091104804,2,-1.1896484,0.44745165
+pentyl propanoate,CCCCCOC(=O)CC,-2.2505224040000003,1,-2.4757771,0.23017904
+"1,4-dimethoxybenzene",COc1ccc(OC)cc1,-2.2455315279,1,-1.9804018,0.34150928
+"1,4-bis(oxiran-2-ylmethyl) benzene-1,4-dicarboxylate",O=C(OCC1CO1)c1ccc(C(=O)OCC2CO2)cc1,-3.5579600556,1,-2.4901946,0.4206274
+"Alcohols, C9-11-iso-, C10-rich",CC(C)CCCCCCCO,-3.3243784972,1,-3.5788314,0.30798241
+"2,6-dimethylheptan-2-ol",CC(C)CCCC(C)(C)O,-2.2869836341,1,-1.5445902,0.31934497
+triethylamine,CCN(CC)CC,-0.1376829835,1,-0.1515133,0.24268417
+"hexasodium 4-amino-3-[2-(5-{[4-chloro-6-({3-[2-(sulfonatooxy)ethanesulfonyl]phenyl}amino)-1,3,5-triazin-2-yl]amino}-2-sulfonatophenyl)diazen-1-yl]-6-[2-(1,5-disulfonatonaphthalen-2-yl)diazen-1-yl]-5-hydroxynaphthalene-2,7-disulfonate",Nc1c(N=Nc2cc(Nc3nc(Cl)nc(Nc4cccc(S(=O)(=O)CCOS(=O)(=O)[O-])c4)n3)ccc2S(=O)(=O)[O-])c(S(=O)(=O)[O-])cc2cc(S(=O)(=O)[O-])c(N=Nc3ccc4c(S(=O)(=O)[O-])cccc4c3S(=O)(=O)[O-])c(O)c12.[Na+].[Na+].[Na+].[Na+].[Na+].[Na+],-1.277021164,7,-0.54504085,0.9410357
+2-methoxy-4-[(1E)-prop-1-en-1-yl]phenol,C/C=C/c1ccc(O)c(OC)c1,-2.3647374971,1,-2.4927227,0.21929525
+2-phenylethyl 2-hydroxybenzoate,O=C(OCCc1ccccc1)c1ccccc1O,-4.4891053349000005,1,-4.250038,0.088015206
+2-cyclohexylidene-2-phenylacetonitrile,N#CC(=C1CCCCC1)c1ccccc1,-4.4200239973,1,-4.541357,0.45941618
+4-nonylphenol,CCCCCCCCCc1ccc(O)cc1,-4.4980268403,1,-4.5272603,0.385291
+tris(2-butoxyethyl) phosphate,CCCCOCCOP(=O)(OCCOCCCC)OCCOCCCC,-2.7785623319,1,-2.2153373,0.79230094
+3-(4-isopropylphenyl)-2-methylpropanal,CC(C)c1ccc(C(C)CC=O)cc1,-3.4598629013999997,1,-4.079249,0.11801666
+"3,7-dimethylnona-1,6-dien-3-ol",C=CC(C)(O)CC/C=C(\C)CC,-2.4091286640000003,1,-2.1822605,0.27605945
+"1,2-diethoxybenzene",CCOc1ccccc1OCC,-2.41045076,1,-2.574318,0.4099013
+"2-methylbuta-1,3-diene",C=CC(=C)C,-2.0257332356999997,1,-2.2415137,0.39350587
+"(Z)-N-(3-aminopropyl)-N'-[3-(9-octadecenylamino)propyl]propane-1,3-diamine",CCCCCCCC/C=C/CCCCCCCCNCCCNCCCNCCCN,-3.8360757576999998,1,-3.5607579,0.59933025
+"3,7-dimethyloctan-1-ol",CC(C)CCCC(C)CCO,-3.3932597866000003,1,-3.1492565,0.2548631
+(3E)-4-methyldec-3-en-5-ol,CC/C=C(\C)C(O)CCCCC,-3.4318638977,1,-2.7825756,0.19171995
+"benzene-1,2-dicarboxylic acid",O=C(O)c1ccccc1C(=O)O,-1.4245732761,1,-1.735829,0.21314895
+"hydrogen peroxide - 1,2-diisopropylbenzene (1:1)",CC(C)c1ccccc1C(C)C.OO,-2.4977135853,2,-2.8719697,0.4714302
+"2,6-dimethylphenol",Cc1cccc(C)c1O,-1.292396158,1,-0.9872879,0.23725776
+1-phenylpropan-1-ol,CCC(O)c1ccccc1,-2.3403675905,1,-1.5040805,0.26752803
+(4-methoxyphenyl)methyl acetate,COc1ccc(COC(C)=O)cc1,-2.4740066421,1,-2.2202816,0.6060865
+"6-phenyl-1,3,5-triazine-2,4-diamine",Nc1nc(N)nc(-c2ccccc2)n1,-2.4941685135,1,-2.1009662,0.28889388
+"1,4-dibromo-2-ethenylbenzene",C=Cc1cc(Br)ccc1Br,-4.5787304077,1,-4.302477,0.2537057
+nonyl acetate,CCCCCCCCCOC(C)=O,-4.4708606495,1,-4.642225,0.25797322
+"1,3-xylene; 1,4-diethylcyclohexane; 8,15-diethylhexacosane; anthracene; naphthalene; tetradecahydroanthracene; triacontane",C1CCC2CC3CCCCC3CC2C1.CCC1CCC(CC)CC1.CCCCCCCCCCCC(CC)CCCCCCC(CC)CCCCCCC.CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC.Cc1cccc(C)c1.c1ccc2cc3ccccc3cc2c1.c1ccc2ccccc2c1,-5.4050532611,7,-13.054283,3.9935532
+anthracene; benzene; ethylbenzene; naphthalene; tetradecane,CCCCCCCCCCCCCC.CCc1ccccc1.c1ccc2cc3ccccc3cc2c1.c1ccc2ccccc2c1.c1ccccc1,-5.0416978328,5,-6.32294,2.4192822
+hex-3-en-1-yl hex-3-enoate,CC/C=C\CCOC(=O)C/C=C\CC,-4.5097094839,1,-3.690065,0.33799586
+ethyl benzoate,CCOC(=O)c1ccccc1,-2.3999022404,1,-2.1539657,0.14924487
+"2,4,4,7-tetramethyloct-6-en-3-one",CC(C)=CCC(C)(C)C(=O)C(C)C,-3.4892158636,1,-3.1339836,0.53787404
+"Phenol, styrenated",C=Cc1ccc(O)c(C=C)c1,-3.3940626837,1,-2.3602366,0.27619532
+4-ethoxybenzoic acid,CCOc1ccc(C(=O)O)cc1,-2.4548997462,1,-2.1828244,0.21125014
+"2,6-dichloro-4-(trifluoromethyl)aniline",Nc1c(Cl)cc(C(F)(F)F)cc1Cl,-3.591642752,1,-3.169289,0.28763038
+"(2-methyl-1-oxo-1-prop-2-enoxypropan-2-yl) 2-chloro-5-[3-methyl-2,6-dioxo-4-(trifluoromethyl)pyrimidin-1-yl]benzoate",C=CCOC(=O)C(C)(C)OC(=O)c1cc(-n2c(=O)cc(C(F)(F)F)n(C)c2=O)ccc1Cl,-4.676528089,1,-5.385241,0.5063146
+phosphoric acid; urea,NC(N)=O.O=P(O)(O)O,0.5376020021,2,-1.6750091,0.27509314
+"2-hexadecan-2-yl-4,6-dimethylphenol",CCCCCCCCCCCCCCC(C)c1cc(C)cc(C)c1O,-7.3357073226999985,1,-6.897151,0.79167515
+hexafluoroethane,FC(F)(F)C(F)(F)F,-2.4239072122,1,-2.9957716,0.16169398
+"3,5-dimethylphenol",Cc1cc(C)cc(O)c1,-1.3879839049,1,-1.0980237,0.27019107
+"2,2-bis[(prop-2-enoyloxy)methyl]butyl prop-2-enoate",C=CC(=O)OCC(CC)(COC(=O)C=C)COC(=O)C=C,-2.772789495,1,-3.2833812,0.44331175
+"4-allyl-1,2-dimethoxybenzene",C=CCc1ccc(OC)c(OC)c1,-2.5520132395,1,-2.5379512,0.25667375
+2-[(2-hydroxyethyl)[(9E)-octadec-9-en-1-yl]amino]ethan-1-ol,CCCCCCCC/C=C/CCCCCCCCN(CCO)CCO,-4.7801182897,1,-4.06612,0.1904482
+"tributyl benzene-1,2,4-tricarboxylate",CCCCOC(=O)c1ccc(C(=O)OCCCC)c(C(=O)OCCCC)c1,-4.807173711,1,-5.6096945,0.6291625
+undecan-1-ol,CCCCCCCCCCCO,-4.4804406676,1,-3.832737,0.4039321
+(3Z)-hex-3-en-1-yl 2-hydroxybenzoate,CC/C=C/CCOC(=O)c1ccccc1O,-4.6439814041,1,-3.9906647,0.44910437
+"N,N,N-trimethyloctadecan-1-aminium chloride",CCCCCCCCCCCCCCCCCC[N+](C)(C)C.[Cl-],-3.8514567881,2,-3.746484,0.41590688
+2-oxo-N-{6-[(2-oxoazepane-1-carbonyl)amino]hexyl}azepane-1-carboxamide,O=C1CCCCCN1C(=O)NCCCCCCNC(=O)N1CCCCCC1=O,-3.9064006561,1,-4.1013746,0.5356438
+benzylhydrazine dihydrochloride,NNCc1ccccc1.[Cl-].[Cl-].[H+].[H+],-1.6467890106,5,-0.16983171,0.6699141
+2-ethoxy-3-[[4-[2-(2H-tetrazol-5-yl)phenyl]phenyl]methyl]benzimidazole-4-carboxylic acid,CCOc1nc2cccc(C(=O)O)c2n1Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1,-6.4977813968,1,-4.5795903,0.49362522
+"4-aminobenzene-1,3-disulfonic acid",Nc1ccc(S(=O)(=O)O)cc1S(=O)(=O)O,-1.7700930025,1,-0.90368956,0.34222212
+hexan-1-ol,CCCCCCO,-1.382910122,1,-1.2681066,0.36033708
+"(2E,6E)-3,7-dimethylnona-2,6-dienenitrile",CC/C(C)=C/CC/C(C)=C/C#N,-3.5896411422,1,-3.2473278,0.56306934
+sodium 2-amino-5-nitrobenzenesulfonate,Nc1ccc([N+](=O)[O-])cc1S(=O)(=O)[O-].[Na+],-1.7677385178999998,2,-0.87724316,0.21542989
+"1,2-dimethyl benzene-1,2-dicarboxylate",COC(=O)c1ccccc1C(=O)OC,-1.6861579246,1,-2.217243,0.41170934
+pentyl pentanoate,CCCCCOC(=O)CCCC,-3.6244813037,1,-3.4087167,0.21926552
+"3-methyl-1-({3-[(3-methyl-2,5-dioxo-2,5-dihydro-1H-pyrrol-1-yl)methyl]phenyl}methyl)-2,5-dihydro-1H-pyrrole-2,5-dione",CC1=CC(=O)N(Cc2cccc(CN3C(=O)C=C(C)C3=O)c2)C1=O,-3.9003349932,1,-3.6318798,0.49833235
+8-ethylundecan-1-amine,CCCC(CC)CCCCCCCN,-3.6976259568,1,-2.9099114,0.3301451
+dodecanoic acid,CCCCCCCCCCCC(=O)O,-4.6195835711,1,-4.4463644,0.15333235
+"1,1,3,3-tetrabutylurea",CCCCN(CCCC)C(=O)N(CCCC)CCCC,-4.8205954965,1,-3.648767,0.39444482
+"6-amino-2-(2,4-dimethylphenyl)-1H-benzo[de]isoquinoline-1,3(2H)-dione",Cc1ccc(N2C(=O)c3cccc4c(N)ccc(c34)C2=O)c(C)c1,-4.8916555333,1,-6.443082,0.38539183
+"(4-tert-butyl-2,6-dimethylphenyl)acetonitrile",Cc1cc(C(C)(C)C)cc(C)c1CC#N,-4.7018118294999995,1,-4.134067,0.36887124
+"3,9-bis[2,4-bis(2-phenylpropan-2-yl)phenoxy]-2,4,8,10-tetraoxa-3,9-diphosphaspiro[5.5]undecane",CC(C)(c1ccccc1)c1ccc(O[P@]2OCC3(CO[P@@](Oc4ccc(C(C)(C)c5ccccc5)cc4C(C)(C)c4ccccc4)OC3)CO2)c(C(C)(C)c2ccccc2)c1,-7.2319734263,1,-10.769702,1.5473953
+"1,2-benzisothiazol-3(2H)-one 1,1-dioxide",O=C1NS(=O)(=O)c2ccccc21,-1.6718324141,1,-2.1722274,0.35417718
+sodium 4-amino-3-methylbenzene-1-sulfonate,Cc1cc(S(=O)(=O)[O-])ccc1N.[Na+],-1.7295012251,2,-0.9045471,0.27468303
+"3,7-dimethyloctanenitrile",CC(C)CCCC(C)CC#N,-3.5877591379,1,-3.289561,0.59042585
+"6,10-dimethylundeca-5,9-dien-2-one",CC(=O)CC/C=C(\C)CCC=C(C)C,-3.6974484249,1,-3.699551,0.3191195
+prop-2-en-1-yl hexanoate,C=CCOC(=O)CCCCC,-2.6105517594,1,-2.874122,0.14136916
+tri(propan-2-yl)silyl prop-2-enoate,C=CC(=O)O[Si](C(C)C)(C(C)C)C(C)C,-4.9437379631,1,-4.5084057,0.3761943
+trifluoroacetamide,NC(=O)C(F)(F)F,-1.4850227408,1,0.22161126,0.16485892
+4-methanesulfonyl-1-methyl-2-nitrobenzene,Cc1ccc(S(C)(=O)=O)cc1[N+](=O)[O-],-2.7647010816,1,-2.1623504,0.36258405
+decan-1-ol,CCCCCCCCCCO,-3.6312380364999997,1,-3.4367871,0.3400703
+dimethyl 2-nitroterephthalate,COC(=O)c1ccc(C(=O)OC)c([N+](=O)[O-])c1,-2.8359048818,1,-3.3810334,0.35539615
+6-(prop-2-enoyloxy)hexyl prop-2-enoate,C=CC(=O)OCCCCCCOC(=O)C=C,-2.8193366955,1,-3.0897202,0.37779817
+"N,N,N-trimethylanilinium chloride",C[N+](C)(C)c1ccccc1.[Cl-],0.28774729649999997,2,-0.16285196,0.39952272
+"1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane 2-(4-methylcyclohex-3-en-1-yl)propan-2-yl acetate",CC(=O)OC(C)(C)C1CC=C(C)CC1.CC12CCC(CC1)C(C)(C)O2,-3.0213590642000003,2,-4.393903,0.4270999
+3-methyl-4-phenylbutan-2-ol,CC(O)C(C)Cc1ccccc1,-1.6969729899000001,1,-2.1368876,0.20562477
+"2,4-di-tert-butylphenol",CC(C)(C)c1ccc(O)c(C(C)(C)C)c1,-3.7960463333999996,1,-4.3749804,0.27589476
+2-chloro-2-methylbutane,CCC(C)(C)Cl,-2.5105450102,1,-2.7136319,0.1818586
+tert-butyl benzenecarboperoxoate,CC(C)(C)OOC(=O)c1ccccc1,-2.7764329492,1,-3.5066497,0.31039014
+"3,7-dimethyloctan-3-ol",CCC(C)(O)CCCC(C)C,-2.6942897822000003,1,-1.7710712,0.26073417
+bromo(trifluoro)methane,FC(F)(F)Br,-2.6677709687999998,1,-2.1617594,0.17236035
+2-({[6-(oxiran-2-ylmethoxy)naphthalen-1-yl]oxy}methyl)oxirane,c1cc(OCC2CO2)c2ccc(OCC3CO3)cc2c1,-3.9191737976,1,-3.8073869,0.5120926
+2-[(E)-2-(1-cyano-1-methylethyl)diazen-1-yl]-2-methylpropanenitrile,CC(C)(C#N)N=NC(C)(C)C#N,-2.7132509977,1,-1.3256645,0.40835994
+2-aminobenzenesulfonic acid,Nc1ccccc1S(=O)(=O)O,-1.7471686412,1,-1.1691403,0.24381304
+4-acetamidobenzene-1-sulfonyl chloride,CC(=O)Nc1ccc(S(=O)(=O)Cl)cc1,-2.8772524161,1,-2.5494742,0.28388909
+"1,4-dimethyl benzene-1,4-dicarboxylate",COC(=O)c1ccc(C(=O)OC)cc1,-3.7968562219999997,1,-2.9775765,0.42901114
+"4,7-dimethyloct-6-en-3-one",CCC(=O)C(C)CC=C(C)C,-2.7010952437,1,-2.5056186,0.5709468
+"2-amino-3,5-dimethylbenzene-1-sulfonic acid",Cc1cc(C)c(N)c(S(=O)(=O)O)c1,-1.8195435038999999,1,-1.9663696,0.54677355
+"2,2,2-trichloroacetaldehyde",O=CC(Cl)(Cl)Cl,-0.691340871,1,-0.60824895,0.42151603
+2-methylbutan-1-ol,CCC(C)CO,-0.46810106189999995,1,-0.7765774,0.18795735
+"tetrasodium (6Z)-4-acetamido-5-oxo-6-(2-{7-sulfonato-4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]naphthalen-1-yl}hydrazin-1-ylidene)-5,6-dihydronaphthalene-1,7-disulfonate",CC(=O)Nc1ccc(S(=O)(=O)[O-])c2c1C(=O)/C(=N\Nc1ccc(N=Nc3ccc(S(=O)(=O)[O-])cc3)c3ccc(S(=O)(=O)[O-])cc13)C(S(=O)(=O)[O-])=C2.[Na+].[Na+].[Na+].[Na+],-1.4612448391,5,-0.89505494,0.414195
+"2,4-dihydro-1H-3,1-benzoxazine-2,4-dione",O=c1[nH]c2ccccc2c(=O)o1,-2.7354179060000003,1,-2.2990594,0.2186276
+6-methylhept-1-ene,C=CCCCC(C)C,-4.4589901769999996,1,-4.1924105,0.2717501
+"4,6-di(phenyl)-5H-1,3,5-triazin-2-one",O=c1nc(-c2ccccc2)[nH]c(-c2ccccc2)n1,-5.4935852535,1,-4.891013,0.54458773
+2-ethylhexyl 2-methylprop-2-enoate,C=C(C)C(=O)OCC(CC)CCCC,-4.8059741607,1,-4.6573753,0.19315211
+"Alcohols, C12-13",C.CCCCCCCCCCCCO,-4.8148101896,2,-4.117707,0.495961
+10-(prop-2-enoyloxy)decyl prop-2-enoate,C=CC(=O)OCCCCCCCCCCOC(=O)C=C,-4.9608754545,1,-4.6443634,0.25937083
+methyl 3-phenylacrylate,COC(=O)/C=C/c1ccccc1,-2.7343475301,1,-2.824749,0.2769911
+"3-[2,2-dimethyl-3-(3-prop-2-enoyloxypropoxy)propoxy]propyl prop-2-enoate",C=CC(=O)OCCCOCC(C)(C)COCCCOC(=O)C=C,-3.0495421403,1,-3.5730724,0.24531038
+2-benzylheptan-1-ol,CCCCCC(CO)Cc1ccccc1,-3.8432685623,1,-3.0597334,0.39845192
+decanal,CCCCCCCCCC=O,-3.7255255026,1,-4.18842,0.1693594
+"N-(4-chloro-2,5-dimethoxyphenyl)-3-oxobutanamide",COc1cc(NC(=O)CC(C)=O)c(OC)cc1Cl,-2.9792447783999996,1,-3.1492705,0.16284905
+"[2-[2-oxo-5-(2,4,4-trimethylpentan-2-yl)-3H-1-benzofuran-3-yl]-4-(2,4,4-trimethylpentan-2-yl)phenyl] acetate",CC(=O)Oc1ccc(C(C)(C)CC(C)(C)C)cc1C1C(=O)Oc2ccc(C(C)(C)CC(C)(C)C)cc21,-6.6925825623,1,-7.6248183,1.1900761
+"N,N-dimethyldodecanamide",CCCCCCCCCCCC(=O)N(C)C,-3.9093070505000003,1,-4.2887754,0.4716723
+"N,N-dimethyltetradecan-1-amine",CCCCCCCCCCCCCCN(C)C,-3.9356925607999997,1,-5.013588,0.26144636
+1-chloro-3-nitrobenzene,O=[N+]([O-])c1cccc(Cl)c1,-2.7612722995,1,-2.7661724,0.18598624
+"disodium 4-amino-6-{2-[4-({4-[2-(2,4-diaminophenyl)diazen-1-yl]phenyl}sulfamoyl)phenyl]diazen-1-yl}-5-hydroxy-3-[2-(4-nitrophenyl)diazen-1-yl]naphthalene-2,7-disulfonate",Nc1ccc(N=Nc2ccc(NS(=O)(=O)c3ccc(N=Nc4c(S(=O)(=O)[O-])cc5cc(S(=O)(=O)[O-])c(N=Nc6ccc([N+](=O)[O-])cc6)c(N)c5c4O)cc3)cc2)c(N)c1.[Na+].[Na+],-0.5256786207,3,-1.7847599,0.42472795
+sodium 2-({2-amino-8-hydroxy-6-[(2-methylphenyl)sulfamoyl]-1-naphthyl}diazenyl)-5-[(chloroacetyl)amino]benzenesulfonate,CN(c1ccccc1)S(=O)(=O)C1=CC(=O)C2=C(NNc3ccc(NC(=O)CCl)cc3S(=O)(=O)[O-])C(=N)C=CC2=C1.[Na+],-4.3588570696,2,-2.4800086,0.2745833
+"1,2-dichloro-4-methylbenzene",Cc1ccc(Cl)c(Cl)c1,-3.7755457257,1,-3.6169534,0.30892885
+tris(2-methylpropyl) phosphate,CC(C)COP(=O)(OCC(C)C)OCC(C)C,-3.0021546468,1,-2.6829255,0.7198659
+cyclododecanone,O=C1CCCCCCCCCCC1,-3.8458299964999996,1,-4.1646852,0.44968644
+4-methyl-3-nitrobenzoic acid,Cc1ccc(C(=O)O)cc1[N+](=O)[O-],-2.8480980227,1,-2.2089715,0.24932073
+3-amino-4-methoxybenzenesulfonic acid,COc1ccc(S(=O)(=O)O)cc1N,-0.8997243446,1,-1.6400646,0.31929782
+4-chlorobenzonitrile,N#Cc1ccc(Cl)cc1,-2.749354496,1,-2.4103274,0.66415614
+4-(propan-2-yl)benzaldehyde,CC(C)c1ccc(C=O)cc1,-2.7852565820999997,1,-3.3079274,0.3629514
+nonanedioic acid,O=C(O)CCCCCCCC(=O)O,-1.8944614494,1,-1.8943316,0.32109013
+"3-(1-ethoxyethoxy)-3,7-dimethylocta-1,6-diene",C=CC(C)(CCC=C(C)C)OC(C)OCC,-3.9764017843,1,-4.9356356,0.25911817
+prop-2-en-1-yl 2-methylprop-2-enoate,C=CCOC(=O)C(=C)C,-1.7584817871,1,-1.4538081,0.096868776
+[2-(3-methylbutoxy)ethyl]benzene,CC(C)CCOCCc1ccccc1,-3.9337357827,1,-3.654478,0.40494147
+4-[4-[[4-chloro-3-(trifluoromethyl)phenyl]carbamoylamino]phenoxy]-N-methylpyridine-2-carboxamide,CNC(=O)c1cc(Oc2ccc(NC(=O)Nc3ccc(Cl)c(C(F)(F)F)c3)cc2)ccn1,-6.6672950838,1,-5.658414,0.6199166
+ethyl 2-methyl-2-phenylpropanoate,CCOC(=O)C(C)(C)c1ccccc1,-3.045838317,1,-3.215278,0.38347244
+4-methyl-2-nitroaniline,Cc1ccc(N)c([N+](=O)[O-])c1,-1.860061225,1,-2.3360395,0.2672717
+"1,4,7,10-tetrazacyclododecane",C1CNCCNCCNCCN1,-0.0310204156,1,3.5906608,1.7548145
+"1-methyl 1,2,2,6,6-pentamethylpiperidin-4-yl decanedioate bis(1,2,2,6,6-pentamethylpiperidin-4-yl) decanedioate",CN1C(C)(C)CC(OC(=O)CCCCCCCCC(=O)OC2CC(C)(C)N(C)C(C)(C)C2)CC1(C)C.COC(=O)CCCCCCCCC(=O)OC1CC(C)(C)N(C)C(C)(C)C1,-4.6112212345,2,-4.4473534,1.1715847
+"2,5-dichlorophenol",Oc1cc(Cl)ccc1Cl,-1.9111656018,1,-1.8409275,0.31251752
+"1,10-bis(2-ethylhexyl) decanedioate",CCCCC(CC)COC(=O)CCCCCCCCC(=O)OCC(CC)CCCC,-3.3290743264,1,-7.122388,0.29643092
+11-ethyl-5-methylpentadecanoic acid,CCCCC(CC)CCCCCC(C)CCCC(=O)O,-5.0561178370999995,1,-5.9428034,0.2601814
+"1,1,2-trifluoro-2-(pentafluoroethoxy)ethene",FC(F)=C(F)OC(F)(F)C(F)(F)F,-4.9542967929,1,-4.2863073,0.20957954
+2-ethylhexyl 4-aminobenzoate,CCCCC(CC)COC(=O)c1ccc(N)cc1,-5.0543936585,1,-4.9398623,0.40310213
+calcium bis(12-hydroxyoctadecanoate),CCCCCCC(O)CCCCCCCCCCC(=O)[O-].CCCCCCC(O)CCCCCCCCCCC(=O)[O-].[Ca+2],-5.463097207000001,3,-6.310405,0.9484561
+calcium dioctadecanoate,CCCCCCCCCCCCCCCCCC(=O)[O-].CCCCCCCCCCCCCCCCCC(=O)[O-].[Ca+2],-5.4407874739999995,3,-6.551584,0.97448975
+"butyl 4,4-bis(tert-butylperoxy)pentanoate",CCCCOC(=O)CCC(C)(OOC(C)(C)C)OOC(C)(C)C,-5.1898813447,1,-5.407878,0.54951847
+2-phenylhexanenitrile,CCCCC(C#N)c1ccccc1,-3.6623544532,1,-3.1540306,0.3704111
+2-methyldodecan-1-ol,CC(C)CCCCCCCCCCO,-5.0007940326,1,-4.8086805,0.2465642
+"octadecane-1,12-diol",CCCCCCC(O)CCCCCCCCCCCO,-5.1560946306,1,-4.798513,0.19545354
+4-[(2-chloroethyl)(ethyl)amino]benzaldehyde,CCN(CCCl)c1ccc(C=O)cc1,-3.0334483747000003,1,-3.3209128,0.38823974
+difluoromethane,FCF,-1.4374417919999998,1,-0.45008492,0.25822288
+"3,5,5-trimethylhexyl acetate",CC(=O)OCCC(C)CC(C)(C)C,-3.9891678317,1,-4.1175184,0.30749103
+diethyl carbonate,CCOC(=O)OCC,-0.7982097075,1,-0.6925924,0.17729838
+"2,4-dichloro-1-nitrobenzene",O=[N+]([O-])c1ccc(Cl)cc1Cl,-3.0091456414,1,-3.4525895,0.35191616
+octylphosphonic acid,CCCCCCCCP(=O)(O)O,-3.0148095518,1,-1.7614708,0.28584903
+1-bromo-3-chloropropane,ClCCCBr,-1.9401514115,1,-1.8766327,0.18483822
+"2,2,2-trichloroethane-1,1-diol",OC(O)C(Cl)(Cl)Cl,1.0371672978,1,0.122489214,0.07499324
+"3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctan-1-ol",OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,-4.2870640225,1,-3.692725,1.22102
+"methyl 2,4-dihydroxy-3,6-dimethylbenzoate",COC(=O)c1c(C)cc(O)c(C)c1O,-4.037430925,1,-2.3942776,0.15093057
+"1,4-dimethoxy-2-nitrobenzene",COc1ccc(OC)c([N+](=O)[O-])c1,-3.0173250802999996,1,-2.7422202,0.40557837
+"2,3-dihydro-1,2-benzothiazol-3-one",O=c1[nH]sc2ccccc12,-1.9472895459000001,1,-2.2711816,0.3026655
+2-methyl-1-[4-(methylsulfanyl)phenyl]-2-(morpholin-4-yl)propan-1-one,CSc1ccc(C(=O)C(C)(C)N2CCOCC2)cc1,-4.1933811426,1,-2.8297927,0.74330825
+Isolongifolanone,CC1(C)C2CCC3(C2)C1C(=O)CCC3(C)C,-4.0976122125,1,-3.5292485,0.50733835
+"5-[(5-sulfanylidene-4,5-dihydro-1,3,4-thiadiazol-2-yl)disulfanyl]-2,3-dihydro-1,3,4-thiadiazole-2-thione",S=c1[nH]nc(SSc2n[nH]c(=S)s2)s1,-3.2522133148,1,-4.545586,0.6682518
+nonan-2-one,CCCCCCCC(C)=O,-2.9303113789,1,-2.8636446,0.30119428
+"1,2-xylene",Cc1ccccc1C,-2.8191677601,1,-2.2147,0.2959247
+"2,3,4,5,6,7-hexahydro-1H-isoindole-1,3-dione",O=C1NC(=O)C2=C1CCCC2,-1.974517726,1,-2.444897,0.25246087
+2-phenylethyl 2-methylpropanoate,CC(C)C(=O)OCCc1ccccc1,-3.0797644375,1,-2.9919503,0.27759716
+"N,N-dimethyldecan-1-amine",CCCCCCCCCCN(C)C,-4.0452878346,1,-3.9354458,0.25413507
+ethyl 3-[(diisopropoxyphosphorothioyl)sulfanyl]propanoate,CCOC(=O)CCSP(=S)(OC(C)C)OC(C)C,-4.2747784981,1,-4.4202657,0.4727533
+4-Tricyclodecylidene butanal,O=CCC/C=C1\CC2CC1C1CCCC21,-4.090187912699999,1,-4.165202,0.26986858
+"2,3,6-trimethylphenol",Cc1ccc(C)c(O)c1C,-1.9355008883000002,1,-1.7913278,0.19456124
+"1,3-xylene",Cc1cccc(C)c1,-2.8328690377999997,1,-2.3413785,0.3499674
+(2S)-2-{[(benzyloxy)carbonyl]amino}-2-cyclohexylacetic acid,O=C(N[C@H](C(=O)O)C1CCCCC1)OCc1ccccc1,-3.2854336032,1,-2.982076,0.42972156
+2-phenylethyl 2-phenylacetate,O=C(Cc1ccccc1)OCCc1ccccc1,-4.1887477927,1,-4.056365,0.41651204
+"2-({2,2-bis[(prop-2-enoyloxy)methyl]butoxy}methyl)-2-[(prop-2-enoyloxy)methyl]butyl prop-2-enoate",C=CC(=O)OCC(CC)(COCC(CC)(COC(=O)C=C)COC(=O)C=C)COC(=O)C=C,-4.4927855243,1,-4.922982,0.60971886
+"Octanoic acid, ester with 1,2,3-propanetriol",CCCCCCCC(=O)O.OCC(O)CO,-3.2000007811,2,-2.3372655,0.47842282
+4-isopropylbenzonitrile,CC(C)c1ccc(C#N)cc1,-2.9887953027,1,-3.2417984,0.3544375
+2-methylpropane-2-thiol,CC(C)(C)S,-1.7878458675,1,-2.168039,0.5362974
+"1-chloro-2,5-dimethoxy-4-nitrobenzene",COc1cc([N+](=O)[O-])c(OC)cc1Cl,-3.1793123652999995,1,-3.450787,0.4168568
+(2E)-3-phenylprop-2-enal,O=C/C=C/c1ccccc1,-1.9688182578,1,-2.2763276,0.17067708
+"1,1,2,2,3,3,4,4,4-nonafluoro-N-(2-hydroxyethyl)-N-methylbutane-1-sulfonamide",CN(CCO)S(=O)(=O)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,-3.4036850425,1,-1.8497444,0.7594913
+"N-[(8E)-1,5-dimethylbicyclo[3.2.1]octan-8-ylidene]hydroxylamine",CC12CCCC(C)(CC1)C2=NO,-3.0741522070999996,1,-3.0751393,0.046443228
+2-methyl-4-nitroaniline,Cc1cc([N+](=O)[O-])ccc1N,-3.0361524841,1,-2.4490018,0.44523558
+"(3E)-3,7-dimethylocta-1,3,6-triene",C=C/C(C)=C/CC=C(C)C,-3.9729302572000003,1,-4.2608557,0.20215994
+"N~2~-(4,6-diamino-1,3,5-triazin-2-yl)-1,3,5-triazine-2,4,6-triamine",Nc1nc(N)nc(Nc2nc(N)nc(N)n2)n1,-4.2253369782,1,-2.8511508,0.47455406
+methyl 1-methyl-4-(propan-2-yl)bicyclo[2.2.2]oct-5-ene-2-carboxylate,COC(=O)C1CC2(C(C)C)C=CC1(C)CC2,-4.2008661255,1,-4.1609373,0.22391717
+2-phenylpropane-2-peroxol,CC(C)(OO)c1ccccc1,-1.0393798776,1,-1.8771206,0.4961249
+2-amino-5-acetamidobenzene-1-sulfonic acid,CC(=O)Nc1ccc(N)c(S(=O)(=O)O)c1,-1.2318564393,1,-1.5716057,0.24534795
+"3,5-dinitrobenzoic acid",O=C(O)c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1,-2.2076497234,1,-2.0085034,0.2080159
+2-methyl-2-[(2-methylbutan-2-yl)peroxy]butane,CCC(C)(C)OOC(C)(C)CC,-4.1004353388,1,-3.842369,0.61148226
+"2,2,4-trimethyl-1-[(2-methylpropanoyl)oxy]pentan-3-yl 2-methylpropanoate",CC(C)C(=O)OCC(C)(C)C(OC(=O)C(C)C)C(C)C,-4.333139569,1,-4.3409204,0.31687406
+bis-O-(benzylidene)-D-glucitol,O[C@]12COC(c3ccccc3)O[C@@H]1[C@H]1OC(c3ccccc3)OC[C@H]1O2,-4.4379626594,1,-3.6807914,0.6522759
+sodium 2-hydroxybenzoate,O=C([O-])c1ccccc1O.[Na+],-0.10749216939999999,2,-0.8027175,0.43386072
+2-(2-methylphenyl)ethanol,Cc1ccccc1CCO,-1.042878011,1,-1.1489818,0.21406224
+"1,2-dichloro-4-nitrobenzene",O=[N+]([O-])c1ccc(Cl)c(Cl)c1,-3.2005181203,1,-3.6640325,0.26285094
+N-{4-[(2-hydroxyethyl)sulfonyl]phenyl}acetamide,CC(=O)Nc1ccc(S(=O)(=O)CCO)cc1,-2.3069323017,1,-2.0059896,0.26987845
+4-tert-butylbenzaldehyde,CC(C)(C)c1ccc(C=O)cc1,-3.1309552762,1,-3.8681896,0.35575637
+2-ethylhexyl nitrate,CCCCC(CC)CO[N+](=O)[O-],-4.1466934911,1,-3.8806465,0.22727849
+"3,7-dimethyloct-6-enenitrile",CC(C)=CCCC(C)CC#N,-3.104157036,1,-3.1258721,0.45604798
+"1-Octadecanol, phosphate, potassium salt",CCCCCCCCCCCCCCCCCC.O=P(O)(O)O.[K],-3.5298030638999998,3,-3.3217373,1.1527236
+(2E)-3-phenylprop-2-enenitrile,N#C/C=C/c1ccccc1,-2.0829703418000003,1,-2.6629124,0.25503364
+2-[(3-aminophenyl)sulfonyl]ethyl hydrogen sulfate,Nc1cccc(S(=O)(=O)CCOS(=O)(=O)O)c1,-1.4238808493000001,1,-1.1997238,0.2722911
+2-amino-4-sulfobenzoic acid,Nc1cc(S(=O)(=O)O)ccc1C(=O)O,-1.3156745209,1,-1.8733219,0.3304391
+2-butoxyethyl benzoate,CCCCOCCOC(=O)c1ccccc1,-3.3224225356,1,-3.045032,0.45947587
+2-({3-[bis(carboxymethyl)amino]propyl}(carboxymethyl)amino)acetic acid,O=C(O)CN(CCCN(CC(=O)O)CC(=O)O)CC(=O)O,-1.4690725372,1,-0.8523018,0.54785943
+"3,4,5-trifluorophenol",Oc1cc(F)c(F)c(F)c1,-0.1536096917,1,-1.1773057,0.6228071
+"1,2,3-tributyl 2-hydroxypropane-1,2,3-tricarboxylate",CCCCOC(=O)CC(O)(CC(=O)OCCCC)C(=O)OCCCC,-3.5452709716000004,1,-3.5021567,0.85437006
+"2,2,2-trifluoroethan-1-ol",OCC(F)(F)F,0.9998306581999999,1,0.24724989,0.22890772
+tetraethylazanium chloride,CC[N+](CC)(CC)CC.[Cl-],0.7806565243000001,2,1.2452632,0.12783459
+2-hydroxy-4-methylbenzoic acid,Cc1ccc(C(=O)O)c(O)c1,-1.1822691023,1,-2.175612,0.15960836
+1-chloro-2-(chloromethyl)benzene,ClCc1ccccc1Cl,-3.2069094899,1,-3.4409633,0.15834132
+sodium dodecylbenzenesulfonate,CCCCCCCCCCCCOS(=O)(=O)c1ccccc1.[Na],-3.5434372389999997,2,-2.341065,0.66721797
+hexanoyl hexanoate,CCCCCC(=O)OC(=O)CCCCC,-4.296805043,1,-3.9848125,0.4163809
+undecan-2-one,CCCCCCCCCC(C)=O,-4.2018206695,1,-4.102912,0.36054528
+"3,7-dimethyloct-6-en-1-yl butyrate",CCCC(=O)OCCC(C)CCC=C(C)C,-5.142612080899999,1,-5.131238,0.26165733
+2-methylundecanal,CCCCCCCCCC(C)C=O,-5.151636178,1,-4.71768,0.33718663
+"1,8-bis(phenylsulfanyl)-9,10-dihydroanthracene-9,10-dione",O=C1c2cccc(Sc3ccccc3)c2C(=O)c2c(Sc3ccccc3)cccc21,-5.517335043099999,1,-7.3483458,0.6950125
+bis(3-methylbutyl) phthalate,CC(C)CCOC(=O)c1ccccc1C(=O)OCCC(C)C,-5.444898910599999,1,-5.141818,0.4899164
+"1,3-diethyl 2-({4-[3-ethoxy-2-(ethoxycarbonyl)-3-oxoprop-1-en-1-yl]phenyl}methylidene)propanedioate",CCOC(=O)C(=Cc1ccc(C=C(C(=O)OCC)C(=O)OCC)cc1)C(=O)OCC,-5.6216352692,1,-4.7917147,1.0328861
+"3,3,4,4,5,5,6,6,7,7,8,8,8-tridecafluorooctyl prop-2-enoate 3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,10-heptadecafluorodecyl prop-2-enoate 3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,12-henicosafluorododecyl prop-2-enoate 3,3,4,4,5,5,6,6,7,7,8,8,9,9,10,10,11,11,12,12,13,13,14,14,14-pentacosafluorotetradecyl prop-2-enoate",C=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F.C=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F.C=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F.C=CC(=O)OCCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,-6.4814770266999995,4,-22.45382,3.0116658
+"2,4,6-tris(butan-2-yl)phenol",CCC(C)c1cc(C(C)CC)c(O)c(C(C)CC)c1,-5.5497933448,1,-5.862944,0.49689955
+"Dodecahydro-3,8,8,11a-tetramethyl-5H-3,5a-epoxynaphth(2,1-c)oxepin",CC12CCC3C(CCC4C(C)(C)CCCC43C)(CO1)O2,-5.6453848366,1,-5.1154656,0.13274516
+(10Z)-1-oxacycloheptadec-10-en-2-one,O=C1CCCCCCC/C=C\CCCCCCO1,-5.629397554600001,1,-4.9098153,0.40818384
+1-{[3-(triethoxysilyl)propyl]sulfanyl}octan-1-one,CCCCCCCC(=O)SCCC[Si](OCC)(OCC)OCC,-5.8326804614,1,-5.7335534,0.38434014
+"(5E)-5-[(4-chlorophenyl)methylidene]-2,2-dimethylcyclopentan-1-one",CC1(C)CC/C(=C\c2ccc(Cl)cc2)C1=O,-5.6715911936,1,-4.4557333,0.3992258
+"3,7-dimethyloct-6-en-1-yl (2E)-2-methylbut-2-enoate",C/C=C(\C)C(=O)OCCC(C)CCC=C(C)C,-5.7917926889,1,-5.4895887,0.37649876
+"3-[(7Z)-pentadec-7-en-1-yl]phenol; 3-[(7Z,10Z)-pentadeca-7,10,14-trien-1-yl]phenol; 3-[(7Z,10Z)-pentadeca-7,10-dien-1-yl]phenol; 3-pentadecylphenol",C=CCC/C=C\C/C=C\CCCCCCc1cccc(O)c1.CCCC/C=C\C/C=C\CCCCCCc1cccc(O)c1.CCCCCCC/C=C\CCCCCCc1cccc(O)c1.CCCCCCCCCCCCCCCc1cccc(O)c1,-6.5970388257,4,-8.490187,3.0464566
+"2,2'-vinylenebis[5-methylbenzoxazole]",Cc1ccc2oc(/C=C/c3nc4cc(C)ccc4o3)nc2c1,-6.0004819491,1,-4.982161,0.4564784
+ethenyl[(ethenyldimethylsilyl)oxy]dimethylsilane,C=C[Si](C)(C)O[Si](C)(C)C=C,-5.9544825522,1,-4.1493087,0.27834967
+"Terphenyl, hydrogenated",C1=CC(c2ccc(C3CC=CCC3)cc2)CCC1,-6.5919290491,1,-5.243838,0.49416488
+(4-anilino-1-naphthyl){bis[4-(dimethylamino)phenyl]}methanol,CN(C)c1ccc(C(O)(c2ccc(N(C)C)cc2)c2ccc(Nc3ccccc3)c3ccccc23)cc1,-6.9891355524000005,1,-6.8424606,0.6592602
+N-{2-[(2-benzamidophenyl)disulfanyl]phenyl}benzamide,O=C(Nc1ccccc1SSc1ccccc1NC(=O)c1ccccc1)c1ccccc1,-6.9782870605,1,-6.4552016,0.5567358
+"N,N-DIBUTYLDODECANAMIDE",CCCCCCCCCCCC(=O)N(CCCC)CCCC,-7.016412076799999,1,-5.260581,0.45522517
+(2-methoxy-5-nitrophenyl) acetate,COc1ccc([N+](=O)[O-])cc1OC(C)=O,-2.9466040673,1,-2.8337321,0.33428153
+hexadecanoic acid,CCCCCCCCCCCCCCCC(=O)O,-6.806908841,1,-5.638135,0.34345427
+"octamethyl-1,3,5,7,2,4,6,8-tetraoxatetrasilocane",C[Si]1(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O1,-6.953686490700001,1,0.76699233,1.1269282
+methyl palmitate,CCCCCCCCCCCCCCCC(=O)OC,-7.8300382351,1,-6.810813,0.6607232
+2-[(4-{[2-(4-cyclohexylphenoxy)ethyl](ethyl)amino}-2-methylphenyl)methylidene]propanedinitrile,CCN(CCOc1ccc(C2CCCCC2)cc1)c1ccc(C=C(C#N)C#N)c(C)c1,-8.3860948559,1,-7.015399,0.7477872
+2-(4-phenylbenzoyl)benzoic acid,O=C(O)c1ccccc1C(=O)c1ccc(-c2ccccc2)cc1,-4.8282334666,1,-4.412927,0.57234514
+"1,3,5,7-tetranitro-1,3,5,7-tetrazocane",O=[N+]([O-])N1CN([N+](=O)[O-])CN([N+](=O)[O-])CN([N+](=O)[O-])C1,-4.8251168095,1,-3.9837215,0.32246906
+"2-chlorobuta-1,3-diene",C=CC(=C)Cl,-2.5509254551,1,-1.8396661,0.26944432
+tetrafluoromethane,FC(F)(F)F,-3.6703396281,1,-1.9347003,0.2875712
+"ethyl 3,5-dichloro-4-{[(hexadecyloxy)carbonyl]oxy}benzoate",CCCCCCCCCCCCCCCCOC(=O)Oc1c(Cl)cc(C(=O)OCC)cc1Cl,-7.1338037886,1,-6.697783,0.1819451
+"sodium 5-butyl-1H-1,2,3-benzotriazol-1-ide",CCCCc1ccc2[n-]nnc2c1.[Na+],0.40402565619999997,2,-1.348125,0.4105436
+"N,N-dimethylhexadecan-1-amine",CCCCCCCCCCCCCCCCN(C)C,-4.6524349135000005,1,-5.44185,0.30699122
+3-methyl-7-propan-2-ylbicyclo[2.2.2]oct-3-ene-6-carbaldehyde,CC1=C2CC(C=O)C(C1)C(C(C)C)C2,-3.8508542835000004,1,-3.5635898,0.27138942
+"tetrasodium 5-({4-chloro-6-[ethyl(phenyl)amino]-1,3,5-triazin-2-yl}amino)-3-[(E)-2-(1,5-disulfonatonaphthalen-2-yl)diazen-1-yl]-4-hydroxynaphthalene-2,7-disulfonate",CCN(c1ccccc1)c1nc(Cl)nc(Nc2cc(S(=O)(=O)[O-])cc3cc(S(=O)(=O)[O-])c(N=Nc4ccc5c(S(=O)(=O)[O-])cccc5c4S(=O)(=O)[O-])c(O)c23)n1.[Na+].[Na+].[Na+].[Na+],-0.5025263499,5,-0.93259925,0.41578194
+"[2,2-bis(2-ethylhexanoyloxymethyl)-3-[2-(2-ethylhexanoyloxymethyl)-3-(7-methyloctanoyloxy)-2-(7-methyloctanoyloxymethyl)propoxy]propyl] 7-methyloctanoate",CCCCC(CC)C(=O)OCC(COCC(COC(=O)CCCCCC(C)C)(COC(=O)C(CC)CCCC)COC(=O)C(CC)CCCC)(COC(=O)CCCCCC(C)C)COC(=O)CCCCCC(C)C,-7.3236867960000005,1,-10.720598,1.1346539
+ethyl (2S)-5-carbamimidamido-2-dodecanamidopentanoate hydrochloride,CCCCCCCCCCCC(=O)N[C@@H](CCCNC(=N)N)C(=O)OCC.Cl,-0.23161196280000002,2,-2.0477178,0.50573933
+[2-(dodecanoyloxy)ethyl]trimethylazanium chloride,CCCCCCCCCCCC(=O)OCC[N+](C)(C)C.[Cl-],-2.2111003063999997,2,-2.3206248,0.30121192
+sodium methanethiolate,C[S-].[Na+],-1.8456684523,2,-0.6956752,0.5109154
+"N-(carboxymethyl)-3-(dodecanoylamino)-N,N-dimethylpropan-1-aminium hydroxide",CCCCCCCCCCCC(=O)NCCC[N+](C)(C)CC(=O)[O-],-3.1367509983999997,1,-2.0358098,0.87532336
+triphenylphosphane,c1ccc(P(c2ccccc2)c2ccccc2)cc1,-6.201301100399999,1,-5.7449026,0.5917374
+"2,2-bis(hydroxymethyl)propane-1,3-diol; decanoic acid; heptanoic acid; octanoic acid; pentanoic acid",CCCCC(=O)O.CCCCCCC(=O)O.CCCCCCCC(=O)O.CCCCCCCCCC(=O)O.OCC(CO)(CO)CO,-7.5346282403,5,-6.6299696,1.0549966
+lithium myristate,CCCCCCCCCCCCCC(=O)[O-].[Li+],-6.7070311388,2,-5.091338,0.8222632
+3-[3-(9-methyldecoxy)propylamino]propanenitrile,CC(C)CCCCCCCCOCCCNCCC#N,-3.6184664922000014,1,-3.5080376,1.0432396
+"Glycerides, C16-22",CCCCCCCCCCCCCCCC(=O)OCC(O)CO,-4.7267916006,1,-5.69769,0.20466097
+"[(2R,3R)-5,7-dihydroxy-2-(3,4,5-trihydroxyphenyl)chroman-3-yl] 3,4,5-trihydroxybenzoate",O=C(O[C@@H]1Cc2c(O)cc(O)cc2O[C@@H]1c1cc(O)c(O)c(O)c1)c1cc(O)c(O)c(O)c1,-1.0591609316,1,-3.998159,0.33957744
+"2,2-dimethyl-4-phenylpentanenitrile",CC(CC(C)(C)C#N)c1ccccc1,-3.2350788163,1,-3.7026253,0.48402664
+"2,3-dimethylpentane; 2-methylpentane; 3-methylhexane; 3-methylpentane",CCC(C)C(C)C.CCC(C)CC.CCCC(C)C.CCCC(C)CC,-3.2704062977999997,4,-8.765996,1.5546975
+"1,1-diethoxy-3,7-dimethylocta-2,6-diene",CCOC(/C=C(\C)CCC=C(C)C)OCC,-2.3547996853,1,-4.8325577,0.4906469
+1-(hexyloxy)hexane,CCCCCCOCCCCCC,-4.2703037605,1,-4.6757164,0.50500745
+"propane-1,2-diyl bisoctadec-9-enoate",CCCCCCCC/C=C\CCCCCCCC(=O)OCC(C)OC(=O)CCCCCCC/C=C\CCCCCCCC,-4.7817560925,1,-6.4946976,0.6021718
+Di-p-xylylene,c1cc2ccc1CCc1ccc(cc1)CC2,-5.169478497,1,-5.771262,0.36175898
+"Alcohols, C12-15-branched and linear",CCCCC[C@H](CCC)CCCO,-5.1563604082,1,-3.8050404,0.33143523
+"2,2,4,4,6,6,8,8,10,10,12,12-dodecamethyl-3,5,7,9,11-pentaoxa-2,4,6,8,10,12-hexasilatridecane",C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,-5.661813631699999,1,-7.775973,0.8149346
+2-[2-(2-{[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propanoyl]oxy}ethoxy)ethoxy]ethyl 3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propanoate,Cc1cc(CCC(=O)OCCOCCOCCOC(=O)CCc2cc(C)c(O)c(C(C)(C)C)c2)cc(C(C)(C)C)c1O,-5.7684649408,1,-5.4257407,0.7377843
+2-butyloctan-1-ol,CCCCCCC(CO)CCCC,-5.2703037605,1,-3.8959663,0.4239448
+2-dodecylhexadecan-1-ol,CCCCCCCCCCCCCCC(CO)CCCCCCCCCCCC,-5.6135997753,1,-6.6249137,0.35718027
+2-hexyldecan-1-ol,CCCCCCCCC(CO)CCCCCC,-5.3846168146,1,-5.0563145,0.49750397
+4-amino-N-(2-ethylhexyl)benzene-1-sulfonamide,CCCCC(CC)CNS(=O)(=O)c1ccc(N)cc1,-5.453967766799999,1,-3.7016895,0.46934468
+Pigment Red 224,O=C1OC(=O)c2ccc3c4ccc5c6c(ccc(c7ccc1c2c73)c64)C(=O)OC5=O,-5.5936426625,1,-5.6243157,0.38711923
+dodecyl 3-{[3-(dodecyloxy)-3-oxopropyl]sulfanyl}propanoate,CCCCCCCCCCCCOC(=O)CCSCCC(=O)OCCCCCCCCCCCC,-5.711686621799999,1,-6.240421,0.40236208
+hexadecyl(trimethoxy)silane,CCCCCCCCCCCCCCCC[Si](OC)(OC)OC,-5.5398636413,1,-6.475169,1.1795471
+hexanal; pentanal; propanedial,CCCCC=O.CCCCCC=O.O=CCC=O,-5.4122219139,3,-0.15984635,0.5819365
+icosan-1-ol,CCCCCCCCCCCCCCCCCCCCO,-5.4750243489,1,-6.0872903,0.15573554
+tetracosan-1-ol,CCCCCCCCCCCCCCCCCCCCCCCCO,-5.549815883300001,1,-6.7964997,0.29921532
+undec-3-ene,CC/C=C/CCCCCCC,-5.1883574821,1,-5.1338615,0.09127515
+"1,4-xylene 4-(methoxycarbonyl)benzoic acid 4-methylbenzoic acid benzoic acid 1,2,4-trimethyl benzene-1,2,4-tricarboxylate 1,2-dimethyl 4-methylbenzene-1,2-dicarboxylate 1,2-dimethyl benzene-1,2-dicarboxylate 1,3-dimethyl benzene-1,3-dicarboxylate 1,4-dimethyl 2-[4-(methoxycarbonyl)phenyl]benzene-1,4-dicarboxylate 1,4-dimethyl benzene-1,4-dicarboxylate 1-[4-(methoxycarbonyl)phenyl]methyl 4-methyl benzene-1,4-dicarboxylate 1-methyl 4-(4-methylphenyl)methyl benzene-1,4-dicarboxylate 2,6-dimethyl 9-oxo-9H-fluorene-2,6-dicarboxylate [4-(methoxycarbonyl)phenyl]methyl 4-methylbenzoate methyl 1-methyl-6-oxo-6H-benzo[c]chromene-4-carboxylate methyl 2-[4-(methoxycarbonyl)phenyl]-4-methylbenzoate methyl 2-[4-(methoxycarbonyl)phenyl]benzoate methyl 3-[4-(methoxycarbonyl)phenyl]benzoate methyl 4-(dimethoxymethyl)benzoate methyl 4-(hydroxymethyl)benzoate methyl 4-[4-(methoxycarbonyl)phenyl]benzoate methyl 4-formylbenzoate methyl 4-methylbenzoate methyl benzoate",COC(=O)c1ccc(-c2cc(C(=O)OC)ccc2C(=O)OC)cc1.COC(=O)c1ccc(-c2cc(C)ccc2C(=O)OC)cc1.COC(=O)c1ccc(-c2ccc(C(=O)OC)cc2)cc1.COC(=O)c1ccc(-c2cccc(C(=O)OC)c2)cc1.COC(=O)c1ccc(-c2ccccc2C(=O)OC)cc1.COC(=O)c1ccc(C(=O)O)cc1.COC(=O)c1ccc(C(=O)OC)c(C(=O)OC)c1.COC(=O)c1ccc(C(=O)OC)cc1.COC(=O)c1ccc(C(=O)OCc2ccc(C)cc2)cc1.COC(=O)c1ccc(C(OC)OC)cc1.COC(=O)c1ccc(C)c2c1oc(=O)c1ccccc12.COC(=O)c1ccc(C)cc1.COC(=O)c1ccc(C)cc1C(=O)OC.COC(=O)c1ccc(C=O)cc1.COC(=O)c1ccc(CO)cc1.COC(=O)c1ccc(COC(=O)c2ccc(C(=O)OC)cc2)cc1.COC(=O)c1ccc(COC(=O)c2ccc(C)cc2)cc1.COC(=O)c1ccc2c(c1)C(=O)c1ccc(C(=O)OC)cc1-2.COC(=O)c1cccc(C(=O)OC)c1.COC(=O)c1ccccc1.COC(=O)c1ccccc1C(=O)OC.Cc1ccc(C(=O)O)cc1.Cc1ccc(C)cc1.O=C(O)c1ccccc1,-6.7316777727999995,24,-34.499462,2.9691532
+"1,1'-disulfanediyldioctadecane",CCCCCCCCCCCCCCCCCCSSCCCCCCCCCCCCCCCCCC,-6.057758885499999,1,-8.759334,1.1332521
+"2-ethylhexyl 3,5,5-trimethylhexanoate",CCCCC(CC)COC(=O)CC(C)CC(C)(C)C,-5.9549769717,1,-6.2800026,0.30352256
+N-(3-methylphenyl)-4-{4-[(3-methylphenyl)(phenyl)amino]phenyl}-N-phenylaniline,Cc1cccc(N(c2ccccc2)c2ccc(-c3ccc(N(c4ccccc4)c4cccc(C)c4)cc3)cc2)c1,-6.4121983796,1,-10.224726,0.18378514
+didodecyl but-2-enedioate,CCCCCCCCCCCCOC(=O)/C=C/C(=O)OCCCCCCCCCCCC,-6.4797384219000005,1,-6.383931,0.3376281
+"2,2-bis(hydroxymethyl)propane-1,3-diol; decanoic acid; heptanoic acid; octanoic acid",CCCCCCC(=O)O.CCCCCCCC(=O)O.CCCCCCCCCC(=O)O.OCC(CO)(CO)CO,-6.6194034302,4,-6.2539067,0.7845548
+"2,3,4-Tris(6-diazo-5,6-dihydro-5-oxo-1-naphthalenesulfonyloxy)benzophenone",[N-]=[N+]=C1C=Cc2c(cccc2S(=O)(=O)Oc2ccc(C(=O)c3ccccc3)c(OS(=O)(=O)c3cccc4c3C=CC(=[N+]=[N-])C4=O)c2OS(=O)(=O)c2cccc3c2C=CC(=[N+]=[N-])C3=O)C1=O,-6.820895006900001,1,-6.4153266,0.6050155
+(13Z)-docos-13-enamide,CCCCCCCC/C=C\CCCCCCCCCCCC(N)=O,-6.5283921465,1,-6.394253,0.42869172
+"2-(3,4-dihydroxyoxolan-2-yl)-2-hydroxyethyl 3-methylheptadecanoate",CC(C)CCCCCCCCCCCCCCC(=O)O.OC[C@H](O)[C@@H](O)[C@H](O)C(O)O,-6.6557423758,2,-4.0133734,0.46753955
+"2-fluoro-4-[4-(4-propylcyclohexyl)cyclohexyl]-1-(3,4,5-trifluorophenyl)benzene",CCCC1CCC(C2CCC(c3ccc(-c4cc(F)c(F)c(F)c4)c(F)c3)CC2)CC1,-6.6360312962,1,-9.004021,0.5212814
+"3-{[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propanoyl]oxy}-2,2-bis({[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propanoyl]oxy}methyl)propyl 3-(3,5-di-tert-butyl-4-hydroxyphenyl)propanoate",CC(C)(C)c1cc(CCC(=O)OCC(COC(=O)CCc2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)(COC(=O)CCc2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)COC(=O)CCc2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)cc(C(C)(C)C)c1O,-7.0710180803,1,-11.266106,0.99177194
+N-[3-(dimethylamino)propyl]docosanamide,CCCCCCCCCCCCCCCCCCCCCC(=O)NCCCN(C)C,-6.6281415672,1,-5.604397,0.6527006
+"[phenyl(2,4,6-trimethylbenzoyl)phosphoryl](2,4,6-trimethylphenyl)methanone",Cc1cc(C)c(C(=O)P(=O)(C(=O)c2c(C)cc(C)cc2C)c2ccccc2)c(C)c1,-6.6216674424,1,-6.520626,0.4065917
+dodecanoyl dodecaneperoxoate,CCCCCCCCCCCC(=O)OOC(=O)CCCCCCCCCCC,-6.6005678007,1,-6.3685274,0.32089433
+octyl (2R)-2-(4-chloro-2-methylphenoxy)propanoate,CCCCCCCCOC(=O)[C@@H](C)Oc1ccc(Cl)cc1C,-6.5143670911000005,1,-5.727428,0.25261348
+"2,2-bis[(nonanoyloxy)methyl]butyl nonanoate",CCCCCCCCC(=O)OCC(CC)(COC(=O)CCCCCCCC)COC(=O)CCCCCCCC,-6.8410879515,1,-6.9833817,0.240218
+"2,5-bis(1,1-dimethylpropyl)benzene-1,4-diol",CCC(C)(C)c1cc(O)c(C(C)(C)CC)cc1O,-6.4955131172000025,1,-3.959724,0.4759351
+"10,13-dimethyl-17-(2-methyl-1,3-dioxolan-2-yl)-1,2,4,9,10,11,12,13,14,15,16,17-dodecahydrospiro[cyclopenta[a]phenanthrene-3,2'-[1,3]dioxolane]",CC1(C2CCC3C4=CC=C5CC6(CCC5(C)C4CCC32C)OCCO6)OCCO1,-6.7001197149000005,1,-5.8673935,0.8391238
+"1,3-bis[(12-hydroxyoctadecanoyl)oxy]propan-2-yl 12-hydroxyoctadecanoate",CCCCCCC(O)CCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCCCCCC(O)CCCCCC)OC(=O)CCCCCCCCCCC(O)CCCCCC,-7.273925855599999,1,-7.3157716,1.1193326
+"1,6-bis(2-methylheptyl) hexanedioate",CC(C)CCCCCOC(=O)CCCCC(=O)OCCCCCC(C)C,-6.8699049410000015,1,-6.176993,0.5103222
+1-(octadecyloxy)octadecane,CCCCCCCCCCCCCCCCCCOCCCCCCCCCCCCCCCCCC,-7.0195208893,1,-8.878502,0.7996568
+"2,2-dimethyl-3-[(9Z)-octadec-9-enoyloxy]propyl (9Z)-octadec-9-enoate",CCCCCCCC/C=C\CCCCCCCC(=O)OCC(C)(C)COC(=O)CCCCCCC/C=C\CCCCCCCC,-7.102471438899999,1,-6.742244,0.98097545
+"3-(3,5-di-tert-butyl-4-hydroxyphenyl)-N'-[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propanoyl]propanehydrazide",CC(C)(C)c1cc(CCC(=O)NNC(=O)CCc2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)cc(C(C)(C)C)c1O,-7.04359803,1,-6.5435624,0.5303221
+"3-(heptanoyloxy)-2,2-bis[(heptanoyloxy)methyl]propyl heptanoate",CCCCCCC(=O)OCC(COC(=O)CCCCCC)(COC(=O)CCCCCC)COC(=O)CCCCCC,-7.0680633512,1,-7.2303643,0.30441555
+3-hydroxy-2-(hydroxymethyl)-2-{[(9Z)-octadec-9-enoyloxy]methyl}propyl (9Z)-octadec-9-enoate,CCCCCCCC/C=C/CCCCCCCC(=O)OCC(CO)(CO)COC(=O)CCCCCCC/C=C/CCCCCCCC,-7.1238862525,1,-6.914499,0.5302056
+ditetradecyl but-2-enedioate,CCCCCCCCCCCCCCOC(=O)/C=C/C(=O)OCCCCCCCCCCCCCC,-7.0076009975,1,-6.5911202,0.38353735
+docosanamide,CCCCCCCCCCCCCCCCCCCCCC(N)=O,-6.8320079078,1,-6.983757,0.48416653
+"isooctadecanoic acid, monoester with glycerol",CC(C)CCCCCCCCCCCCCCC(=O)OC(CO)CO,-6.8555954685000025,1,-6.0796576,0.12277849
+octadec-9-en-1-yl docos-13-enoate,CCCCCCCC/C=C\CCCCCCCCCCCC(=O)OCCCCCCCC/C=C\CCCCCCCC,-7.071179206900001,1,-7.0911665,0.69342685
+tetradecyl octadec-9-enoate,CCCCCCCC/C=C\CCCCCCCC(=O)OCCCCCCCCCCCCCC,-6.9812258596,1,-6.7676964,0.39703393
+"tris(2-ethylhexyl) 2-acetoxypropane-1,2,3-tricarboxylate",CCCCC(CC)COC(=O)CC(CC(=O)OCC(CC)CCCC)(OC(C)=O)C(=O)OCC(CC)CCCC,-7.057520046900001,1,-8.260107,0.26705232
+2-methyl-2-[(2-methylundecan-2-yl)disulfanyl]undecane,CCCCCCCCCC(C)(C)SSC(C)(C)CCCCCCCCC,-7.1279660508000005,1,-7.489943,0.9912158
+bis(2-ethylhexyl) carbonate,CCCCC(CC)COC(=O)OCC(CC)CCCC,-6.9799366685000015,1,-6.354397,0.39704162
+4-(4-{2-[4-(4-aminophenoxy)phenyl]propan-2-yl}phenoxy)aniline,CC(C)(c1ccc(Oc2ccc(N)cc2)cc1)c1ccc(Oc2ccc(N)cc2)cc1,-7.191727219600001,1,-6.14545,0.641968
+"3-(Diethylamino)-7-oxo-7H-(1)benzopyrano(3',2':3,4)pyrido(1,2-a)benzimidazole-6-carbonitrile",CCN(CC)c1ccc2cc3c(oc2c1)c(C#N)c(=O)n1c2ccccc2nc31,-7.2023327624,1,-8.31557,0.71685314
+"1-bromo-1,1,2,2,3,3,4,4,5,5,6,6,7,7,8,8,8-heptadecafluorooctane",FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)Br,-7.3970339946,1,-7.7230606,0.46840662
+"Methyl 3-[n-ethyl-4-[(5-nitro-2,1-benzothiazol-3-yl)azo]anilino]propanoate",CCN(CCC(=O)OC)c1ccc(N=Nc2snc3ccc([N+](=O)[O-])cc23)cc1,-7.315402454199999,1,-6.563568,0.26152384
+"trans-4-ethyl-4'-(4-propylcyclohexyl)-1,1'-biphenyl",CCCC1CCC(c2ccc(-c3ccc(CC)cc3)cc2)CC1,-7.1853905644000005,1,-6.7113867,0.78691876
+"(2R)-5-amino-2-(dibenzylamino)-1,6-diphenylhex-4-en-3-one",NC(=CC(=O)[C@@H](Cc1ccccc1)N(Cc1ccccc1)Cc1ccccc1)Cc1ccccc1,-7.6633437338,1,-5.3983026,0.66194445
+"3-(3,5-di-tert-butyl-4-hydroxyphenyl)-N-{6-[3-(3,5-di-tert-butyl-4-hydroxyphenyl)propanamido]hexyl}propanamide",CC(C)(C)c1cc(CCC(=O)NCCCCCCNC(=O)CCc2cc(C(C)(C)C)c(O)c(C(C)(C)C)c2)cc(C(C)(C)C)c1O,-7.8041135239,1,-6.7834396,0.6047416
+4-{4-[(diphenoxyphosphoryl)oxy]phenyl}phenyl diphenyl phosphate,O=P(Oc1ccccc1)(Oc1ccccc1)Oc1ccc(-c2ccc(OP(=O)(Oc3ccccc3)Oc3ccccc3)cc2)cc1,-7.813287357,1,-7.25857,0.72052544
+Pigment red 178,O=C1c2ccc3c4ccc5c6c(ccc(c7ccc(c2c37)C(=O)N1c1ccc(N=Nc2ccccc2)cc1)c64)C(=O)N(c1ccc(N=Nc2ccccc2)cc1)C5=O,-7.8755092242,1,-9.559511,1.3348238
+Indanthrene,O=c1c2ccccc2c(=O)c2c1ccc1[nH]c3c(ccc4c(=O)c5ccccc5c(=O)c43)[nH]c12,-7.946874563300001,1,-5.326461,0.80711156
+"2-[9-(1-{[3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propanoyl]oxy}-2-methylpropan-2-yl)-2,4,8,10-tetraoxaspiro[5.5]undecan-3-yl]-2-methylpropyl 3-(3-tert-butyl-4-hydroxy-5-methylphenyl)propanoate",Cc1cc(CCC(=O)OCC(C)(C)C2OCC3(CO2)COC(C(C)(C)COC(=O)CCc2cc(C)c(O)c(C(C)(C)C)c2)OC3)cc(C(C)(C)C)c1O,-8.2677435641,1,-7.8558326,0.55020225
+4-aminobenzonitrile,N#Cc1ccc(N)cc1,-1.1429743647,1,-1.490948,0.4149992
+potassium 2-sulfanylacetate,O=C([O-])CS.[K+],0.7806710209000001,2,0.67484355,0.45036042
+sodium 2-hydroxy-3-(prop-2-en-1-yloxy)propane-1-sulfonate,C=CCOCC(O)CS(=O)(=O)[O-].[Na+],0.5538399496,2,0.47951078,0.16410325
+(2S)-2-amino-5-carbamimidamidopentanoic acid hydrochloride,NC(N)=NCCC[C@H](N)C(=O)O.[Cl-].[H+],0.5397304724,3,-0.8297035,0.51446795
+sodium 3-[[4-(benzoylethylamino)-2-methylphenyl]azo]-4-hydroxynaphthalene-1-sulphonate,Cc1cc(NC(C)C(=O)c2ccccc2)ccc1N/N=C1\C=C(S(=O)(=O)[O-])c2ccccc2C1=O.[Na+],-1.8129006218000001,2,-1.9657103,0.19971171
+sodium 2-sulfanylacetate,O=C([O-])CS.[Na+],0.7273991488,2,0.38870782,0.4074335
+"potassium 3,5,5-trimethylhexanoate",CC(CC(=O)[O-])CC(C)(C)C.[K+],0.48516237170000004,2,-1.3788154,0.16291852
+disodium 7-anilino-4-hydroxy-3-({2-methoxy-5-methyl-4-[(4-sulfonatophenyl)diazenyl]phenyl}diazenyl)naphthalene-2-sulfonate,COc1cc(N=Nc2ccc(S(=O)(=O)[O-])cc2)c(C)cc1N/N=C1/C(=O)c2ccc(Nc3ccccc3)cc2C=C1S(=O)(=O)[O-].[Na+].[Na+],-2.0454014741999997,3,-1.9149296,0.14531201
+"octasodium 7,7'-[(2,2'-disulphonato[1,1'-biphenyl]-4,4'-diyl)bis[imino(6-chloro-1,3,5-triazine-4,2-diyl)imino[2-(carbamoylamino)]-4,1-phenylene]azo]]bis(naphthalene-1,3,6-trisulphonate)",NC(=O)Nc1cc(Nc2nc(Cl)nc(Nc3ccc(-c4ccc(Nc5nc(Cl)nc(Nc6ccc(N=Nc7cc8c(S(=O)(=O)[O-])cc(S(=O)(=O)[O-])cc8cc7S(=O)(=O)[O-])c(NC(N)=O)c6)n5)cc4S(=O)(=O)[O-])c(S(=O)(=O)[O-])c3)n2)ccc1N=Nc1cc2c(S(=O)(=O)[O-])cc(S(=O)(=O)[O-])cc2cc1S(=O)(=O)[O-].[Na+].[Na+].[Na+].[Na+].[Na+].[Na+].[Na+].[Na+],-1.4981682805,9,-0.013694072,1.3272263
+sodium 2-methylprop-2-ene-1-sulfonate,C=C(C)CS(=O)(=O)[O-].[Na+],0.5194215084,2,0.2514175,0.39485633
+"sodium 3-[2-heptyl-3-(2-hydroxyethyl)-2,3-dihydro-1H-imidazol-1-yl]propanoate",CCCCCCCC1N(CCO)C=CN1CCC(=O)[O-].[Na+],0.2127067575,2,-0.34243196,0.13065797
+tetrasodium 2-({2-[bis(carboxylatomethyl)amino]ethyl}(carboxylatomethyl)amino)acetate,O=C([O-])CN(CCN(CC(=O)[O-])CC(=O)[O-])CC(=O)[O-].[Na+].[Na+].[Na+].[Na+],0.11898987679999999,5,-0.19107647,0.4384671
+"2-hexoxypropane-1,3-diol",CCCCCCOC(CO)CO,-1.0558122117,1,-1.0346235,0.47051242
+"4-[(3S)-3-ethenyl-3,7-dimethylocta-1,6-dienyl]phenol",C=C[C@@](C)(/C=C/c1ccc(O)cc1)CCC=C(C)C,-6.3370173812,1,-5.230701,0.37258106
+bis(tetrakis(hydroxymethyl)phosphanium) sulfate,O=S(=O)([O-])[O-].OC[P+](CO)(CO)CO.OC[P+](CO)(CO)CO,1.9675126996,3,4.0759625,1.1372474
+"1,3-dihydroxypropan-2-yl octanoate 2,3-dihydroxypropyl octanoate",CCCCCCCC(=O)OCC(O)CO,0.1794741305,1,-2.7608094,0.6157505
+lithium(1+) ion benzoate,O=C([O-])c1ccccc1.[Li+],0.3909106219,2,-0.0154799465,0.4905551
+"4-{2-[(2E)-5-[bis(propan-2-yl)amino]-3-methyl-2,3-dihydro-1,3,4-thiadiazol-2-ylidene]hydrazin-1-ylidene}-N,N-dimethylcyclohexa-2,5-dien-1-iminium methyl sulfate",CC(C)N(c1n[n+](C)c(N=Nc2ccc(N(C)C)cc2)s1)C(C)C.COS(=O)(=O)[O-],-1.2596984381,2,-1.7332146,0.47977746
+"disodium 4-amino-3-[2-(4-{4-[2-(2,4-diaminophenyl)diazen-1-yl]benzenesulfonamido}phenyl)diazen-1-yl]-5-hydroxy-6-(2-phenyldiazen-1-yl)naphthalene-2,7-disulfonate",Nc1ccc(N=Nc2ccc(S(=O)(=O)Nc3ccc(N=Nc4c(S(=O)(=O)[O-])cc5cc(S(=O)(=O)[O-])c(N=Nc6ccccc6)c(O)c5c4N)cc3)cc2)c(N)c1.[Na+].[Na+],-0.6029811942000001,3,-1.6670668,0.4359514
+"sodium 1-amino-4-(cyclohexylamino)-9,10-dioxo-9,10-dihydroanthracene-2-sulfonate",Nc1c(S(=O)(=O)[O-])cc(NC2CCCCC2)c2c1C(=O)c1ccccc1C2=O.[Na+],-1.2963650985,2,-1.9993436,0.15322131
+"sodium 4-chloro-3-{4-[(E)-2-[5-chloro-2-(2-chlorophenoxy)phenyl]diazen-1-yl]-3-methyl-5-oxo-4,5-dihydro-1H-pyrazol-1-yl}benzene-1-sulfonate",CC1=NN(c2cc(S(=O)(=O)[O-])ccc2Cl)C(=O)C1N=Nc1cc(Cl)ccc1Oc1ccccc1Cl.[Na+],-2.3162215849,2,-2.4976153,0.16180697
+"benzene-1,3,5-tricarboxylic acid",O=C(O)c1cc(C(=O)O)cc(C(=O)O)c1,-1.9422995529,1,-1.9625196,0.30770358
+"3-(3,4-Dimethoxyphenyl)propanenitrile",COc1ccc(CCC#N)cc1OC,-1.9013447833000001,1,-1.869577,0.5833807
+"sodium 2,5-dichloro-4-[4-[[2-[(ethylphenylamino)sulphonyl]phenyl]azo]-4,5-dihydro-3-methyl-5-oxo-1H-pyrazol-1-yl]benzenesulphonate",CC1=NN(c2cc(Cl)c(S(=O)(=O)[O-])cc2Cl)C(=O)C1N=Nc1cccc(S(=O)(=O)NCCc2ccccc2)c1.[Na+],-2.4299809947,2,-2.3645277,0.17465518
+"disodium 3-[(E)-2-[2,4-bis(2-methylphenoxy)phenyl]diazen-1-yl]-4-hydroxy-5-(4-methylbenzenesulfonamido)naphthalene-2,7-disulfonate",Cc1ccc(S(=O)(=O)Nc2cc(S(=O)(=O)[O-])cc3c2C(=O)/C(=N/Nc2ccc(Oc4ccccc4C)cc2Oc2ccccc2C)C(S(=O)(=O)[O-])=C3)cc1.[Na+].[Na+],-2.5669690772,3,-1.7409365,0.14715198
+"octahydrocyclopenta[c]pyrrole-1,3-dione",O=C1NC(=O)C2CCCC12,0.1553573817,1,-1.1818928,0.44448504
+"(8R,9S,13S,14S,17S)-17-hydroxy-13-methyl-2,4,6,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-one",C[C@]12CC[C@@H]3C4=C(CC[C@H]3[C@@H]1CC[C@@H]2O)CC(=O)CC4,-4.947028744,1,-3.9866898,0.40986657
+"tetrasodium 7,7'-[(6-morpholin-4-yl-1,3,5-triazine-2,4-diyl)diimino]bis{4-hydroxy-3-[(4-methoxy-2-sulfonatophenyl)diazenyl]naphthalene-2-sulfonate}",COc1ccc(N/N=C2/C(=O)c3ccc(Nc4nc(Nc5ccc6c(c5)C=C(S(=O)(=O)[O-])/C(=N/Nc5ccc(OC)cc5S(=O)(=O)[O-])C6=O)nc(N5CCOCC5)n4)cc3C=C2S(=O)(=O)[O-])c(S(=O)(=O)[O-])c1.[Na+].[Na+].[Na+].[Na+],-1.8252827513999998,5,-1.6478571,0.51852304
+(2S)-2-aminopropanoic acid,CC(N)C(=O)O,0.2678986156,1,0.31430477,0.1083626
+2-[benzyl(tert-butyl)amino]-1-[4-hydroxy-3-(hydroxymethyl)phenyl]ethan-1-one hydrochloride,CC(C)(C)N(CC(=O)c1ccc(O)c(CO)c1)Cc1ccccc1.[Cl-].[H+],-1.3487765490999999,3,-0.9259554,0.5839534
+"sodium 7-amino-8-[(E)-2-{4-chloro-3-[(2,4-dimethylphenyl)sulfamoyl]phenyl}diazen-1-yl]-3-sulfonaphthalen-1-olate",Cc1ccc(NS(=O)(=O)c2cc(NNC3=C4C(=O)C=C(S(=O)(=O)[O-])C=C4C=CC3=N)ccc2Cl)c(C)c1.[Na+],-0.6308713175,2,-2.1747994,0.08993358
+dilithium(1+) ion carbonate,O=C([O-])[O-].[Li+].[Li+],-0.7546423143000001,3,0.6226753,0.16157481
+2-(2-ethoxyethoxy)ethyl prop-2-enoate,C=CC(=O)OCCOCCOCC,-0.18125100600000002,1,-0.35237545,0.20007274
+"disodium 3-[(E)-2-[4-(1-{4-[(E)-2-(1,7-dihydroxy-3-sulfonatonaphthalen-2-yl)diazen-1-yl]-3-methylphenyl}cyclohexyl)-2-methylphenyl]diazen-1-yl]-4,6-dihydroxynaphthalene-2-sulfonate",Cc1cc(C2(c3ccc(NNC4=C(S(=O)(=O)[O-])C=C5C=CC(=O)C=C5C4=O)c(C)c3)CCCCC2)ccc1NNC1=C(S(=O)(=O)[O-])C=C2C=CC(=O)C=C2C1=O.[Na+].[Na+],-0.8547884607999999,3,-1.8652653,0.29291397
+benzenesulfonic acid,O=S(=O)(O)c1ccccc1,0.8489070931,1,-0.4401042,0.2879813
+ethyl N-ethyl-N-phenylcarbamate,CCOC(=O)N(CC)c1ccccc1,0.8673994761,1,-2.4188287,0.13441022
+"1-(2,4-dihydroxy-6-{[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}phenyl)-3-(4-hydroxyphenyl)propan-1-one",O=C(CCc1ccc(O)cc1)c1c(O)cc(O)cc1O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O,-2.639897679,1,-2.7496974,0.40301025
+"4-(2-{2-amino-4-oxo-3H,4H,7H-pyrrolo[2,3-d]pyrimidin-5-yl}ethyl)benzoic acid",Nc1nc2[nH]cc(CCc3ccc(C(=O)O)cc3)c2c(=O)[nH]1,-3.5742890364999997,1,-3.4337978,0.4327707
+"2,6,10,15,19,23-hexamethyltetracosane",CC(C)CCCC(C)CCCC(C)CCCCC(C)CCCC(C)CCCC(C)C,-5.1490404299,1,-7.6030474,0.7564078
+"4-(2-hydroxyethoxy)benzene-1,3-diaminium sulfate",Nc1ccc(OCCO)c(N)c1,-0.2337041755,1,-1.4499081,0.4372007
+2-methylprop-2-enoic acid,C=C(C)C(=O)O,0.0562733679,1,0.2815464,0.20677355
+sodium hydrogen carbonate,O=C([O-])O.[Na+],0.0579609271,2,-0.456436,0.21125218
+2-[(2-hydroxyethyl)amino]ethan-1-ol,OCCNCCO,0.9577927941,1,1.008423,0.28563264
+dipotassium carbonate,O=C([O-])O.[K+],0.9537476957,2,-0.21403304,0.2779198
+3-methylbut-3-en-1-ol,C=C(C)CCO,0.0190678934,1,-0.054958772,0.21703823
+4-methylaniline,Cc1ccc(N)cc1,-1.0477452605,1,-1.1307085,0.3848857
+disodium 6-amino-5-[(E)-2-[4-(2-bromoprop-2-enamido)-2-(4-methyl-3-sulfonatobenzenesulfonyl)phenyl]diazen-1-yl]naphthalene-2-sulfonate,C=C(Br)C(=O)Nc1ccc(N=Nc2c(N)ccc3cc(S(=O)(=O)[O-])ccc23)c(S(=O)(=O)c2ccc(C)c(S(=O)(=O)[O-])c2)c1.[Na+].[Na+],-1.8948362305000002,3,-1.2234479,0.22885288
+2-ethoxyphenol,CCOc1ccccc1O,-1.1714515037,1,-1.1906605,0.089096226
+4-hydroxy-3-methoxybenzaldehyde,COc1cc(C=O)ccc1O,-1.2280265929,1,-1.7680387,0.23613007
+2-methylbut-3-yn-2-amine,C#CC(C)(C)N,1.0316559884,1,0.053228546,0.6229104
+"disodium 2-[(5-carbamoyl-1-ethyl-2-hydroxy-4-methyl-6-oxo-1,6-dihydropyridin-3-yl)diazenyl]-4-({4-[(2-chloro-5-sulfonatophenyl)amino]-6-fluoro-1,3,5-triazin-2-yl}amino)benzenesulfonate",CCN1C(=O)C(C(N)=O)=C(C)/C(=N/Nc2cc(Nc3nc(F)nc(Nc4cc(S(=O)(=O)[O-])ccc4Cl)n3)ccc2S(=O)(=O)[O-])C1=O.[Na+].[Na+],-0.9210343837,3,-1.8087142,0.738031
+(3-chloro-2-hydroxypropyl)trimethylazanium chloride,C[N+](C)(C)CC(O)CCl.[Cl-],0.6474063078,2,1.0731555,0.31747553
+sodium 4-methylbenzene-1-sulfonate,Cc1ccc(S(=O)(=O)[O-])cc1.[Na+],0.6245331513,2,-0.9987984,0.27682385
+3-oxo-N-phenylbutanamide,CC(=O)CC(=O)Nc1ccccc1,-1.2990810634999999,1,-1.8747412,0.21846056
+calcium bis(2-ethylhexanoate),CCCCC(CC)C(=O)[O-].CCCCC(CC)C(=O)[O-].[Ca+2],-1.5917155587,3,-3.0461903,0.8490416
+"2,6-dimethylaniline",Cc1cccc(C)c1N,-1.167514488,1,-0.7911588,0.51876456
+"sodium 1,4-bis[(2-ethylhexyl)oxy]-1,4-dioxobutane-2-sulfonate",CCCCC(CC)COC(=O)CC(C(=O)OCC(CC)CCCC)S(=O)(=O)[O-].[Na+],-1.7357141887,2,-1.3434559,0.40621665
+potassium 4-(acetoacetylamino)benzenesulfonate,CC(=O)CC(=O)Nc1ccc(S(=O)(=O)[O-])cc1.[K+],0.4217473345,2,-0.9963131,0.24685548
+"1,4-dimethyl (2Z)-but-2-enedioate",COC(=O)/C=C\C(=O)OC,-0.26720487589999997,1,-0.54722756,0.3793886
+"2-methylbenzene-1,4-diol",Cc1cc(O)ccc1O,-0.20741751739999997,1,-0.50767004,0.29338074
+"1,3-dimethylurea",CNC(=O)NC,0.9386362339000001,1,1.2399592,0.30409643
+sodium 3-[(2-carboxyethyl)(2-ethylhexyl)amino]propanoate,CCCCC(CC)CN(CCC(=O)[O-])CCC(=O)O.[Na+],0.4104692649,2,-0.07897983,0.17165767
+acrylic acid,C=CC(=O)O,0.0059673299,1,0.2440155,0.21799001
+methanamine,CN,1.3686434781999999,1,0.100406505,0.33525473
+"benzene-1,4-diol",Oc1ccc(O)cc1,-0.1967366109,1,0.0103687765,0.18601765
+"propan-2-yl 2,2,2-trifluoroacetate",CC(C)OC(=O)C(F)(F)F,-1.336078753,1,-1.3267782,0.17589103
+(2E)-but-2-enedioic acid,O=C(O)/C=C/C(=O)O,-1.2196294277,1,-0.57282394,0.35408717
+diammonium dihydrogen 2-({2-[bis(carboxylatomethyl)amino]ethyl}(carboxylatomethyl)amino)acetate,O=C([O-])CN(CCN(CC(=O)[O-])CC(=O)O)CC(=O)O.[NH4+].[NH4+],0.3226990562,3,-0.2462682,0.7218275
+(2R)-2-(2-chlorophenyl)-2-hydroxyacetic acid,O=C(O)[C@H](O)c1ccccc1Cl,-0.43902790049999996,1,-1.2993819,0.16822568
+2-amino-3-sulfanylpropanoic acid hydrochloride,N[C@@H](CS)C(=O)O.[Cl-].[H+],0.6219271018,3,0.04294262,0.45381266
+sodium 3-({3-methoxy-4-[(4-methoxyphenyl)diazenyl]phenyl}diazenyl)benzenesulfonate,COc1ccc(N=Nc2ccc(N=Nc3cccc(S(=O)(=O)[O-])c3)cc2OC)cc1.[Na+],-0.8354591701,2,-1.7463531,0.37516016
+3-methylbut-2-en-1-ol,CC(C)=CCO,-0.128994642,1,-0.14156452,0.39631602
+sodium hydrogen (2S)-2-aminobutanedioate,N[C@@H](CC(=O)O)C(=O)[O-].[Na+],0.6099273323,2,-0.009546327,0.45627955
+sodium 4(or 5)-methyl-1H-benzotriazolide,Cc1cccc2n[n-]nc12.[Na+],0.6051674279,2,-0.90001094,0.2904301
+calcium dipropanoate,CCC(=O)[O-].CCC(=O)[O-].[Ca+2],-0.4769347221,3,-0.48659497,0.67931616
+acetic acid,CC(=O)O,1.0017178079,1,0.6407705,0.44026887
+"N,2,3-trimethyl-2-(propan-2-yl)butanamide",CNC(=O)C(C)(C(C)C)C(C)C,-1.3948677058,1,-1.5616372,0.38484973
+carbonyl dichloride,O=C(Cl)Cl,-1.1608458422,1,-0.48982197,0.19037935
+benzaldehyde,O=Cc1ccccc1,-1.2095723109,1,-1.3203533,0.31410694
+2-hydroperoxy-2-(2-hydroperoxybutan-2-ylperoxy)butane,CCC(C)(OO)OOC(C)(CC)OO,-1.5077732457,1,-1.0403055,0.8017933
+ethyl 2-methylpropanoate,CCOC(=O)C(C)C,-1.2554968887,1,-0.7073663,0.18236692
+2-amino-5-methylbenzene-1-sulfonic acid,Cc1ccc(N)c(S(=O)(=O)O)c1,-1.4942009905000002,1,-1.6501459,0.41473797
+"2-hydroxypropane-1,2,3-tricarboxylic acid",O=C(O)CC(O)(CC(=O)O)C(=O)O,0.4768431239,1,0.25237402,0.106686205
+potassium hydrogen tartarate,O=C([O-])[C@H](O)[C@@H](O)C(=O)O.[K+],0.47362379439999996,2,0.093409106,0.48171407
+2-{[4-(oxiran-2-ylmethoxy)butoxy]methyl}oxirane,C(CCOCC1CO1)COCC1CO1,-0.5608137387,1,0.005990648,0.35090905
+1-butoxypropan-2-ol,CCCCOCC(C)O,-0.4052379668,1,-0.20355673,0.17125241
+"hexane-1,6-diol",OCCCCCCO,1.6264407184,1,-0.15444393,0.25751162
+2-chloroaniline,Nc1ccccc1Cl,-1.3575741458000001,1,-1.6250334,0.24561612
+"sodium 2-{[4-(cyclohexylamino)-9,10-dioxo-9,10-dihydroanthracen-1-yl]amino}-5-ethoxybenzene-1-sulfonate",CCOc1cccc2c1C(=O)c1c(NC3CCCCC3)ccc(Nc3ccccc3S(=O)(=O)[O-])c1C2=O.[Na+],-1.9878367861000001,2,-2.3497205,0.4053106
+"oxydipropane-1,2-diyl bisacrylate",C=CC(=O)OC(C)COCC(C)OC(=O)C=C,-1.6682980883,1,-2.121982,0.38961107
+"2-methylbenzene-1,4-diamine; sulfuric acid",Cc1cc(N)ccc1N.O=S(=O)(O)O,-1.641347932,2,-1.4770079,0.39773485
+3-(trifluoromethyl)aniline,Nc1cccc(C(F)(F)F)c1,-1.5081956213999999,1,-2.0194576,0.41546783
+potassium 4-(propan-2-yl)benzene-1-sulfonate,CC(C)c1ccc(S(=O)(=O)[O-])cc1.[K+],0.3208872115,2,-0.9136766,0.26021606
+sodium 4-(propan-2-yl)benzene-1-sulfonate,CC(C)c1ccc(S(=O)(=O)[O-])cc1.[Na+],0.3460227367,2,-0.8502062,0.31934196
+"2,2-bis(hydroxymethyl)butanoic acid",CCC(CO)(CO)C(=O)O,0.5168038544,1,0.41945535,0.39990044
+(2S)-3-methyl-2-[pentanoyl-[[4-[2-(2H-tetrazol-5-yl)phenyl]phenyl]methyl]amino]butanoic acid,CCCCC(=O)N(Cc1ccc(-c2ccccc2-c2nn[nH]n2)cc1)[C@H](C(=O)O)C(C)C,-2.7359260939,1,-4.41943,0.38848004
+2-[(2-hydroxyethyl)(phenyl)amino]ethan-1-ol,OCCN(CCO)c1ccccc1,-0.5833809314,1,-0.9829634,0.124328926
+ethyl methyl carbonate,CCOC(=O)OC,-0.3444506814,1,-0.16523561,0.15671891
+butyl 2-hydroxyacetate,CCCCOC(=O)CO,-0.4583389122,1,-0.48238677,0.25439253
+"2-butyl-1,3-diazaspiro[4.4]non-1-en-4-one 2-butyl-1,3-diazaspiro[4.4]non-2-en-4-one dihydrochloride",CCCCC1=NC(=O)C2(CCCC2)N1.CCCCC1=NC2(CCCC2)C(=O)N1.Cl.Cl,-1.019613944,4,-3.0738354,1.0973212
+sodium 4-(methoxycarbonyl)phenolate,COC(=O)c1ccc([O-])cc1.[Na+],0.3803001877,2,-0.8153561,0.35385498
+"2,5-dihydrofuran-2,5-dione",O=C1C=CC(=O)O1,0.6181158071,1,-0.2814738,0.18348163
+octan-1-amine dibutyl sulfanylphosphonate,CCCCCCCCN.CCCCOP(=O)(S)OCCCC,-1.8796973024,2,-1.6016201,0.944973
+"4-amino-N-tert-butyl-5-oxo-3-(propan-2-yl)-4,5-dihydro-1H-1,2,4-triazole-1-carboxamide",CC(C)c1nn(C(=O)NC(C)(C)C)c(=O)n1N,-1.7188473974,1,-2.7452652,0.550761
+4-(4-hydroxyphenyl)butan-2-one,CC(=O)CCc1ccc(O)cc1,-1.5520409413,1,-1.753019,0.43313786
+"2,2'-({4-[(2-hydroxyethyl)amino]-3-nitrophenyl}imino)diethanol",O=[N+]([O-])c1cc(N(CCO)CCO)ccc1NCCO,-1.7953855716,1,-1.9682993,0.36533982
+tetrasodium 8-[[4-[(4-amino-3-sulphonatophenyl)azo]-6-sulphonatonaphthyl]azo]-5-[[6-(benzoylamino)-1-hydroxy-3-sulphonato-2-naphthyl]azo]naphthalene-2-sulphonate,Nc1ccc(N=Nc2ccc(N=Nc3ccc(N/N=C4/C(=O)c5ccc(NC(=O)c6ccccc6)cc5C=C4S(=O)(=O)[O-])c4ccc(S(=O)(=O)[O-])cc34)c3ccc(S(=O)(=O)[O-])cc23)cc1S(=O)(=O)[O-].[Na+].[Na+].[Na+].[Na+],-2.3935953584,5,-1.1225874,0.54976577
+"N,N-dimethyloctanamide",CCCCCCCC(=O)N(C)C,-1.6002483409000001,1,-2.0661952,0.28691033
+"(1-methyl-1,2-ethanediyl)bis[oxy(methyl-2,1-ethanediyl)] diacrylate",C=CC(=O)OC(C)COCC(C)OCC(C)OC(=O)C=C,-1.8755690909,1,-2.319808,0.43992567
+2-(dibutylamino)ethan-1-ol,CCCCN(CCO)CCCC,-1.6367385713999998,1,-1.105867,0.35631713
+diaminotoluene,Cc1cc(N)ccc1N,-0.5071845321,1,-0.59929776,0.29683286
+sodium (dimethylcarbamothioyl)sulfanide,CN(C)C(=S)[S-].[Na+],0.41689219240000003,2,0.24707532,0.39917958
+aniline,Nc1ccccc1,-0.42501689530000003,1,-0.8243414,0.33148435
+"hexasodium 8-{[(2E)-6-chloro-4-[(4-{[(4Z)-6-chloro-4-({8-oxido-6-sulfo-3-sulfonato-7-[(E)-2-(2-sulfonatophenyl)diazen-1-yl]naphthalen-1-yl}imino)-4,5-dihydro-1,3,5-triazin-2-yl]amino}phenyl)amino]-1,2-dihydro-1,3,5-triazin-2-ylidene]amino}-3-sulfo-6-sulfonato-2-[(E)-2-(2-sulfonatophenyl)diazen-1-yl]naphthalen-1-olate",O=C1/C(=N\Nc2ccccc2S(=O)(=O)[O-])C(S(=O)(=O)[O-])=Cc2cc(S(=O)(=O)[O-])cc(Nc3nc(Cl)nc(Nc4ccc(Nc5nc(Cl)nc(Nc6cc(S(=O)(=O)[O-])cc7c6C(=O)/C(=N\Nc6ccccc6S(=O)(=O)[O-])C(S(=O)(=O)[O-])=C7)n5)cc4)n3)c21.[Na+].[Na+].[Na+].[Na+].[Na+].[Na+],-0.6303809029,7,-0.65909183,0.85898966
+sodium 2-[(2-aminoethyl)amino]ethanesulfonate,NCCNCCS(=O)(=O)[O-].[Na+],0.24453595420000002,2,0.28473616,0.5850969
+4-fluoroaniline,Nc1ccc(F)cc1,-0.5272743845000001,1,-1.0566958,0.3260349
+N-isopropyl-2-methylacrylamide,C=C(C)C(=O)NC(C)C,-0.6201428843,1,-0.7516912,0.14497681
+carbamimidoylsulfinic acid,N=C(N)S(=O)O,-0.5567928158,1,-0.5622685,0.3435047
+tert-butyl 2-methylpropaneperoxoate,CC(C)C(=O)OOC(C)(C)C,-1.6070025668,1,-1.7483356,0.30814475
+"(2,2-dimethoxyethyl)benzene",COC(Cc1ccccc1)OC,-1.6296186709,1,-2.0501618,0.2343309
+"3-[(4-hydroxy-3-methoxyphenyl)methyl]pentane-2,4-dione",COc1cc(CC(C(C)=O)C(C)=O)ccc1O,-1.7863659491,1,-2.4088988,0.33224198
+2-(2-{2-[(2-methylprop-2-enoyl)oxy]ethoxy}ethoxy)ethyl 2-methylprop-2-enoate,C=C(C)C(=O)OCCOCCOCCOC(=O)C(=C)C,-1.9005552518000002,1,-1.1625277,0.44773975
+"1,1,2-trichloroethane",ClCC(Cl)Cl,-1.5811040628,1,-1.3728558,0.14200948
+"2,3,5-trimethylbenzene-1,4-diol",Cc1cc(O)c(C)c(C)c1O,-1.6383266335,1,-1.6394851,0.18958174
+[2-(4-aminobenzenesulfonyl)ethoxy]sulfonic acid,Nc1ccc(S(=O)(=O)CCOS(=O)(=O)O)cc1,-1.9051186702,1,-1.1125389,0.33072248
+2-(trifluoromethyl)aniline,Nc1ccccc1C(F)(F)F,-1.6756867087,1,-2.0015411,0.2072287
+N-(2-methoxyphenyl)-3-oxobutanamide,COc1ccccc1NC(=O)CC(C)=O,-1.8059055211000001,1,-2.1209936,0.33449525
+1-[2-(2-butoxyethoxy)ethoxy]butane,CCCCOCCOCCOCCCC,-1.8620060840000001,1,-1.2928084,0.50858545
+5-methylheptan-3-one,CCC(=O)CC(C)CC,-1.630817582,1,-1.834129,0.31847742
+chlorodifluoromethane,FC(F)Cl,-1.4597341592,1,-1.1411266,0.14824006
+"N,N-bis(carboxymethyl)-L-glutamic acid",O=C(O)CCC(C(=O)O)N(CC(=O)O)CC(=O)O,0.043603803899999995,1,-0.44537863,0.34032008
+2-amino-3-(phosphonooxy)propanoic acid,N[C@@H](COP(=O)(O)O)C(=O)O,-0.8149408723,1,-0.37763223,0.11164891
+pivalic acid,CC(C)(C)C(=O)O,-0.5635618856,1,-0.3554925,0.24213383
+"2-bromo-2-nitropropane-1,3-diol",O=[N+]([O-])C(Br)(CO)CO,0.1271308568,1,0.0017916679,0.27521497
+4-methylpent-3-en-2-one,CC(=O)C=C(C)C,-0.560826234,1,-0.6058984,0.12804481
+4-chlorophenol,Oc1ccc(Cl)cc1,-0.6876597172,1,-1.232154,0.20652075
+2-phenoxyethan-1-ol,OCCOc1ccccc1,-0.742461176,1,-1.0595262,0.132276
+potassium hydrogen oxalate,O=C([O-])C(=O)O.[K+],-0.7096904801,2,-0.04926033,0.32609364
+N'-acetylacetohydrazide,CC(=O)NNC(C)=O,0.3286681761,1,-0.11321626,0.34477913
+aniline; formaldehyde,C=O.Nc1ccccc1,-2.0040922179,2,-2.5595424,0.1913817
+pentan-2-ol,CCCC(C)O,-0.2541408245,1,-0.23686834,0.106257774
+"sodium 1-(3,4-dihydro-6-methyl-2,4-dioxo-2H-pyran-3-ylidene)ethanolate",CC(=O)[c-]1c(=O)cc(C)oc1=O.[Na+],0.0845613317,2,-0.18891469,0.49638537
+benzoate; diaminomethylideneazanium,N[C+](N)N.O=C([O-])c1ccccc1,0.0050162556,2,-1.6711321,0.34979436
+guanidine hydrochloride,N=C(N)N.[Cl-].[H+],1.3522850438999998,3,0.016468,0.42445204
+"disodium 3,3'-[[6-[bis(2-hydroxyethyl)amino]-1,3,5-triazine-2,4-diyl]bis[imino(3-methoxy-4,1-phenylene)azo]]bis[benzenesulphonate]",COc1cc(N=Nc2cccc(S(=O)(=O)[O-])c2)ccc1Nc1nc(Nc2ccc(N=Nc3cccc(S(=O)(=O)[O-])c3)cc2OC)nc(N(CCO)CCO)n1.[Na+].[Na+],-1.6008155248,3,-1.419911,0.4815902
+methyl 3-sulfanylpropanoate,COC(=O)CCS,-0.7575876082999999,1,-0.52379256,0.31121635
+prop-2-enal,C=CC=O,0.5693792548,1,0.16551414,0.21416655
+benzoic acid,O=C(O)c1ccccc1,-1.619929844,1,-1.4175079,0.08153358
+benzyl formate,O=COCc1ccccc1,-1.6731198028999998,1,-2.268704,0.24406724
+1-carbamimidamido-N-(2-methylphenyl)methanimidamide,Cc1ccccc1N=C(N)N=C(N)N,-1.8422414993,1,-1.7301743,0.285838
+N-(2-methylphenyl)-3-oxobutanamide,CC(=O)CC(=O)Nc1ccccc1C,-1.8501922609,1,-2.1601353,0.07681351
+[1-(carbamoylamino)-2-methylpropyl]urea,CC(C)C(NC(N)=O)NC(N)=O,-1.8096943587,1,-1.3406951,0.48773956
+"2,2'-(1,3-phenylene)dipropan-2-ol",CC(C)(O)c1cccc(C(C)(C)O)c1,-1.8635330455,1,-1.6711876,0.44689587
+2-ethyl-6-methylaniline,CCc1cccc(C)c1N,-1.7061271762,1,-1.2849112,0.43278185
+"diallyl oxydiethane-2,1-diyl biscarbonate",C=CCOC(=O)OCCOCCOC(=O)OCC=C,-2.0652647201,1,-1.8882706,0.5602534
+3-hydroxy-4-methoxybenzaldehyde,COc1ccc(C=O)cc1O,-1.8262432451,1,-1.816623,0.12062607
+2-nitrophenol,O=[N+]([O-])c1ccccc1O,-1.8029142358,1,-2.0638716,0.15911753
+"1-(2,6-dimethylphenoxy)acetone",CC(=O)COc1c(C)cccc1C,-1.9185447838999998,1,-2.0237489,0.55171376
+tert-butyl prop-2-enoate,C=CC(=O)OC(C)(C)C,-1.8045937153,1,-1.6562812,0.23132706
+4-amino-3-methylphenol,Cc1cc(O)ccc1N,-1.7894220529,1,-0.99380064,0.1863455
+"2-methylbenzene-1,3-diol",Cc1c(O)cccc1O,0.1927727267,1,-0.66959196,0.33518326
+2-methylbut-3-en-2-ol,C=CC(C)(C)O,0.351057238,1,-0.14387116,0.22221932
+dilithium(1+) ion decanedioate,O=C([O-])CCCCCCCCC(=O)[O-].[Li+].[Li+],-0.0473478928,3,-1.5488961,0.35900745
+dilithium(1+) ion nonanedioate,O=C([O-])CCCCCCCC(=O)[O-].[Li+].[Li+],-0.017921985,3,-1.0640076,0.3002066
+A mixture of RR and RS isomers of: (2-(2-methoxy-1-methyl)ethoxy)-1-methylethyl acetate; (2-(2-methoxy-2-methyl)ethoxy)-1-methylethyl acetate; (2-(2-methoxy-2-methyl)ethoxy)-2-methylethyl acetate; (2-(2-methoxy-1-methyl)ethoxy)-2-methylethyl acetate,CCC(OCCCOC)OC(C)=O,-0.0168484647,1,-1.0941747,0.22297524
+sodium nonyl sulfate,CCCCCCCCCOS(=O)(=O)[O-].[Na+],-0.1361989598,2,-0.5056039,0.21307863
+4-ethoxyaniline,CCOc1ccc(N)cc1,-0.8608353259999999,1,-1.4574654,0.34225422
+"trisodium trihydrogen 5,5',5''-(1,3,5-triazine-2,4,6-triyltriimino)tris[5-sulphonatosalicylate]",O=C(O)C1=CC(Nc2nc(NC3(S(=O)(=O)[O-])C=C(C(=O)O)C(O)=CC3)nc(NC3(S(=O)(=O)[O-])C=C(C(=O)O)C(O)=CC3)n2)(S(=O)(=O)[O-])CC=C1O.[Na+].[Na+].[Na+],-0.6896460114,4,-0.6782993,0.51654834
+methoxyethene,C=COC,-0.5310304973,1,-0.0074508665,0.31540993
+ethyl 2-chloro-3-oxobutanoate,CCOC(=O)C(Cl)C(C)=O,-0.9859492465,1,-0.7179461,0.29862407
+1-(diethylamino)propan-2-ol,CCN(CC)CC(C)O,0.1021113643,1,0.5265924,0.15465727
+ethanethioamide,CC(N)=S,0.3363395335,1,0.08191004,0.12531829
+1-methoxypropan-2-yl acetate,COCC(C)OC(C)=O,0.0830232388,1,0.029058695,0.39815977
+"5,8,11,13,16,19-hexaoxatricosane",CCCCOCCOCCOCOCCOCCOCCCC,-1.3016357756999999,1,0.01176219,0.7310229
+2-aminobenzamide,NC(=O)c1ccccc1N,-0.9139223167,1,-1.479275,0.14890642
+1-cyanoprop-2-en-1-yl acetate,C=CC(C#N)OC(C)=O,-0.8986939452,1,-0.6252765,0.31306028
+2-(1-methylcarbamimidamido)acetic acid,CN(CC(=O)O)C(=N)N,-0.9387416733,1,-0.05572357,0.19254065
+[(4-sulfamoylphenyl)amino]azanium chloride,NNc1ccc(S(N)(=O)=O)cc1.[Cl-].[H+],-0.1912743698,3,-1.4756378,0.23731472
+"2-[7-(diethylamino)-2-oxo-2H-1-benzopyran-3-yl]-1,3-dimethyl-1H-benzimidazolium chloride",CCN(CC)c1ccc2cc(-c3n(C)c4ccccc4[n+]3C)c(=O)oc2c1.[Cl-],-1.4505613752000002,2,-1.3046557,0.5417085
+disodium 3-[(E)-2-{3-methoxy-4-[({2-methoxy-4-[(E)-2-(3-sulfonatophenyl)diazen-1-yl]phenyl}carbamoyl)amino]phenyl}diazen-1-yl]benzene-1-sulfonate,COc1cc(N=Nc2cccc(S(=O)(=O)[O-])c2)ccc1NC(=O)Nc1ccc(N=Nc2cccc(S(=O)(=O)[O-])c2)cc1OC.[Na+].[Na+],-0.714875651,3,-1.3799088,0.41868085
+1-hydroxypropan-2-yl 2-methylprop-2-enoate 2-hydroxypropyl 2-methylprop-2-enoate,C=C(C)C(=O)OC(C)CO,-0.044931546100000004,1,-0.053234912,0.19908673
+"3,3'-[azoxybis[(2-methoxy-p-phenylene)azo]]bis[4,5-dihydroxynaphthalene-2,7-disulphonic] acid, lithium sodium salt",COC1=C/C(=N/N(O)c2ccc(N/N=C3/C(=O)c4c(O)cc(S(=O)(=O)[O-])cc4C=C3S(=O)(=O)[O-])c(OC)c2)C=C/C1=N/N=C1\C(=O)c2c(O)cc(S(=O)(=O)[O-])cc2C=C1S(=O)(=O)[O-].[Li+].[Li+].[Na+].[Na+],-0.9094796776999999,5,-1.5310934,0.5062465
+"1,4-dimethyl butanedioate",COC(=O)CCC(=O)OC,-0.0752231636,1,-0.16303912,0.24573107
+calcium bis((2Z)-4-oxopent-2-en-2-olate),CC(=O)[CH-]C(C)=O.CC(=O)[CH-]C(C)=O.[Ca+2],-1.2665270421,3,-1.1985774,0.8059143
+2-methylbutan-2-ol,CCC(C)(C)O,0.1266596907,1,0.3292597,0.3104672
+"5-(benzoylamino)-3-[[5-[[(5-chloro-2,6-difluoro-4-pyrimidinyl)amino]methyl]-1-sulpho-2-naphthyl]azo]-4-hydroxynaphthalene-2,7-disulphonic acid, lithium sodium salt",O=C(Nc1cc(S(=O)(=O)[O-])cc2c1C(=O)/C(=N/Nc1ccc3c(CNc4nc(F)nc(F)c4Cl)cccc3c1S(=O)(=O)[O-])C(S(=O)(=O)[O-])=C2)c1ccccc1.[Li+].[Na+].[Na+],-0.8900865081,4,-1.4735415,0.45460632
+2-hydroxy-4-(methylsulfanyl)butanenitrile,CSCCC(O)C#N,-0.07654114990000001,1,-0.33959332,0.43519634
+3-methylbut-2-enal,CC(C)=CC=O,0.1165037469,1,-0.3496252,0.2612844
+"3,5-dimethylhex-1-yn-3-ol",C#CC(C)(O)CC(C)C,-1.0365979243,1,-0.8018839,0.2924085
+6-chlorohexan-1-ol,OCCCCCCCl,-1.0824421952,1,-1.6013613,0.40736887
+suberonitrile,N#CCCCCCCC#N,-1.0810922867000001,1,-1.2312429,0.4321201
+"2-phenyl-4,5-dihydro-1H-imidazole",c1ccc(C2=[NH+]CCN2)cc1,-1.1265180752,1,-1.3567913,0.5076247
+disodium 2-[carboxymethyl-[2-[carboxymethyl-(2-oxido-2-oxoethyl)amino]ethyl]amino]acetate,O=C([O-])CN(CCN(CC(=O)[O-])CC(=O)O)CC(=O)O.[Na+].[Na+],-0.5054187441,3,-0.6012579,0.60810274
+3-methylpent-1-yn-3-ol,C#CC(C)(O)CC,0.0167319924,1,-0.06375494,0.2955727
+hexanedihydrazide,NNC(=O)CCCCC(=O)NN,-0.2324579511,1,-0.6869563,0.34709662
+"2,2'-sulfanediyldiethanol",OCCSCCO,0.9129678895000001,1,0.47605973,0.123327725
+"2,6-dimethylmorpholine",O.O=C(O)CC(O)(CC(=O)O)C(=O)O,0.6774954055,2,-0.024546623,0.2530198
+2-[(2-hydroxyethyl)(methyl)amino]ethan-1-ol,CN(CCO)CCO,0.9238549272,1,0.82087725,0.38546243
+2-chloroethan-1-ol,OCCCl,1.0941285967,1,0.4876247,0.22341628
+3-(dimethylamino)propan-1-ol,CN(C)CCCO,0.9864676175,1,0.5814821,0.13228312
+"3-methyl-1-vinyl-2,3-dihydro-1H-imidazol-1-ium methyl sulfate",C=Cn1cc[n+](C)c1.COS(=O)(=O)[O-],0.6570840829,2,0.1417788,0.4964305
+4-hydroxybutyl prop-2-enoate,C=CC(=O)OCCCCO,0.8411251015000001,1,-0.45312625,0.27527794
+"butane-1,2-diol",CCC(O)CO,1.0451691789,1,0.6636351,0.056503814
+"butane-2,3-diol",C[C@H](O)[C@@H](C)O,1.0451691789,1,0.59535307,0.17925976
+formamide,NC=O,1.3463919758,1,0.6526598,0.36571375
+methylhydrazine,CNN,1.3365535082,1,0.6688768,0.3082106
+"pentane-1,2-diol",CCCC(O)CO,0.9823448956,1,0.2940479,0.25355583
+"propane-1,2-diamine",CC(N)CN,1.1300235759000001,1,1.1357485,0.39284706
+3-aminobenzenesulfonic acid,Nc1cccc(S(=O)(=O)O)c1,-1.2051065795,1,-1.2905949,0.26472217
+1-hydroxy-1-phenylacetone,CC(=O)C(O)c1ccccc1,-1.1766034243999999,1,-0.8761778,0.26998463
+"3,3,3-tribromo-2,2-dimethylpropan-1-ol",OCC(CBr)(CBr)CBr,-2.2261095189,1,-2.5568802,0.21709862
+strontium tartarate,O=C(O)C(O)C(O)C(=O)O.[Sr],-2.1065271998,2,0.18215246,0.30797774
+"2,4,7,9-tetramethyldec-5-yne-4,7-diol",CC(C)CC(C)(O)C#CC(C)(O)CC(C)C,-2.1243507639,1,-2.0833313,0.35484728
+butyl prop-2-enoate,C=CC(=O)OCCCC,-1.8773408513,1,-1.6468397,0.18854363
+"1'-(phenylmethyl)-[1,4'-bipiperidine]-4'-carbonitrile",N#CC1([NH+]2CCCCC2)CC[NH+](Cc2ccccc2)CC1,-2.2459922106,1,-1.8751854,0.5939568
+3-(diethylamino)phenol,CCN(CC)c1cccc(O)c1,-2.0112787971,1,-1.8632212,0.31685495
+methyl 2-[(1E)-cyclopentylidene]acetate,COC(=O)C=C1CCCC1,-1.9425722691999998,1,-1.9974334,0.3020765
+fluorobenzene,Fc1ccccc1,-1.7924097659,1,-1.6288322,0.1712751
+"2,2-dimethyl-3-phenylpropan-1-ol",CC(C)(CO)Cc1ccccc1,-2.0423138216,1,-2.4671235,0.16743816
+tetraethyl silicate,CCO[Si](OCC)(OCC)OCC,-2.1455655453999998,1,-2.0195718,0.86317307
+"2,2'-(octylimino)diethanol",CCCCCCCCN(CCO)CCO,-2.1910376032,1,-1.4847147,0.46999443
+5-nitroisophthalic acid,O=C(O)c1cc(C(=O)O)cc([N+](=O)[O-])c1,-2.178419855,1,-1.8439289,0.23663871
+"sodium 1-amino-9,10-dihydro-4-[[4-[[(4-methylphenyl)sulphonyl]oxy]phenyl]amino]-9,10-dioxoanthracene-2-sulphonate",Cc1ccc(S(=O)(=O)Oc2ccc(Nc3cc(S(=O)(=O)[O-])c(N)c4c3C(=O)c3ccccc3C4=O)cc2)cc1.[Na+],-2.6221984752000003,2,-2.2302585,0.29000604
+ethyl [(4-methylphenyl)sulfonyl]carbamate,CCOC(=O)NS(=O)(=O)c1ccc(C)cc1,-2.2430987475,1,-2.4769936,0.27349418
+calcium bis(2-methyloctanoate),CCCCCCCCC(=O)[O-].CCCCCCCCC(=O)[O-].[Ca+2],-2.412949573,3,-4.489763,0.8225548
+"N,N-dimethylnonanamide",CCCCCCCCC(=O)N(C)C,-2.1440495587,1,-2.666064,0.31439108
+sodium 2-(dodecanoyloxy)ethanesulfonate,CCCCCCCCCCCC(=O)OCCS(=O)(=O)[O-].[Na+],-2.4084792453,2,-1.3673592,0.35291725
+2-[(4-amino-2-nitrophenyl)amino]ethan-1-ol,Nc1ccc(NCCO)c([N+](=O)[O-])c1,-2.1910899756,1,-2.273442,0.33004427
+"disodium 5,5'-[propane-2,2-diylbis(4,1-phenyleneoxysulfonyl-2,1-phenylenediazene-2,1-diyl)]bis(6-amino-4-hydroxynaphthalene-2-sulfonate)",CC(C)(c1ccc(OS(=O)(=O)c2cccc(NNC3=C4C(=O)C=C(S(=O)(=O)O)C=C4C=CC3=N)c2)cc1)c1ccc(OS(=O)(=O)c2cccc(NNC3=C4C(=O)C=C(S(=O)(=O)O)C=C4C=CC3=N)c2)cc1.[Na+].[Na+],-2.9562873167,3,-2.5089974,0.59414846
+3-(4-methoxyphenyl)-2-methylpropanal,COc1ccc(CC(C)C=O)cc1,-2.24666187,1,-2.4270291,0.5430261
+"N-(2,4,4-trimethylpentan-2-yl)prop-2-enamide",C=CC(=O)NC(C)(C)CC(C)(C)C,-2.2588292444999998,1,-3.0065067,0.6116323
+6-methyloct-5-en-2-one,CC/C(C)=C/CCC(C)=O,-2.1925860364,1,-1.9177281,0.5374346
+N-(2-chlorophenyl)-3-oxobutanamide,CC(=O)CC(=O)Nc1ccccc1Cl,-2.4065360765,1,-2.5249004,0.18597513
+"2,4-diethyl-3-propylpentane-1,5-diol; 2,4-diethyloctan-1-ol; 2-ethylhexan-1-ol; 2-ethylhexane-1,3-diol",CCCC(C(CC)CO)C(CC)CO.CCCC(O)C(CC)CO.CCCCC(CC)CC(CC)CO.CCCCC(CC)CO,-2.9252846689,4,-5.034527,0.47756714
+"buta-1,3-diene",C=CC=C,-1.8668457003,1,-1.8312874,0.18269461
+"3,5,5-trimethylhexanoic acid",CC(CC(=O)O)CC(C)(C)C,-2.3542209788,1,-2.2333038,0.37115625
+2-methyl-1-phenylpropan-1-one,CC(C)C(=O)c1ccccc1,-2.35661526,1,-2.1689348,0.24309956
+3-amino-2-hydroxy-5-nitrobenzoic acid,Nc1cc([N+](=O)[O-])cc(C(=O)O)c1O,-2.4907790333,1,-2.3079088,0.32469472
+"4-amino-5-methoxy-N,2-dimethylbenzenesulfonamide",CNS(=O)(=O)c1cc(OC)c(N)cc1C,-2.5769433589,1,-2.4973307,0.29823795
+4-tert-butylphenol,CC(C)(C)c1ccc(O)cc1,-2.3914008137000002,1,-2.767112,0.2933377
+ethyl 2-methylbutanoate,CCOC(=O)C(C)CC,-2.3364163688999997,1,-1.4739926,0.21178705
+"1,6-bis[2-(2-butoxyethoxy)ethyl] hexanedioate",CCCCOCCOCCOC(=O)CCCCC(=O)OCCOCCOCCCC,-2.8821848863999997,1,-3.4536567,0.582784
+1-methoxy-4-methylbenzene,COc1ccc(C)cc1,-2.3395421012999997,1,-2.2739005,0.44110498
+N-[3-(morpholin-4-yl)propyl]naphthalen-1-amine,c1ccc2c(NCCCN3CCOCC3)cccc2c1,-2.702803349,1,-3.0362098,0.5022575
+isobutyl 2-chloropropanoate,CC(C)COC(=O)[C@H](C)Cl,-2.5175442498,1,-1.8727471,0.2042954
+4-methylene-2-(2-methylprop-1-en-1-yl)tetrahydro-2H-pyran,C=C1CCOC(C=C(C)C)C1,-2.5104223591999997,1,-1.8820826,0.33541483
+1-(ethenyloxy)butane,C=COCCCC,-2.3379408202,1,-1.882211,0.30732313
+N-butylbenzenesulfonamide,CCCCNS(=O)(=O)c1ccccc1,-2.6757824138,1,-2.4683576,0.3130065
+2-methoxy-4-(prop-2-en-1-yl)phenyl acetate,C=CCc1ccc(OC(C)=O)c(OC)c1,-2.7015911491000004,1,-2.766179,0.36812606
+3-methyl-5-phenylpentan-1-ol,CC(CCO)CCc1ccccc1,-2.6600258381,1,-2.7317617,0.10648149
+1-[bis(4-fluorophenyl)methyl]piperazine,Fc1ccc(C(c2ccc(F)cc2)[NH+]2CC[NH2+]CC2)cc1,-2.8786010762,1,-2.7214122,0.66611254
+"1,4-bis(vinyloxy)butane",C=COCCCCOC=C,-2.6477435097999997,1,-1.7832867,0.37288615
+"1,2,3,4-tetrahydronaphthalene; 1,3,5-trimethylbenzene; 1,4-diethylbenzene; 1H-indene; 2,3-dihydro-1H-indene; benzene; naphthalene; propan-2-ylbenzene; toluene",C1=Cc2ccccc2C1.CC(C)c1ccccc1.CCc1ccc(CC)cc1.Cc1cc(C)cc(C)c1.Cc1ccccc1.c1ccc2c(c1)CCC2.c1ccc2c(c1)CCCC2.c1ccc2ccccc2c1.c1ccccc1,-3.5397404208,9,-7.5551567,3.6642976
+"N,N-dimethyl-N-tetradecyltetradecan-1-aminium chloride",CCCCCCCCCCCCCC[N+](C)(C)CCCCCCCCCCCCCC.[Cl-],-3.3750249602999998,2,-4.150181,0.4356126
+methyl 2-ethylhexanoate,CCCCC(CC)C(=O)OC,-2.9898040042000003,1,-2.722726,0.1444524
+bis[(2-ethylhexyl)oxy]phosphinic acid,CCCCC(CC)COP(=O)(O)OCC(CC)CCCC,-3.3623020198,1,-3.6755357,0.4715214
+"disodium 5-{[bis(phenylamino)-1,3,5-triazin-2-yl]amino}-2-[(E)-2-(4-{[bis(phenylamino)-1,3,5-triazin-2-yl]amino}-2-sulfonatophenyl)ethenyl]benzene-1-sulfonate",O=S(=O)([O-])c1cc(Nc2nc(Nc3ccccc3)nc(Nc3ccccc3)n2)ccc1/C=C/c1ccc(Nc2nc(Nc3ccccc3)nc(Nc3ccccc3)n2)cc1S(=O)(=O)[O-].[Na+].[Na+],-3.8255874528,3,-2.3319201,0.8575753
+4-[(morpholin-4-ylcarbonothioyl)sulfanyl]morpholine,S=C(SN1CCOCC1)N1CCOCC1,-3.2913006621,1,-2.371157,0.38271806
+"2-tert-butyl-4,6-dimethylphenol",Cc1cc(C)c(O)c(C(C)(C)C)c1,-3.1719091991000004,1,-3.528933,0.37514508
+pentasodium decanoic acid dodecanoic acid 2-(decanoyloxy)propanoate 2-(dodecanoyloxy)propanoate 2-hydroxypropanoate decanoate dodecanoate,CC(O)C(=O)[O-].CCCCCCCCCC(=O)O.CCCCCCCCCC(=O)OC(C)C(=O)[O-].CCCCCCCCCC(=O)[O-].CCCCCCCCCCCC(=O)O.CCCCCCCCCCCC(=O)OC(C)C(=O)[O-].CCCCCCCCCCCC(=O)[O-].[Na+].[Na+].[Na+].[Na+].[Na+],-4.0857316668,12,-4.592819,3.3990252
+undecanal,CCCCCCCCCCC=O,-3.1520232011,1,-4.6768427,0.21632425
+1-chloro-4-methylbenzene,Cc1ccc(Cl)cc1,-3.1023856768,1,-2.9599633,0.09104156
+"Amines, C16-18 and C18-unsatd. alkyl",CCCCCCCCCCCCCCCCN,-3.5835100427,1,-3.0067787,0.5173533
+3-Nitrophthalonitrile,N#Cc1cccc([N+](=O)[O-])c1C#N,-2.9373448418,1,-2.8190584,0.30662853
+"1,3-dichloro-5-nitrobenzene",O=[N+]([O-])c1cc(Cl)cc(Cl)c1,-3.5843334863,1,-3.4935913,0.34618416
+N-(4-fluorophenyl)-2-hydroxy-N-propan-2-ylacetamide,CC(C)N(C(=O)CO)c1ccc(F)cc1,-1.1786398993,1,-1.9737774,0.18612117
+"5-(2-methylundecan-2-yldisulfanyl)-3H-1,3,4-thiadiazole-2-thione",CCCCCCCCCC(C)(C)SSc1n[nH]c(=S)s1,-3.9885639112,1,-6.571027,0.386469
+disodium 4-[[(Z)-octadec-9-enyl]amino]-4-oxo-2-sulfonatobutanoate,CCCCCCCC/C=C\CCCCCCCCNC(=O)CC(C(=O)[O-])S(=O)(=O)[O-].[Na+].[Na+],-0.0195157831,3,-0.8947399,0.71577424
+1-[({[(tetradecyloxy)carbonyl]peroxy}carbonyl)oxy]tetradecane,CCCCCCCCCCCCCCOC(=O)OOC(=O)OCCCCCCCCCCCCCC,-4.3499005787,1,-6.463516,0.46910185
+"tetrakis(1,2,2,6,6-pentamethylpiperidin-4-yl) butane-1,2,3,4-tetracarboxylate",CN1C(C)(C)CC(OC(=O)CC(C(=O)OC2CC(C)(C)N(C)C(C)(C)C2)C(CC(=O)OC2CC(C)(C)N(C)C(C)(C)C2)C(=O)OC2CC(C)(C)N(C)C(C)(C)C2)CC1(C)C,-4.672731896,1,-3.2799416,1.6267107
+calcium carbonate,O=C([O-])[O-].[Ca+2],-3.7802652447000002,2,-2.2451656,0.6397982
+tributyl-2-thiourea,CCCCNC(=S)N(CCCC)CCCC,-4.1840665057,1,-3.6533122,0.41567338
+"bis(2,4,4-trimethylpentyl)phosphinic acid",CC(CC(C)(C)C)CP(=O)(O)CC(C)CC(C)(C)C,-4.3661284711000015,1,-2.9672217,0.45563513
+"N',N''''-hexane-1,6-diylbis(1-cyanoguanidine)",N#CNC(N)=NCCCCCCN=C(N)NC#N,-4.4346903729000005,1,-0.928954,0.6282502
+"13-ethyl-3-methoxy-6,7,11,12,13,14,15,16-octahydro-17H-cyclopenta[a]phenanthren-17-one (non-preferred name)",CC[C@]12CCC3=C(CCc4cc(OC)ccc43)[C@@H]1CCC2=O,-4.772922847,1,-5.001421,0.5781206
+"1,2,4-tris(8-methylnonyl) benzene-1,2,4-tricarboxylate",CC(C)CCCCCCCOC(=O)c1ccc(C(=O)OCCCCCCCC(C)C)c(C(=O)OCCCCCCCC(C)C)c1,-5.7065739478,1,-7.3567705,0.54625183
+"6,10,14-trimethylpentadecan-2-one",CC(=O)CCCC(C)CCCC(C)CCCC(C)C,-5.4746775177,1,-6.0111933,0.23674287
+"ethyl 1-(4-methoxyphenyl)-6-(4-nitrophenyl)-7-oxo-1H,4H,5H,6H,7H-pyrazolo[3,4-c]pyridine-3-carboxylate",CCOC(=O)c1nn(-c2ccc(OC)cc2)c2c1CCN(c1ccc([N+](=O)[O-])cc1)C2=O,-6.6187193264,1,-6.503587,0.584308
+"[(7,7-dimethyloctanoyl)oxy]bario 7,7-dimethyloctanoate",CC(C)(C)CC(C)(C)CC(=O)[O-].CC(C)(C)CC(C)(C)CC(=O)[O-].[Ba+2],-1.6988324559999999,3,-4.839048,1.1626863
+tetrabutylphosphonium bromide,CCCC[P+](CCCC)(CCCC)CCCC.[Br-],0.41483097,2,-1.0588635,0.80422807
+"2-aminopropane-1,3-diol",NC(CO)CO,0.9744271172,1,0.95009726,0.20332417
+"N,N-diethylethanaminium bromide",CC[NH+](CC)CC.[Br-],0.5951972853999999,2,1.2303197,0.4771524
+tris(2-hydroxyethyl)methylammonium methyl sulphate,COS(=O)(=O)[O-].C[N+](CCO)(CCO)CCO,0.3926664196,2,2.4556642,0.94806826
+diammonium 2-[(carboxylatomethyl)disulfanyl]acetate,O=C([O-])CSSCC(=O)[O-].[NH4+].[NH4+],0.4596030518,3,-0.3819027,0.7266186
+barium(2+) ion bis(2-ethylhexanoate),CCCCC(CC)C(=O)[O-].CCCCC(CC)C(=O)[O-].[Ba+2],-0.905288847,3,-3.0461903,0.8490416
+disodium 4-[(2-methylnonyl)oxy]-4-oxo-3-sulfonatobutanoate,CC(C)CCCCCCCO.O=C(O)CC(C(=O)O)S(=O)(=O)O.[Na+].[Na+],0.0810654195,4,0.32674283,0.96189404
+(2R)-2-hydroxy-N-(2-hydroxyethyl)propanamide,CC(O)C(=O)NCCO,1.3070323786,1,0.8142316,0.09454827
+{2-[(2-methylprop-2-enoyl)oxy]ethoxy}phosphonic acid,C=C(C)C(=O)OCCO.O=P(O)(O)O,-0.9602557176000001,2,0.82768935,0.5253137
+"pentane-2,4-dione",CC(=O)CC(C)=O,0.1864485079,1,0.6101078,0.38901412
+"trimagnesium(2+) ion bis(2-hydroxypropane-1,2,3-tricarboxylate)",O=C(O)CC(O)(CC(=O)O)C(=O)O.O=C(O)CC(O)(CC(=O)O)C(=O)O.[Mg].[Mg].[Mg],-1.5461258216999998,5,0.16804557,1.1671907
+methanol,CO,1.4942803838999998,1,-0.10097966,0.32728794
+3-methoxy-3-methylbutan-1-ol,COC(C)(C)CCO,-0.072529286,1,0.3699,0.34098226
+6-[(1-formyloctyl)amino]hexanoic acid,CC(C)CCCCCC(=O)NCCCCCC(=O)O,-2.7708536118000002,1,-3.5916352,0.43572018
+nonanoic acid,CCCCCCCCC(=O)O,-2.7221977641,1,-3.0484812,0.16311136
+1-tert-butyl-4-vinylbenzene,C=Cc1ccc(C(C)(C)C)cc1,-4.5633510279000005,1,-4.685389,0.25654894
+"2,5-diphenyl-1,3-oxazole",c1ccc(-c2cnc(-c3ccccc3)o2)cc1,-5.5532102962,1,-4.185334,0.5818589
+"2-amino-2-ethylpropane-1,3-diol",CCC(N)(CO)CO,0.9015785325,1,0.66872543,0.328903
+hydrogen sulfate; tetrakis(hydroxymethyl)phosphanium; urea,NC(N)=O.O=S(=O)([O-])O.OC[P+](CO)(CO)CO,0.4036921179,3,1.630539,0.5983631
+tetrakis(hydroxymethyl)phosphanium; urea; chloride,NC(N)=O.OC[P+](CO)(CO)CO.[Cl-],0.42511184119999995,3,1.3695877,0.71921796
+3-sulfanylpropanoic acid,O=C(O)CCS,0.754917543,1,0.03049922,0.1278977
+2-({2-[2-(dimethylamino)ethoxy]ethyl}(methyl)amino)ethan-1-ol,CN(C)CCOCCN(C)CCO,0.4764657364,1,0.53471917,0.45383024
+2-acrylamido-2-methylpropanesulphonic acid,C=CC(=O)NC(C)(C)CS(=O)(=O)[O-].[Na+],0.3386928662,2,0.12737894,0.2564525
+"3,5-dimethyl-1,2-dioxolane-3,5-diol",CC1(O)CC(C)(O)OO1,0.5714408419,1,0.8581114,0.2387878
+"3,6,9,12-tetraazatetradecane-1,14-diamine",NCCNCCNCCNCCNCCN,0.3327787326,1,0.36855778,0.7319806
+"2-hydroxy-N,N,N-trimethylethanaminium hydroxide",C[N+](C)(C)CCO.[OH-],0.6032053211,2,1.9875714,0.6090754
+sodium octyl sulfate,CCCCCCCCOS(=O)(=O)[O-].[Na+],0.2872063056,2,-0.35677165,0.2569763
+(3-dodecanamidopropyl)trimethylazanium methyl sulfate,CCCCCCCCCCCC(=O)NCCC[N+](C)(C)C.COS(=O)(=O)[O-],-0.011381165,2,-0.74598545,0.32619995
+"pentasodium 7-(2-{4-[(4-{[5-amino-4-sulfonato-2-(2-{4-[2-(sulfonatooxy)ethanesulfonyl]phenyl}diazen-1-yl)phenyl]amino}-6-chloro-1,3,5-triazin-2-yl)amino]-2-(carbamoylamino)phenyl}diazen-1-yl)naphthalene-1,3,6-trisulfonate",NC(=O)Nc1cc(Nc2nc(Cl)nc(Nc3cc(N)c(S(=O)(=O)[O-])cc3N=Nc3ccc(S(=O)(=O)CCOS(=O)(=O)[O-])cc3)n2)ccc1N=Nc1cc2c(S(=O)(=O)[O-])cc(S(=O)(=O)[O-])cc2cc1S(=O)(=O)[O-].[Na+].[Na+].[Na+].[Na+].[Na+],-0.5105575438000001,6,-0.46987763,0.95493644
+hexasodium 4-hydroxy-7-[({5-hydroxy-7-sulfonato-6-[(E)-2-{2-sulfonato-4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]phenyl}diazen-1-yl]naphthalen-2-yl}carbamoyl)amino]-3-[(E)-2-{2-sulfonato-4-[(E)-2-(4-sulfonatophenyl)diazen-1-yl]phenyl}diazen-1-yl]naphthalene-2-sulfonate,O=C(Nc1ccc2c(c1)C=C(S(=O)(=O)[O-])/C(=N/Nc1ccc(N=Nc3ccc(S(=O)(=O)[O-])cc3)cc1S(=O)(=O)[O-])C2=O)Nc1ccc2c(c1)C=C(S(=O)(=O)[O-])/C(=N/Nc1ccc(N=Nc3ccc(S(=O)(=O)[O-])cc3)cc1S(=O)(=O)[O-])C2=O.[Na+].[Na+].[Na+].[Na+].[Na+].[Na+],-0.5694985454,7,-0.87886465,0.7283041
+sodium decyl sulfate,CCCCCCCCCCOS(=O)(=O)[O-].[Na+],0.10298805330000001,2,-0.6913866,0.1585696
+"N,N-dimethylimidodicarbonimidic diamide hydrochloride",CN(C)C(=N)N=C(N)N.[Cl-].[H+],0.257987497,3,0.08434296,0.82066303
+potassium (Z)-N-methyl-N-(1-oxo-9-octadecenyl)aminoacetate,CCCCCCCC/C=C\CCCCCCCC(=O)N(C)CC(=O)[O-].[K+],-0.1215920041,2,-3.6963832,1.1070622
+propan-2-yl acetate,CC(=O)OC(C)C,-0.5467680909,1,-0.52996355,0.23443513
+2-[(acetyloxy)methyl]prop-2-en-1-yl acetate,C=C(COC(C)=O)COC(C)=O,-0.7796166704,1,-1.1059005,0.06956515
+"tris(tris(2-hydroxyethyl)azanium) 2-(cyanoamino)-5-{2-[4-({4-[2-(6,8-disulfonatonaphthalen-2-yl)diazen-1-yl]-2-methoxyphenyl}carbamoyl)phenyl]diazen-1-yl}-6-hydroxypyrimidin-4-olate",COc1cc(N=Nc2ccc3cc(S(=O)(=O)[O-])cc(S(=O)(=O)[O-])c3c2)ccc1NC(=O)c1ccc(N=Nc2c([O-])nc(NC#N)nc2O)cc1.OCC[NH+](CCO)CCO.OCC[NH+](CCO)CCO.OCC[NH+](CCO)CCO,-0.8216489824,4,0.19368589,1.084166
+"sodium 1,4-bis[(8-methylnonyl)oxy]-1,4-dioxobutane-2-sulfonate",CC(C)CCCCCCCOC(=O)CC(C(=O)OCCCCCCCC(C)C)S(=O)(=O)[O-].[Na+],-0.4691061177000001,2,-1.9399551,0.24397616
+3-hydroxy-2-(hydroxymethyl)-2-methylpropanal,CC(C=O)(CO)CO,0.9289333763,1,0.33530712,0.44941127
+(2-aminoethyl)({2-[(2-aminoethyl)amino]ethyl})amine; tris(2-aminoethyl)amine,NCCN(CCN)CCN.NCCNCCNCCN,0.5339097655,2,1.4388926,0.663804
+(2-aminoethyl)[2-({2-[(2-aminoethyl)amino]ethyl}amino)ethyl]amine; bis(2-aminoethyl)({2-[(2-aminoethyl)amino]ethyl})amine,NCCNCCN(CCN)CCN.NCCNCCNCCNCCN,0.42180333119999996,2,1.3763653,0.632676
+(3-aminopropyl)dimethylamine,CN(C)CCCN,0.9906298514,1,0.55533373,0.48911044
+"9,9-dimethyldecanoic acid",CC(C)(C)CCCCCCCC(=O)O,-2.1113969493,1,-4.4686255,0.19149189
+"2,5,8,11,14-pentaoxapentadecane",COCCOCCOCCOCCOC,0.6530976581,1,1.6274846,0.5936856
+"3-aminopropane-1,2-diol",NCC(O)CO,1.0404339534,1,0.8272308,0.23458166
+3-oxobutanamide,CC(=O)CC(N)=O,0.9952273665000001,1,0.12830453,0.5091279
+"N,N,N-trimethylmethanaminium chloride",C[N+](C)(C)C.[Cl-],0.9601894459,2,0.767367,0.5436555
+bis(3-aminopropyl)(methyl)amine,CN(CCCN)CCCN,0.8378838589000001,1,0.9018446,0.71325725
+carbonic acid - 2-aminoethanol (1:2),NCCO.NCCO.O=C(O)O,0.7347292364,3,2.0265071,1.0601766
+disodium 3-[[ethyl[4-[[4-[(3-sulphonatophenyl)azo]-1-naphthyl]azo]phenyl]amino]methyl]benzenesulphonate,CCN(Cc1cccc(S(=O)(=O)[O-])c1)c1ccc(N=Nc2ccc(N=Nc3cccc(S(=O)(=O)[O-])c3)c3ccccc23)cc1.[Na+].[Na+],0.17154376699999999,3,-1.0182871,0.25083917
+prop-2-yn-1-ol,C#CCO,1.2513159198000001,1,0.6563195,0.081405886
+"sodium O,O-diethyl dithiophosphate",CCOP(=S)([S-])OCC.[Na+],0.6814775579000001,2,0.5831303,0.38843137
+sodium cyanosulfanide,N#C[S-].[Na+],1.0911130427,2,0.39821988,0.20522247
+tert-butyl isobutyl ether,CC(C)COC(C)(C)C,0.8852856245999999,1,-3.136306,0.502152
+3-[(2-hydroxyethyl)amino]propanamide,NC(=O)CCNCCO,-0.1211098882,1,0.47795987,0.3578825
+dimethyl phosphonate,CO[P+](=O)OC,-0.037589825699999996,1,-0.020539666,0.26448902
+"N,N-bis(2-hydroxyethyl)undec-10-enamide",C=CCCCCCCCCC(=O)N(CCO)CCO,-2.7615135856,1,-3.0252442,0.704532
+"N-(2-oxo-2,3-dihydropyrimidin-4-yl)benzamide",O=C(Nc1ccnc(=O)[nH]1)c1ccccc1,-5.1596802151,1,-2.877173,0.16007727
+(2S)-2-amino-6-octanamidohexanoic acid,CCCCCCCC(=O)NCCCC[C@H](N)C(=O)O,0.0575708237,1,-2.2230623,0.36449522
+"potassium sodium 2-{[4-({4-[(4-amino-9,10-dioxo-3-sulfonato-9,10-dihydroanthracen-1-yl)amino]cyclohexyl}amino)-6-fluoro-1,3,5-triazin-2-yl]amino}benzene-1,4-disulfonate",Nc1c(S(=O)(=O)[O-])cc(NC2CCC(Nc3nc(F)nc(Nc4cc(S(=O)(=O)[O-])ccc4S(=O)(=O)[O-])n3)CC2)c2c1C(=O)c1ccccc1C2=O.[K+].[Na+],-0.7569465698000001,3,-1.6594188,0.4272041
+"1,1,1-trifluoro-N-(trifluoromethylsulfonyl)methanesulfonamide",O=S(=O)(NS(=O)(=O)C(F)(F)F)C(F)(F)F,0.4541441757,1,-1.0322667,0.30827898
+2-[(Z)-octadec-9-enoxy]ethanol,CCCCCCCC/C=C\CCCCCCCCOCCO,-2.4949028287,1,-4.2847557,0.7327441
+N-benzyl-2-acetamido-3-methoxypropanamide,COCC(NC(C)=O)C(=O)NCc1ccccc1,-3.3984573794,1,-1.3284183,0.25851995
+Indanthren Rubine rs,CCn1nc2cc(-c3cc4c5c(n(CC)nc5c3)-c3ccccc3C4=O)cc3c2c1-c1ccccc1C3=O,-4.3931837232,1,-5.664931,1.3106478
+1-[2-dimethylamino-1-(4-methoxyphenyl)ethyl]cyclohexan-1-ol,COc1ccc(C(CN(C)C)C2(O)CCCCC2)cc1,0.2567187446,1,-2.4923651,0.31155825
+tetradecyl prop-2-enoate,C=CC(=O)OCCCCCCCCCCCCCC,-4.428848848,1,-6.1291895,0.38673446
+dimethyl octadecylphosphonate,CCCCCCCCCCCCCCCCCCP(=O)(OC)OC,-5.529966163099999,1,-5.9815326,0.68209153
+(9Z)-N-(2-hydroxypropyl)octadec-9-enamide,CCCCCCCC/C=C\CCCCCCCC(=O)NCC(C)O,-5.530921640800001,1,-5.2054753,0.34443244
+"(6E)-7,11-dimethyl-3-methylidenedodeca-1,6,10-triene",C=CC(=C)CC/C=C(\C)CCC=C(C)C,-6.3103895185,1,-5.268763,0.24253245
+4-(4-butylcyclohexyl)cyclohexan-1-one,CCCCC1CCC(C2CCC(=O)CC2)CC1,-6.3736456351,1,-4.869178,0.31588742
+"14h-Benz[4,5]isoquino[2,1-a]perimidin-14-one",O=c1c2cccc3cccc(c32)c2nc3cccc4cccc(c43)n12,-7.204596088300001,1,-6.28036,0.16846402
+"1,4-bis(2-ethylhexyl) butanedioate",CCCCC(CC)COC(=O)CCC(=O)OCC(CC)CCCC,-7.835715931,1,-6.3562574,0.20237303
+"Decanoic acid, ester with 2,2-bis(hydroxymethyl)-1,3-propanediol 2-ethylhexanoate octanoate",CCCCC(CC)C(=O)O.CCCCCCCC(=O)O.CCCCCCCCC(=O)O.OCC(CO)(CO)CO,-8.7655314659,4,-5.4951854,0.7912422
+octanoyl octaneperoxoate,CCCCCCCC(=O)OOC(=O)CCCCCCC,-7.6118931699,1,-5.6629934,0.36333072
+pentabromobenzyl acrylate,C=CC(=O)OCc1c(Br)c(Br)c(Br)c(Br)c1Br,-7.806077004,1,-5.2096605,0.4240698
+C.i. Pigment Orange 43,O=c1c2ccc3c4c(ccc(c24)c2nc4ccccc4n12)c(=O)n1c2ccccc2nc31,-7.7579945848000005,1,-5.9941487,0.77279586
+"Paraffin waxes and Hydrocarbon waxes, chloro",CCCC(Cl)CCCC(Cl)CCC(Cl)CCC(Cl)CCC(Cl)CCCC(Cl)CCC,-7.9658105639,1,-9.704696,0.8116472
+"2,2'-(1,4-phenylene)bis[4-(4-methoxybenzylidene)-1,3-oxazol-5(4H)-one]",COc1ccc(/C=C2/N=C(c3ccc(C4=N/C(=C/c5ccc(OC)cc5)C(=O)O4)cc3)OC2=O)cc1,-6.9835711537,1,-6.445433,0.35685694
+ethyl 9-oxo-9H-thioxanthene-2-carboxylate,CCOC(=O)c1ccc2sc3ccccc3c(=O)c2c1,-6.756602506799999,1,-5.3957105,0.19908264
+"4-[(E)-2-(2-chloro-4-{3-chloro-4-[(E)-2-(3-methyl-5-oxo-1-phenyl-4,5-dihydro-1H-pyrazol-4-yl)diazen-1-yl]phenyl}phenyl)diazen-1-yl]-3-methyl-1-phenyl-4,5-dihydro-1H-pyrazol-5-one",CC1=NN(c2ccccc2)C(=O)/C1=N/Nc1ccc(-c2ccc(N/N=C3/C(=O)N(c4ccccc4)N=C3C)c(Cl)c2)cc1Cl,-8.1416267302,1,-9.308967,0.48083615
+docosan-1-amine; hexadecan-1-amine; icosan-1-amine; octadecan-1-amine,CCCCCCCCCCCCCCCCCCCN,-5.8571242399,1,-3.7734094,0.5914182
+"2,6-di-tert-butyl-4-nonylphenol",O=C(Cn1cnc([N+](=O)[O-])n1)Nc1cc(C(F)(F)F)ccc1Cl,-5.968106766699999,1,-3.7235,0.2716439
+"1,1,1,2,2,3,3,4,4,5,5,6,6-tridecafluoro-8-iodooctane",FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)CCI,-7.1886381337000005,1,-6.335337,0.38000646
+"2-[(1-amino-4-hydroxy-9,10-dioxo-9,10-dihydroanthracen-2-yl)oxy]ethyl phenyl carbonate",Nc1c(OCCOC(=O)Oc2ccccc2)cc(O)c2c1C(=O)c1ccccc1C2=O,-8.0544153113,1,-6.0401993,0.42931736
+"1,2,3-propanetriyl triisooctadecanoate",CC(C)CCCCCCCCCCCCCCC(=O)OCC(COC(=O)CCCCCCCCCCCCCCC(C)C)OC(=O)CCCCCCCCCCCCCCC(C)C,-8.4587601408,1,-7.7574987,0.6399474
+"1,2,4-tris(2-ethylhexyl) benzene-1,2,4-tricarboxylate",CCCCC(CC)COC(=O)c1ccc(C(=O)OCC(CC)CCCC)c(C(=O)OCC(CC)CCCC)c1,-8.2520983426,1,-8.62316,0.17676577
+"2,5-dimethylhexane-2,5-diyl bis[2-(ethylperoxy)hexanoate]",CCCCC(CC)C(=O)OOC(C)(C)CCC(C)(C)OOC(=O)C(CC)CCCC,-7.188496044500001,1,-7.2215705,0.5641275
+2-ethylhexyl (2-methylbutan-2-yl)oxy carbonate,CCCCC(CC)COC(=O)OOC(C)(C)CC,-6.088238680599999,1,-5.2831287,0.44478554
+"1,4-diamino-2,3-diphenoxy-9,10-dihydroanthracene-9,10-dione",Nc1c(Oc2ccccc2)c(Oc2ccccc2)c(N)c2c1C(=O)c1ccccc1C2=O,-8.2716565948,1,-6.6310453,0.6786616
+8-methylnonyl methacrylate,C=C(C)C(=O)OCCCCCCCC(C)C,-6.0559466089,1,-5.891301,0.34823316
+"2,2'-[ethylenebis(oxyphenyl-2,1-eneazo)]bis[N-(2,3-dihydro-2-oxo-1H-benzimidazol-5-yl)-3-oxobutyramide",CC(=O)C(N=Nc1ccccc1OCCOc1ccccc1N=NC(C(C)=O)C(=O)Nc1ccc2[nH]c(=O)[nH]c2c1)C(=O)Nc1ccc2[nH]c(=O)[nH]c2c1,-7.634485568300001,1,-9.263982,0.95079595
+1-({[(piperidine-1-carbothioyldisulfanyl)disulfanyl]disulfanyl}methanethioyl)piperidine,S=C(SSSSSSC(=S)N1CCCCC1)N1CCCCC1,-7.6317322062,1,-5.9915204,0.33851373
+"3-hydroxy-4-[(E)-2-[2-methoxy-5-(phenylcarbamoyl)phenyl]diazen-1-yl]-N-(2-oxo-2,3-dihydro-1H-1,3-benzodiazol-5-yl)naphthalene-2-carboxamide",COc1ccc(C(=O)Nc2ccccc2)cc1N/N=C1\C(=O)C(C(=O)Nc2ccc3[nH]c(=O)[nH]c3c2)=Cc2ccccc21,-8.4790833317,1,-8.28763,0.72867346
+"4-[(E)-2-(2,3-dichlorophenyl)diazen-1-yl]-N-(5-{4-[(E)-2-(2,3-dichlorophenyl)diazen-1-yl]-3-hydroxynaphthalene-2-amido}naphthalen-1-yl)-3-hydroxynaphthalene-2-carboxamide",O=C(Nc1cccc2c(NC(=O)C3=Cc4ccccc4/C(=N\Nc4cccc(Cl)c4Cl)C3=O)cccc12)C1=Cc2ccccc2/C(=N/Nc2cccc(Cl)c2Cl)C1=O,-9.227651247999999,1,-8.461538,0.87123215
+"1,1,2,2,3,3,3-heptafluoro-N,N-bis(heptafluoropropyl)propan-1-amine",FC(F)(F)C(F)(F)C(F)(F)N(C(F)(F)C(F)(F)C(F)(F)F)C(F)(F)C(F)(F)C(F)(F)F,-9.1359660934,1,-8.942137,0.6555423
+tetratrimethylsilyl silicate,C[Si](C)(C)O[Si](O[Si](C)(C)C)(O[Si](C)(C)C)O[Si](C)(C)C,-9.4071737246,1,-7.5179253,0.53697586
+"1,4-bis(16-methylheptadecyl) 2-hydroxybutanedioate",CC(C)CCCCCCCCCCCCCCCOC(=O)CC(O)C(=O)OCCCCCCCCCCCCCCCC(C)C,-7.992627598799999,1,-7.253112,0.8362269
+"3,5,5-trimethylhexyl 3,5,5-trimethylhexanoate",CC(CCOC(=O)CC(C)CC(C)(C)C)CC(C)(C)C,-8.2779665867,1,-6.0843267,0.39303377
+"1-phenyldecane-1,3-dione",CCCCCCCC(=O)CC(=O)c1ccccc1,-5.8836966949,1,-4.4352593,0.42196673
+"4,10-dibromonaphtho[7,8,1,2,3-nopqr]tetraphene-6,12-dione",O=c1c2cc(Br)c3cccc4c(=O)c5cc(Br)c6cccc1c6c5-c2c34,-7.6331990421,1,-5.0817995,1.0934119
+"4-methyl-2,6-bis[(4-methylphenyl)amino]-5-{2-[2-(trifluoromethyl)phenyl]diazen-1-yl}pyridine-3-carbonitrile",Cc1ccc(Nc2nc(Nc3ccc(C)cc3)c(N=Nc3ccccc3C(F)(F)F)c(C)c2C#N)cc1,-7.7171571443,1,-8.605585,0.38831255
+"Fatty acids, C5-9, tetraesters with pentaerythritol",CCCCCCCOCC(COCCCCCCC)(COCCCCCCC)COCCCCCCC,-7.94522478,1,-7.4972816,1.4526047
+"2,2'-biindole-3,3'(1H,1'H)-dione",O=C1/C(=C2/Nc3ccccc3C2=O)Nc2ccccc21,-6.7197753001,1,-6.002833,0.5133004
+propan-2-yl tetradecanoate,CCCCCCCCCCCCCC(=O)OC(C)C,-6.733128222,1,-6.4382834,0.2358575
+octadecyl 3-{[3-(octadecyloxy)-3-oxopropyl]sulfanyl}propanoate,CCCCCCCCCCCCCCCCCCOC(=O)CCSCCC(=O)OCCCCCCCCCCCCCCCCCC,-8.2324757883,1,-6.8749857,0.7509474
+nonafluorobutane-1-sulfonyl fluoride,O=S(=O)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,-6.0423843487,1,-2.89148,0.7896826
+"2-cyano-N-methyl-2-[(1E)-3-(2,4,6-trioxo-1,3-diazinan-5-ylidene)-2,3-dihydro-1H-isoindol-1-ylidene]acetamide",CNC(=O)/C(C#N)=c1\[nH]c(=C2C(=O)NC(=O)NC2=O)c2ccccc12,-7.5280099033,1,-5.129885,0.12955429
+"5-[3-(2,4,6-trioxo-1,3-diazinan-5-ylidene)-2,3-dihydro-1H-isoindol-1-ylidene]-1,3-diazinane-2,4,6-trione",O=C1NC(=O)C(=c2[nH]c(=C3C(=O)NC(=O)NC3=O)c3ccccc23)C(=O)N1,-7.5649937324000005,1,-5.2147465,0.21304747
+hexadecyl hexadecanoate,CCCCCCCCCCCCCCCCOC(=O)CCCCCCCCCCCCCCC,-8.754650095399999,1,-7.2762933,0.38219312
+"1,1'-[iminobis(ethyleneiminoethylene)]bis[3-(octadecenyl)pyrrolidine-2,5-dione]",CCCCCCCCCCCCCCCCCCC1CC(=O)N(CCNCCNCCNCCN2C(=O)CC(CCCCCCCCCCCCCCCCCC)C2=O)C1=O,-10.2347171749,1,-7.813596,1.0387727
+3-pentyl nitrate,CCC(CC)O[N+](=O)[O-],-2.4522,1,-1.9829719,0.30540544
+"2,4,5-trichlorobenzoic acid",O=C(O)c1cc(Cl)c(Cl)cc1Cl,-2.4446,1,-3.2058194,0.11485222
+trichlorfon,COP(=O)(OC)C(O)C(Cl)(Cl)Cl,-0.3315,1,-0.08273478,0.5559661
+4-aminobutyric acid,NCCCC(=O)O,1.1006,1,0.34925288,0.17736363
+3-isothiocyanato-1-propene,C=CCN=C=S,-1.6953,1,-1.8000755,0.123493835
+"1,2-propanediol",CC(O)CO,1.1186,1,0.9908701,0.35056788
+3-methyl-4-chlorophenol,Cc1cc(O)ccc1Cl,-1.5704,1,-1.6131754,0.2807491
+dl-methionine,CSCCC(N)C(=O)O,-0.6593,1,-0.7990158,0.38720337
+6-aminohexanoic acid,NCCCCCC(=O)O,0.5854,1,0.070785806,0.11311599
+acetamide,CC(N)=O,1.5808,1,0.7492009,0.26025352
+sodium lactate,CC(O)C(=O)[O-].[Na+],0.9505,2,0.5896603,0.38327074
+quinethazone,CCC1NC(=O)c2cc(S(N)(=O)=O)c(Cl)cc2N1,-3.2859,1,-3.155236,0.4504882
+ethylamine,CCN,1.3459999999999999,1,0.63179475,0.22066656
+bromoform,BrC(Br)Br,-1.9113,1,-2.2690783,0.18533342
+"acetic acid, tribromo-",O=C([O-])C(Br)(Br)Br,-0.1713,1,-1.1534755,0.3364272
+"acetic acid, chlorodifluoro-",O=C(O)C(F)(F)Cl,0.8845,1,0.27431884,0.3625785
+"1,1,1,2-tetrachloro-2,2-difluoroethane",FC(F)(Cl)C(Cl)(Cl)Cl,-3.3093,1,-3.4934723,0.17439108
+alloxantin,O=C1NC(=O)C(O)(C2(O)C(=O)NC(=O)NC2=O)C(=O)N1,-1.9942,1,-1.5665889,0.59129035
+2-methyl-2-nitro-1-propanol,CC(C)(CO)[N+](=O)[O-],1.4681,1,-0.0044268607,0.29642418
+"2,2,3-trichloro-1,1-butanediol",CC(Cl)C(Cl)(Cl)C(O)O,-0.8666,1,-0.45205384,0.5651436
+chlorthalidone,NS(=O)(=O)c1cc(C2(O)NC(=O)c3ccccc32)ccc1Cl,-3.4507,1,-3.502641,0.4885509
+tabun,CCOP(=O)(C#N)N(C)C,-0.2186,1,0.3744761,0.23144074
+acetyl tributyl citrate,CCCCOC(=O)CC(CC(=O)OCCCC)(OC(C)=O)C(=O)OCCCC,-4.9058,1,-4.6982527,0.5693843
+"1,1,1-tris(hydroxymethyl)propane",CCC(CO)(CO)CO,0.8723,1,0.37683058,0.44142047
+pentaerythritol tetranitrate,O=[N+]([O-])OCC(CO[N+](=O)[O-])(CO[N+](=O)[O-])CO[N+](=O)[O-],-3.8664,1,-2.9941335,0.58420724
+"3-pentanol, 3-methyl-, carbamate",CCC(C)(CC)OC(N)=O,-1.5599,1,-1.5988257,0.3502605
+carisoprodol,CCCC(C)(COC(N)=O)COC(=O)NC(C)C,-2.9384,1,-2.7099407,0.104331106
+dibutyl butylphosphonate,CCCCOP(=O)(CCCC)OCCCC,-2.6995,1,-2.5818806,0.37227294
+linalool,C=CC(C)(O)CCC=C(C)C,-1.9871,1,-1.7297051,0.1255222
+"1,2-dibromopropane",CC(Br)CBr,-2.1498,1,-2.4060278,0.27921274
+isobutylamine,CC(C)CN,1.1359,1,-0.109452344,0.30170748
+bromoacetic acid,O=C(O)CBr,1.1002,1,0.2965108,0.3021773
+d-pantothenic acid,CC(C)(CO)C(O)C(=O)NCCC(=O)O,0.6591,1,-0.44207564,0.21323113
+p-tert-amylphenol,CCC(C)(C)c1ccc(O)cc1,-2.9902,1,-3.0865638,0.33064368
+chlormezanone,CN1C(=O)CCS(=O)(=O)C1c1ccc(Cl)cc1,-2.0394,1,-2.276292,0.24998756
+musk ketone,CC(=O)c1c(C)c([N+](=O)[O-])c(C(C)(C)C)c([N+](=O)[O-])c1C,-5.1901,1,-4.3833675,0.41867673
+xanthoxyletin,COc1c2c(cc3oc(=O)ccc13)OC(C)(C)C=C2,-3.81,1,-4.4681606,0.26558053
+"benzoic acid, 2-hydroxy-, 3-methylbutyl ester",CC(C)CCOC(=O)c1ccccc1O,-3.1572,1,-3.2362685,0.18109275
+"1,2,3-trihydroxybenzene",Oc1cccc(O)c1O,0.6043,1,-0.39089853,0.2203649
+hexabromobenzene,Brc1c(Br)c(Br)c(Br)c(Br)c1Br,-9.5374,1,-6.327373,0.3403216
+methapyrilene,CN(C)CCN(Cc1cccs1)c1ccccn1,-2.6383,1,-2.1301258,0.3151025
+"benzaldehyde, 2,5-dimethoxy-",COc1ccc(OC)c(C=O)c1,-2.3202,1,-2.046494,0.43292302
+"1,3-butanedione, 1-phenyl-",CC(=O)CC(=O)c1ccccc1,-2.6268,1,-1.5977244,0.17180216
+"benzoic acid, anhydride",O=C(OC(=O)c1ccccc1)c1ccccc1,-4.3546,1,-4.3553414,0.50926876
+"benzoic acid, 4-amino-, 2-methylpropyl ester",CC(C)COC(=O)c1ccc(N)cc1,-2.9437,1,-2.9886794,0.2639856
+triethylene glycol bis(2-ethylbutyrate),CCC(CC)C(=O)OCCOCCOCCOC(=O)C(CC)CC,-3.2386,1,-3.0899422,0.71070427
+dimethyl glyoxime,C/C(N=O)=C(\C)NO,-2.2868,1,-0.48775905,0.27422023
+"3,4-xylidine",Cc1ccc(N)cc1C,-1.5036,1,-1.3841914,0.43729165
+2-amino-1-butanol,CCC(N)CO,1.0499,1,0.6314466,0.12265057
+2-butanone oxime,CC/C(C)=N/O,0.0599,1,-0.19108066,0.21516456
+ethyl lactate,CCOC(=O)C(C)O,0.9276,1,0.7250172,0.061837405
+"benzenesulfonyl chloride, 4-iodo-",O=S(=O)(Cl)c1ccc(I)cc1,-4.2686,1,-2.9257417,0.21599872
+p-(sec-butyl)phenol,CCC(C)c1ccc(O)cc1,-2.1945,1,-2.6173854,0.12545468
+2-(diethylamino)-ethanol,CCN(CC)CCO,0.9311,1,0.4692696,0.23506182
+entprol,CC(O)CN(CCN(CC(C)O)CC(C)O)CC(C)O,0.534,1,0.23610573,0.577361
+triallylamine,C=CCN(CC=C)CC=C,-1.7395,1,-1.5872777,0.2734987
+tri n-butylamine,CCCCN(CCCC)CCCC,-3.1157,1,-2.7897346,0.49544245
+n-methylbenzylamine,CNCc1ccccc1,0.9166,1,-0.74867857,0.27177352
+"2-propenoic acid, 3-(4-methoxyphenyl)-, 2-ethoxy",CCOCCOC(=O)/C=C/c1ccc(OC)cc1,-2.6995,1,-3.033601,0.5329214
+chlorphenesin,OCC(O)COc1ccc(Cl)cc1,-1.3067,1,-1.7974536,0.33442318
+1-phenyldecane,CCCCCCCCCCc1ccccc1,-7.959,1,-5.353917,0.500895
+ethyl chloroacetate,CCOC(=O)CCl,-0.8005,1,-0.5823524,0.32456517
+"hexanedioic acid, bis(2-methoxyethyl) ester",COCCOC(=O)CCCCC(=O)OCCOC,-1.2665,1,-1.0176184,0.48912704
+ethyl heptanoate,CCCCCCC(=O)OCC,-2.7369,1,-3.2575698,0.20999357
+ethyl octanoate,CCCCCCCC(=O)OCC,-3.3907,1,-3.938512,0.17910476
+"decanedioic acid, dimethyl ester",COC(=O)CCCCCCCCC(=O)OC,-3.2831,1,-3.5571964,0.24481414
+1-propanethiol,CCCS,-1.6021,1,-1.4488633,0.16060846
+1-bromo-2-chloroethane,ClCCBr,-1.3177,1,-1.5298955,0.1794145
+allylamine,C=CCN,1.2434,1,0.36724696,0.35381666
+octamethyltrisiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,-6.8424,1,-5.4053087,0.51488894
+4-methoxy-4-methyl-2-pentanone,COC(C)(C)CC(C)=O,0.3326,1,-0.29022622,0.14025524
+"acetamide, 2-cyano-",N#CCC(N)=O,0.1893,1,0.20327587,0.29264614
+"2,4-dimethylpentane",CC(C)CC(C)C,-4.2605,1,-4.1601815,0.31253177
+acetic anhydride,CC(=O)OC(C)=O,0.0702,1,0.11595635,0.38531628
+"2(5h)-furanone, 5-methylene-",C=C1C=CC(=O)O1,-0.9827,1,-0.86961824,0.09303193
+m-chlorotoluene,Cc1cccc(Cl)c1,-3.5228,1,-2.6139176,0.13523819
+ethyl isovalerate,CCOC(=O)CC(C)C,-1.8135,1,-1.7448928,0.23833348
+thiophenol,Sc1ccccc1,-2.1204,1,-2.1160126,0.33436844
+dibutyl sebacate,CCCCOC(=O)CCCCCCCCC(=O)OCCCC,-3.8955,1,-5.1952415,0.31862903
+"hexanedioic acid, bis(2-ethoxyethyl) ester",CCOCCOC(=O)CCCCC(=O)OCCOCC,-2.065,1,-2.1878982,0.40847164
+3-hexyn-2-ol,CCC#CC(C)O,-0.4121,1,-0.5194268,0.3500729
+n-butylamine,CCCCN,1.1359,1,0.22884417,0.27297452
+ethyl decanoate,CCCCCCCCCC(=O)OCC,-4.1006,1,-4.944415,0.21381935
+1-pentanethiol,CCCCCS,-2.8248,1,-2.8452144,0.3064436
+2-ethoxyethanol,CCOCCO,1.0452,1,0.8865267,0.359589
+diethylene glycol monomethyl ether,COCCOCCO,0.9203,1,0.9691497,0.20742667
+bis(2-chloroethoxy)methane,ClCCOCOCCCl,-1.3461,1,-1.1826919,0.31749937
+"1,2-bis(2-chloroethoxy)ethane",ClCCOCCOCCCl,-0.9955,1,-1.2252727,0.30215484
+ethoxytriethylene glycol,CCOCCOCCOCCO,0.7490000000000001,1,0.9427637,0.17716016
+eicosane,CCCCCCCCCCCCCCCCCCCC,-8.1724,1,-7.8867097,0.4094754
+tri-2-chloroethyl phosphate,O=P(OCCCl)(OCCCl)OCCCl,-1.6105,1,-1.4858271,0.56879807
+hydroxyacetone,CC(=O)CO,1.1303,1,1.0270312,0.15159328
+dioctyl phthalate,CCCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCCC,-7.2493,1,-6.6427712,0.15151517
+4-chloro-1-nitro-2(trifluoromethyl)benzene,O=[N+]([O-])c1ccc(Cl)cc1C(F)(F)F,-3.3533,1,-3.1353204,0.42724714
+"benzoic acid, 2-(methylamino)-",CNc1ccccc1C(=O)O,-2.8784,1,-1.8072351,0.42770222
+"benzaldehyde, 3,4-dimethoxy-",COc1ccc(C=O)cc1OC,-1.4199,1,-1.7902298,0.14494945
+"2,2'-dithiobisbenzothiazole",c1ccc2sc(SSc3nc4ccccc4s3)nc2c1,-4.5218,1,-5.7697897,0.55676866
+4-hydroxy-4-methyl-2-pentanone,CC(=O)CC(C)(C)O,0.9349,1,0.44128594,0.16650467
+dioctyl adipate,CCCCCCCCOC(=O)CCCCC(=O)OCCCCCCCC,-5.6768,1,-5.9713736,0.25767928
+isoamyl acetate,CC(=O)OCCC(C)C,-1.8135,1,-1.5564947,0.42313045
+n-dodecylamine,CCCCCCCCCCCCN,-3.3759,1,-1.8093777,0.43051472
+tetrakis(hydroxymethyl)phosphonium chloride,OC[P+](CO)(CO)CO.[Cl-],0.322,2,1.6701218,0.5327166
+"1,2-dibromotetrafluoroethane",FC(F)(Br)C(F)(F)Br,-4.9376,1,-3.2902913,0.21516722
+hydroxyurea,NC(=O)NO,1.1189,1,-0.31054538,0.36126563
+pyruvic acid,CC(=O)C(=O)O,1.0552,1,0.5613165,0.24608319
+"2,4,6-trinitrobenzoic acid",O=C(O)c1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-],-1.0977,1,-2.1194267,0.22560832
+"phenol, 2,4-dichloro-3,5-dimethyl-",Cc1cc(O)c(Cl)c(C)c1Cl,-2.9801,1,-3.214185,0.48087147
+glutamic acid hydrochloride,NC(CCC(=O)O)C(=O)O.[Cl-].[H+],0.3159,3,-0.071431875,0.18814985
+butyl lactate,CCCCOC(=O)C(C)O,-0.5629,1,-0.25912872,0.282408
+"benzenesulfonic acid, 3-hydrazino-",NNc1cccc(S(=O)(=O)O)c1,-0.8275,1,-1.2381885,0.20862933
+"benzenesulfonamide, 4-(aminomethyl)-",NCc1ccc(S(N)(=O)=O)cc1,0.321,1,-1.1359211,0.22873694
+"3,4-dihydroxybenzaldehyde",O=Cc1ccc(O)c(O)c1,-1.3402,1,-1.3836834,0.23523037
+furaltadone,O=C1OC(CN2CCOCC2)CN1/N=C/c1ccc([N+](=O)[O-])o1,-2.6359,1,-2.8113697,0.29417822
+fenaminosulf,CN(C)c1ccc(N=NS(=O)(=O)[O-])cc1.[Na+],-1.0991,2,-0.8012005,0.30931848
+"butanedioic acid, dibutyl ester",CCCCOC(=O)CCC(=O)OCCCC,-3.0006,1,-3.301756,0.35182524
+diethylhexanedioate,CCOC(=O)CCCCC(=O)OCC,-1.6795,1,-2.1402764,0.32486567
+decamethyltetrasiloxane,C[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)C,-7.6637,1,-6.2838564,0.6602339
+"1,2-hydrazinecarbothioamide",NC(=S)NNC(N)=S,-1.7965,1,-1.0449377,0.46794313
+butabarbital sodium,CCC(C)C1(CC)C(=O)[N-]C(=O)NC1=O.[Na+],0.1528,2,-0.7336338,0.19454785
+"1,3-dioxolane-4,4-diacetic acid, 5-oxo-",O=C(O)CC1(CC(=O)O)OCOC1=O,-0.611,1,0.018844271,0.35791132
+potassium cyanide,[C-]#N.[K+],1.0436,2,0.09041967,0.50337183
+vicine,Nc1nc(=O)c(O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)c(N)[nH]1,-1.4832,1,-2.1741855,0.31782028
+"1,3-bis(2-chloroet)-1-nitrosourea",O=NN(CCCl)C(=O)NCCCl,-1.7285,1,-2.0275967,0.45307276
+"indeno(1,2,3-cd)pyrene",c1ccc2c(c1)-c1ccc3ccc4cccc5cc-2c1c3c45,-9.1627,1,-8.54098,0.3864144
+"benz(a,j)aceanthrylene",c1ccc2c(c1)-c1cccc3cc4c(ccc5ccccc54)c-2c13,-8.4806,1,-9.047174,0.44847542
+"4,5-methylenephenanthrene",c1cc2c3c(c1)ccc1cccc(c13)C2,-5.2379,1,-6.032022,0.35182068
+benzo(b)fluoranthene,c1ccc2c(c1)-c1cccc3c1c-2cc1ccccc13,-8.2259,1,-7.896885,0.2984692
+12h-benzo[c]phenothiazine,c1ccc2c(c1)Nc1c(ccc3ccccc13)S2,-5.8957,1,-6.5249853,0.44742274
+7h-benzo[c]phenothiazine,c1ccc2c(c1)Nc1ccc3ccccc3c1S2,-6.5727,1,-6.4264374,0.3803073
+"1h-1,2,3-triazolo[4,5-d]pyrimidine",c1ncc2n[nH]nc2n1,-0.2319,1,-0.46288294,0.42075038
+potassium sodium tartrate,O=C([O-])[C@H](O)[C@@H](O)C(=O)[O-].[K+].[Na+],0.3984,3,0.15891662,0.61338
+2-chlorovinyl diethyl phosphate,CCOP(=O)(O/C=C/Cl)OCC,-1.3316,1,-0.43236905,0.2981304
+mexacarbate,CNC(=O)Oc1cc(C)c(N(C)C)c(C)c1,-3.3469,1,-1.9884999,0.8237225
+"acetamide, n-(4-fluoro-2-methylphenyl)-",CC(=O)Nc1ccc(F)cc1C,-1.3593,1,-2.0541332,0.5406366
+leucine,CC(C)CC(N)C(=O)O,-1.0456,1,-0.38111296,0.16558526
+o-fluorobenzyl chloride,Fc1ccccc1CCl,-2.541,1,-2.762359,0.19522613
+fluoroethane,CCF,-1.3477,1,-0.46833816,0.47021168
+benzenediazonium hexafluophosphate (1-),F[P-](F)(F)(F)(F)F.N#[N+]c1ccccc1,-1.4438,2,-2.1852658,1.531786
+"benzoic acid, 2-(trifluoromethyl)-",O=C(O)c1ccccc1C(F)(F)F,-1.5978,1,-1.8009018,0.519697
+iodamide,CC(=O)NCc1c(I)c(NC(C)=O)c(I)c(C(=O)O)c1I,-2.3208,1,-2.5567718,0.5152787
+quinamine,C=C[C@H]1CN2CC[C@H]1C[C@H]2[C@@]12Nc3ccccc3[C@]1(O)CCO2,-2.6706,1,-3.121819,0.47127998
+methylguanidine,CN=C(N)N,-1.6135,1,0.52694225,0.33220014
+thiazolsulfone,Nc1ccc(S(=O)(=O)c2cnc(N)s2)cc1,-2.805,1,-2.88197,0.35413155
+hematein,O=C1C=C2CC3(O)COc4c(ccc(O)c4O)C3=C2C=C1O,-2.6994,1,-2.997627,0.5901302
+tetryl,CN(c1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-])[N+](=O)[O-],-3.5889,1,-3.0709367,0.27169186
+"benzoic acid, 2,6-dihydroxy-4-methyl-",Cc1cc(O)c(C(=O)O)c(O)c1,-2.0496,1,-1.7470124,0.21962467
+1(2h)-isoquinolinone,O=c1[nH]ccc2ccccc12,-2.4842,1,-2.0157866,0.24319707
+atropic acid,C=C(C(=O)O)c1ccccc1,-2.0568,1,-1.7339833,0.13559368
+"1,3-cyclohexanedione, 5-phenyl-",O=C1C=C(O)C[C@@H](c2ccccc2)C1,-2.5113,1,-1.9597585,0.3034945
+anabasine,c1cncc([C@@H]2CCCCN2)c1,0.7898,1,0.32802072,0.55403084
+"2-butenal, 2-methyl-, (e)-",C/C=C(\C)C=O,-0.527,1,-0.31415278,0.18983094
+"3-hydroxy-4-oxo-4h-pyran-2,6-dicarboxylic acid",O=C(O)C1=CC(=O)C(=O)C(=C(O)O)O1,-1.3769999999999998,1,-0.88326913,0.32700405
+"acetic acid, oxo(phenylamino)-",O=C(O)C(=O)Nc1ccccc1,-1.3019,1,-1.5518856,0.17855278
+trimethyleneoxide,C1COC1,1.236,1,0.3849073,0.34503233
+2-bromo-2-methylpropane,CC(C)(C)Br,-2.3586,1,-2.9043827,0.57477045
+tetranitromethane,O=[N+]([O-])C([N+](=O)[O-])([N+](=O)[O-])[N+](=O)[O-],-2.3381,1,-1.1497663,0.62594175
+"2,4,6(1h,3h,5h)-pyrimidinetrione, 5-ethyl-5-(1-p",CCC1(N2CCCCC2)C(=O)NC(=O)NC1=O,-2.1562,1,-1.8684456,0.55451804
+methallyl alcohol,C=C(C)CO,0.4298,1,0.24242902,0.32407326
+"2,3-dimethyl-1,3-butadiene",C=C(C)C(=C)C,-2.4014,1,-2.954255,0.59217775
+dl-valine,CC(C)C(N)C(=O)O,-0.1971,1,-0.10114322,0.26422364
+"ethanone, 1-(2,3,4-trihydroxyphenyl)-",CC(=O)c1ccc(O)c(O)c1O,-2.0216,1,-1.5562966,0.14322099
+trimellitic acid,O=C(O)c1ccc(C(=O)O)c(C(=O)O)c1,-1.0003,1,-2.106196,0.34758046
+"3,4-dinitrobenzoic acid",O=C(O)c1ccc([N+](=O)[O-])c([N+](=O)[O-])c1,-1.5005,1,-2.370437,0.14838181
+"1,2-propanediol, 3-(2-methoxyphenoxy)-, 1-carbam",COc1ccccc1OCC(O)COC(N)=O,-1.5251,1,-1.7956069,0.51290566
+"2-propanol, 1,3-diiodo-",OC(CI)CI,-1.3971,1,-1.2471364,0.15607753
+"2,6-dibromoquinonechloroimide",O=C1C(Br)=CC(=NCl)C=C1Br,-3.7068,1,-3.149977,0.400094
+bis(2-chloroethyl)ethylamine,CCN(CCCl)CCCl,-3.0265,1,-1.4845989,0.527566
+ethyl valerate,CCCCC(=O)OCC,-1.7706,1,-1.6356144,0.058679745
+ethyl methyl ether,CCOC,-0.0799,1,0.53647316,0.34609112
+dodecamethylcyclohexasiloxane,C[Si]1(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O1,-7.9407,1,1.0334846,0.71957815
+decamethylcyclopentasiloxane,C[Si]1(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O[Si](C)(C)O1,-7.3387,1,0.9727219,0.89139533
+"butanoic acid, 3-amino-",CC(N)CC(=O)O,0.9867,1,-0.032676123,0.2771909
+isobutyl formate,CC(C)COC=O,-1.0006,1,-0.7636289,0.22163197
+barium acetate,CC(=O)[O-].CC(=O)[O-].[Ba+2],0.1948,3,-1.1778017,0.5747661
+"1-butanol, 3-methyl-, nitrate",CC(C)CCO[N+](=O)[O-],-2.4809,1,-2.2345643,0.3067892
+strontium acetate,CC(=O)[O-].CC(=O)[O-].[Sr+2],0.1446,3,-1.1778017,0.5747661
+"2-hydroxypropanoic acid, methyl ester",COC(=O)C(C)O,0.9825,1,0.85323554,0.14126712
+9-methyl-9-azabicyclo[3.3.1]nonan-3-one,CN1C2CCCC1CC(=O)C2,0.4167,1,0.08668838,0.20943
+nifuradene,O=C1NCCN1/N=C/c1ccc([N+](=O)[O-])o1,-3.3572,1,-3.4351687,0.26402235
+methyl propyl ether,CCCOC,-0.3857,1,-0.19379482,0.22682887
+1-monobutyrin,CCCC(=O)OCC(O)CO,-1.335,1,-0.08593311,0.47915354
+fluoromethyl sulfone,CS(=O)(=O)F,-0.5145,1,-0.43368703,0.15005934
+"methane, bromotrinitro-",O=[N+]([O-])C(Br)([N+](=O)[O-])[N+](=O)[O-],-1.7705,1,-1.1210487,0.45861194
+"3,3-dimethylpentane",CCC(C)(C)CC,-4.2286,1,-4.2606745,0.4988402
+2-methyl-1-butene,C=C(C)CC,-2.7307,1,-2.6585433,0.36666018
+"2,2,3-trimethylpentane",CCC(C)C(C)(C)C,-4.6776,1,-4.644944,0.2641366
+3-methylpentan-2-one,CCC(C)C(C)=O,-0.6805,1,-0.7456295,0.33085406
+2-methyl-3-pentanone,CCC(=O)C(C)C,-0.8106,1,-0.49057937,0.38512918
+"2,6-diethylaniline",CCc1cccc(CC)c1N,-2.3478,1,-1.9957298,0.42733747
+anatabine,C1=CC[C@@H](c2cccnc2)NC1,0.7953,1,0.40486756,0.57506675
+"2,3'-bipyridine",c1ccc(-c2cccnc2)nc1,-0.5916,1,-0.14328328,0.38786864
+3-bromo-1-nitrobenzene,O=[N+]([O-])c1cccc(Br)c1,-1.3054,1,-2.958691,0.11211183
+"3,5-dinitrophenol",O=[N+]([O-])c1cc(O)cc([N+](=O)[O-])c1,-1.663,1,-2.331049,0.23691829
+"2-propanol, 1,3-dichloro-, carbamate",NC(=O)OC(CCl)CCl,-1.3605,1,-1.3312995,0.27659634
+m-methylbenzyl alcohol,Cc1cccc(CO)c1,-0.38799999999999996,1,-0.8891123,0.19384225
+"1,4-benzenedimethanol",OCc1ccc(CO)cc1,-0.3861,1,-0.5162595,0.3377614
+3-methylheptane,CCCCC(C)CC,-5.1591,1,-4.7768774,0.23891155
+2-methyl-2-pentanol,CCCC(C)(C)O,-0.4988,1,-0.35778528,0.33682814
+bethanechol chloride,CC(C[N+](C)(C)C)OC(N)=O.[Cl-],0.5021,2,0.761604,0.7492468
+allyl acetate,C=CCOC(C)=O,-0.5534,1,-0.41635934,0.12782638
+n-butylformate,CCCCOC=O,-1.1307,1,-1.0093935,0.16497527
+"2-ethyl-2-nitro-1,3-propanediol",CCC(CO)(CO)[N+](=O)[O-],0.8264,1,-0.23020902,0.24079162
+"1,1,2-trichloropropane",CC(Cl)C(Cl)Cl,-1.8898,1,-1.9897842,0.15664424
+"ethane, 1-chloro-1-nitro-",CC(Cl)[N+](=O)[O-],-1.4374,1,-0.6746582,0.116660394
+ethylmalonic acid,CCC(C(=O)O)C(=O)O,0.7315,1,0.42475325,0.10745635
+2-nitro-1-butanol,CCC(CO)[N+](=O)[O-],-0.3436,1,-0.4120205,0.19432032
+"2,4-dichloro-6-nitrophenol",O=[N+]([O-])c1cc(Cl)cc(Cl)c1O,-4.0876,1,-3.0685225,0.26667583
+"benzoic acid, 2-(hydroxymethyl)-",O=C(O)c1ccccc1CO,-1.5508,1,-0.9388013,0.1745796
+2-ethylnitrobenzene,CCc1ccccc1[N+](=O)[O-],-2.7993,1,-2.5174112,0.16309679
+ethyl n-methylnitrosocarbamate,CCOC(=O)N(C)N=O,-0.5528,1,-0.46202812,0.23192817
+1-penten-3-ol,C=CC(O)CC,0.0193,1,-0.1963427,0.1770457
+2-methyl-3-hexanol,CCCC(O)C(C)C,-1.3093,1,-1.151859,0.3188291
+p-cyanobenzoic acid,N#Cc1ccc(C(=O)O)cc1,-2.0885,1,-2.4546206,0.38472295
+methylbutyrate,CCCC(=O)OC,-0.8331,1,-0.46505874,0.1949235
+"1,2-propylene glycol diacetate",CC(=O)OCC(C)OC(C)=O,-0.2046,1,-0.713659,0.14534739
+3-nonanol,CCCCCCC(O)CC,-2.6608,1,-2.686564,0.21455364
+"3,3-dimethyl-1-butanol",CC(C)(C)CCO,-1.1308,1,-0.91385156,0.48924223
+2-methyl-2-hexanol,CCCCC(C)(C)O,-1.0784,1,-0.8307527,0.29144755
+methoxyacetic acid,COCC(=O)O,1.0454,1,0.94965553,0.27780098
+4-methyl-1-pentanol,CC(C)CCCO,-1.1286,1,-1.1035597,0.21280488
+propyl isopropyl ether,CCCOC(C)C,-1.3373,1,-1.5538847,0.14494377
+1-propylnitrate,CCCO[N+](=O)[O-],-1.5044,1,-1.3452445,0.29551256
+3-chloro-1-propanol,OCCCCl,0.4223,1,0.35526282,0.19825211
+"hexanedioic acid, dimethyl ester",COC(=O)CCCCC(=O)OC,-1.4629,1,-1.4101889,0.17451218
+methyl n-butyl ether,CCCCOC,-0.9907,1,-0.91161454,0.21279855
+n-amyl acetate,CCCCCOC(C)=O,-1.8841,1,-1.8295681,0.19946586
+n-tridecane,CCCCCCCCCCCCC,-7.5936,1,-6.8015532,0.2509896
+n-pentadecane,CCCCCCCCCCCCCCC,-9.4464,1,-7.150401,0.28501743
+hexacosane,CCCCCCCCCCCCCCCCCCCCCCCCCC,-8.3339,1,-8.719228,0.514575
+"1,1,1,2-tetrachloroethane",ClCC(Cl)(Cl)Cl,-2.1955,1,-2.5073867,0.19135714
+tetramethylurea,CN(C)C(=O)N(C)C,0.9349,1,1.0634645,0.50220305
+isopropyl propionate,CCC(=O)OC(C)C,-1.2906,1,-0.87290704,0.22387065
+ethyl t-butyl ether,CCOC(C)(C)C,-0.9302,1,-1.6602093,0.64024186
+"1,3-diacetylurea",CC(=O)NC(=O)NC(C)=O,-0.3137,1,-0.7360427,0.21373011
+thiometon,CCSCCSP(=S)(OC)OC,-3.0905,1,-3.5110955,0.13119498
+hexamethylphosphoramide,CN(C)P(=O)(N(C)C)N(C)C,0.7467,1,1.549533,0.6284989
+"acetamide, 2,2-dichloro-",NC(=O)C(Cl)Cl,-0.2558,1,-0.11764131,0.19863357
+1-nitroso-1-methylurea,CN(N=O)C(N)=O,-0.8548,1,-0.5606121,0.21877745
+"d-glucose, 2-deoxy-2-[(ethoxycarbonyl)amino]-",CCOC(=O)N[C@@H](C=O)[C@@H](O)[C@H](O)[C@H](O)CO,0.1139,1,-0.0836277,0.37772742
+4-methyl-1-pentene,C=CCC(C)C,-3.2439,1,-3.1121058,0.13522378
+3-ethyl-5-methylphenol,CCc1cc(C)cc(O)c1,-1.7696,1,-1.5883433,0.34492096
+hexaethyl tetraphosphate,CCOP(=O)(OCC)OP(=O)(OCC)OP(=O)(OCC)OP(=O)(OCC)OCC,0.2956,1,1.0624632,0.52801555
+"9,10-dihydrophenanthrene",c1ccc2c(c1)CCc1ccccc1-2,-4.6347,1,-5.267994,0.24626648
+"phosphonic acid, (trichloromethyl)-, diethyl est",CCOP(=O)(OCC)C(Cl)(Cl)Cl,-1.7541,1,-1.327396,0.49446845
+"benzenemethanol, 4-bromo-",OCc1ccc(Br)cc1,-1.9295,1,-2.1079807,0.2187142
+demeton-s-methyl,CCSCCSP(=O)(OC)OC,-1.8438,1,-0.90954,0.17291525
+"hexanedioic acid, 2,3,3-trimethyl-",CC(C(=O)O)C(C)(C)CCC(=O)O,-1.5265,1,-1.1542873,0.24109837
+n-(hydroxymethyl)acrylamide,C=CC(=O)NCO,0.8101,1,0.3793469,0.45420262
+6-undecanone,CCCCCC(=O)CCCCC,-3.5322,1,-3.6994538,0.5377766
+butyl nitrate,CCCCO[N+](=O)[O-],-2.0268,1,-1.9161888,0.2048743
+3-hexyne,CCC#CCC,-2.1675,1,-3.2297,0.27839088
+2-azacyclo-nonanone,O=C1CCCCCCCN1,0.6329,1,-0.6339928,0.48450446
+"2,3-dihydro-1,2-benzisothiazole-1,1-dioxide",O=S1(=O)NCc2ccccc21,-1.5208,1,-1.5956045,0.36641666
+n-benzyl-n-methylnitrosoamine,CN(Cc1ccccc1)N=O,-1.5224,1,-1.1916893,0.23142006
+"acetic acid, (nitrooxy)-, ethyl ester",CCOC(=O)CO[N+](=O)[O-],-1.7111,1,-1.128998,0.23224223
+2-hydroxypropyl acrylate,C=CC(=O)OCC(C)O,0.8856,1,0.20401654,0.17181191
+"phosphonic diamide, p-(5-amino-3-phenyl-1h-1,2,4",CN(C)P(=O)(N(C)C)n1nc(-c2ccccc2)nc1N,-3.0709,1,-2.0632405,0.27562115
+"glycine, n-(2,4,6-trinitrophenyl)-",O=C(O)CNc1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-],-2.3922,1,-2.77347,0.31546777
+glyphosphate,O=C(O)CNCP(=O)(O)O,-1.2069,1,-0.28182298,0.18582633
+1-bromo-2-fluorobenzene,Fc1ccccc1Br,-2.6958,1,-2.7667456,0.34239882
+hexyl p-hydroxybenzoate,CCCCCCOC(=O)c1ccc(O)cc1,-3.949,1,-3.798304,0.19461435
+dichlofluanid,CN(C)S(=O)(=O)N(SC(F)(Cl)Cl)c1ccccc1,-5.4088,1,-4.2470517,0.4162544
+dimethoxon,CNC(=O)CSP(=O)(OC)OC,0.6712,1,0.61618125,0.6758738
+n-nitrosodiethanolamine,O=NN(CCO)CCO,0.8724,1,0.55609,0.4789595
+tri(n-octyl)amine,CCCCCCCCN(CCCCCCCC)CCCCCCCC,-6.8496,1,-5.473413,0.32598507
+"urea, (1,1-dimethylethyl)-",CC(C)(C)NC(N)=O,-0.7306,1,-0.84928703,0.18234643
+2-heptyne,CC#CCCCC,-2.7695,1,-3.8650753,0.19124189
+peruvoside,COC1C(O)[C@@H](O[C@H]2CC[C@]3(C=O)C4CC[C@]5(C)[C@@H](C6=CC(=O)OC6)CC[C@]5(O)C4CC[C@@H]3C2)OC(C)[C@H]1O,-3.1373,1,-4.461506,0.5350031
+3-hydroxy-aspartic acid,N[C@H](C(=O)O)[C@@H](O)C(=O)O,-0.8271,1,-0.58011055,0.56710684
+"2,5-dihydroxybenzaldehyde",O=Cc1cc(O)ccc1O,-1.0004,1,-1.1995304,0.19754244
+"benzoic acid, 4-hydroxy, octyl ester",CCCCCCCCOC(=O)c1ccc(O)cc1,-4.2224,1,-4.573974,0.22325684
+homidium bromide [ban:inn],CC[n+]1c(-c2ccccc2)c2cc(N)ccc2c2ccc(N)cc21.[Br-],-1.2948,2,-2.4025362,0.81931883
+tetramethyl decynediol,CC(C)C(C)C(C)C(O)C#CC(C)C(C)O,-2.2756,1,-2.667254,0.40495875
+"cyclohexanone, 2-(1-cyclohexen-1-yl)-",O=C1CCCCC1C1=CCCCC1,-2.7739999999999996,1,-2.81778,0.44519192
+"n,n-diethyl succinamic acid",CCN(CC)C(=O)CCC(=O)O,-0.7937,1,-0.02401352,0.3729973
+"urea, (4-methoxyphenyl)-",COc1ccc(NC(N)=O)cc1,-1.5917,1,-1.7475739,0.25802058
+4-methoxy-2-nitrophenol,COc1ccc(O)c([N+](=O)[O-])c1,-2.8409,1,-2.4686894,0.27486205
+3-penten-2-ol,C/C=C/C(C)O,0.0152,1,-0.1166183,0.21158332
+2-methyl-4-chlorophenol,Cc1cc(Cl)ccc1O,-1.5519999999999998,1,-1.5116752,0.26229188
+"urea, n,n''-ethylidenebis-",CC(NC(N)=O)NC(N)=O,-0.5916,1,-1.0514065,0.32560495
+pentrinitrol,O=[N+]([O-])OCC(CO)(CO[N+](=O)[O-])CO[N+](=O)[O-],-1.585,1,-2.1065128,0.7620519
+malaoxon,CCOC(=O)CC(SP(=O)(OC)OC)C(=O)OCC,-1.6223,1,-0.8022636,0.317978
+aldicarb sulfoxide,CNC(=O)O/N=C/C(C)(C)S(C)=O,-0.8673,1,-0.77056754,0.30050057
+aldicarb sulfone,CNC(=O)O/N=C/C(C)(C)S(C)(=O)=O,-1.3469,1,-1.1501869,0.26427278
+2-undecanol,CCCCCCCCCC(C)O,-2.9418,1,-4.1351957,0.14058095
+isopropyl nitrate,CC(C)O[N+](=O)[O-],-1.4593,1,-1.057181,0.14333384
+"methane, chloronitro-",O=[N+]([O-])CCl,-0.281,1,-0.6177775,0.258967
+"3,4-dichlorobenzyl alcohol",OCc1ccc(Cl)c(Cl)c1,-2.0439,1,-2.4111838,0.23297434
+fluspirilene,O=C1NCN(c2ccccc2)C12CCN(CCCC(c1ccc(F)cc1)c1ccc(F)cc1)CC2,-4.6772,1,-5.431186,0.5127918
+undecanedioic acid,O=C(O)CCCCCCCCCC(=O)O,-1.6274,1,-2.65428,0.277065
+tritac,CC(O)COCc1c(Cl)ccc(Cl)c1Cl,-3.5673,1,-3.2722073,0.17772299
+o-nitrophenoxyacetic acid,O=C(O)COc1ccccc1[N+](=O)[O-],-2.016,1,-1.9383564,0.19492258
+di-tert-butylsulfone,CC(C)(C)S(=O)(=O)C(C)(C)C,-1.2177,1,-2.8601654,0.7910245
+dipropalin,CCCN(CCC)c1c([N+](=O)[O-])cc(C)cc1[N+](=O)[O-],-2.9663,1,-5.363656,0.2508913
+"2,4-d, methyl ester",COC(=O)COc1ccc(Cl)cc1Cl,-2.9596,1,-3.4433951,0.45255557
+"2,4-d, butoxyethyl ester",CCCCOCCOC(=O)COc1ccc(Cl)cc1Cl,-4.4276,1,-4.1563797,0.43019512
+chlorotrinitromethane,O=[N+]([O-])C(Cl)([N+](=O)[O-])[N+](=O)[O-],-1.9259,1,-1.1755015,0.34298766
+"propanoic acid, 4-nitrophenyl ester",CCC(=O)Oc1ccc([N+](=O)[O-])cc1,-3.8925,1,-2.9862685,0.22022511
+1-bromo-2-ethylbenzene,CCc1ccccc1Br,-3.6702,1,-3.4582336,0.39387375
+"2-propenamide, 3-(2-nitrophenyl)-",NC(=O)C=Cc1ccccc1[N+](=O)[O-],-1.2837,1,-2.6362252,0.15756075
+butylate,CCSC(=O)N(CC(C)C)CC(C)C,-3.6839999999999997,1,-3.1368515,0.18527521
+"4-imidazolidinone, 3-phenyl-2-thioxo-",O=C1CNC(=S)N1c1ccccc1,-3.2425,1,-2.2459292,0.14940186
+n-decylamine,CCCCCCCCCCN,-2.4564,1,-1.3201466,0.50833464
+aminocarb,CNC(=O)Oc1ccc(N(C)C)c(C)c1,-2.3572,1,-1.977774,0.6391576
+"propanamide, 2-hydroxy-",CC(O)C(N)=O,0.9435,1,0.3248524,0.18772098
+diethyl pimelate,CCOC(=O)CCCCCC(=O)OCC,-2.0408,1,-2.7562084,0.31398013
+diethyl suberate,CCOC(=O)CCCCCCC(=O)OCC,-2.5304,1,-3.2718844,0.2532968
+"dl-allothreonine, o-methyl-",COC(C)C(N)C(=O)O,0.4853,1,0.21528058,0.19336252
+dicryl,C=C(C)C(=O)Nc1ccc(Cl)c(Cl)c1,-4.4325,1,-3.9468124,0.1587131
+nonanonitrile,CCCCCCCCC#N,-3.2987,1,-3.411158,0.33564055
+triallate,CC(C)N(C(=O)SCC(Cl)=C(Cl)Cl)C(C)C,-4.8818,1,-4.987329,0.2941151
+dibutyl methylphosphonate,CCCCOP(C)(=O)OCCCC,-1.4155,1,-1.4836546,0.24448662
+tri-sec-butanolamine,CCC(O)CN(CC(O)CC)CC(O)CC,-0.5229,1,-0.141713,0.3935041
+dodine,CC(=O)O.CCCCCCCCCCCCN=C(N)N,-2.6592,2,-2.0288956,0.7682502
+o-methoxybenzamide,COc1ccccc1C(N)=O,-1.7815,1,-1.34629,0.23413824
+glyphosine,O=C(O)CN(CP(=O)(O)O)CP(=O)(O)O,-0.0256,1,-0.17885308,0.33430457
+disulfoton sulfone,CCOP(=S)(OCC)SCCS(=O)(=O)CC,-2.5403,1,-3.1703286,0.2000296
+formothion,COP(=S)(OC)SCC(=O)N(C)C=O,-1.9954,1,-1.5098718,0.5931884
+phorate sulfoxide,CCOP(=S)(OCC)SCS(=O)CC,-1.5384,1,-2.6239185,0.16406617
+mecarbam,CCOC(=O)N(C)C(=O)CSP(=S)(OCC)OCC,-2.5177,1,-2.9842994,0.23369324
+"butanoic acid, 4-nitrophenyl ester",CCCC(=O)Oc1ccc([N+](=O)[O-])cc1,-3.9404,1,-3.398367,0.26950377
+"4,4'-dicyano-4,4'azo-di-valeric acid",C[C@@](C#N)(CCC(=O)[O-])N=N[C@@](C)(C#N)CCC(=O)[O-],-2.0083,1,-2.3305678,0.7941138
+".beta.-alanine, n-methyl-",CNCCC(=O)O,-0.0543,1,0.6138538,0.25865683
+"trans-2,5-dimethylpiperazine",C[C@H]1C[NH2+][C@H](C)C[NH2+]1,0.4864,1,1.6124233,0.5159327
+"1-chloro-1,2,2,2-tetrafluoroethane",FC(Cl)C(F)(F)F,-1.959,1,-1.7629315,0.18135379
+m-chloroanisole,COc1cccc(Cl)c1,-2.783,1,-2.4692829,0.22194822
+"phosphonic acid, phenyl, di-2-propenyl ester",C=CCOP(=O)(OCC=C)c1ccccc1,-2.8999,1,-2.0033517,0.3989785
+"thiocyanic acid, 4-aminophenyl ester",N#CSc1ccc(N)cc1,-2.6015,1,-2.2107596,0.5790177
+"l-leucine, n-methyl-",CN[C@@H](CC(C)C)C(=O)O,-0.5146,1,-0.14519867,0.49281248
+"1,6-heptadiene",C=CCCCC=C,-3.3396,1,-3.101743,0.10005864
+tetrapropyl thiopyrophosphorate,CCCOP(=S)(OCCC)OP(=S)(OCCC)OCCC,-4.1009,1,-5.276406,0.53957677
+"peroxide, bis(1-oxopropyl)",CCC(=O)OOC(=O)CC,-0.9634,1,-0.81070215,0.41833398
+2-(p-chlorophenoxy)propionic acid,CC(Oc1ccc(Cl)cc1)C(=O)O,-2.1351,1,-2.3728735,0.12955394
+dimethylguanidine,CN(C)C(=N)N,-1.7306,1,0.5686079,0.3702888
+"1-butene, 4-isothiocyanato-",C=CCCN=C=S,-2.391,1,-2.3379908,0.2588623
+"2,2,5-trimethylhexane",CC(C)CCC(C)(C)C,-5.0474,1,-4.983668,0.28811908
+"1,3-benzenedisulfonamide",NS(=O)(=O)c1cccc(S(N)(=O)=O)c1,-2.1693,1,-1.6456242,0.40574196
+fenclorim,Clc1cc(Cl)nc(-c2ccccc2)n1,-4.9544,1,-3.4659271,0.34052283
+"propanedioic acid, dihydrazide",NNC(=O)CC(=O)NN,-0.121,1,-0.62459725,0.57645714
+"2-butanamine, 3,3-dimethyl-",C[C@H]([NH3+])C(C)(C)C,0.9861,1,-0.58748233,0.44984743
+"2,2-dimethyl-3-pentanol",CCC(O)C(C)(C)C,-1.1514,1,-1.0216649,0.35354048
+n-(3-chlorallyl) hexaminium chloride,Cl/C=C/C[N+]12CN3CN(CN(C3)C1)C2.[Cl-],0.0829,2,0.20753936,1.2838652
+"butanedioic acid, tetraethyl-",CCC(CC)(C(=O)O)C(CC)(CC)C(=O)O,-2.9644,1,-1.3908298,0.55315113
+"propanoic acid, 2-methyl-, 4-nitrophenyl ester",CC(C)C(=O)Oc1ccc([N+](=O)[O-])cc1,-3.9588,1,-3.369859,0.40767768
+"l-aspartic acid, n-methyl-",CNC(CC(=O)O)C(=O)O,-0.7544,1,0.064177275,0.47165293
+decylpropanedioic acid,CCCCCCCCCCC(C(=O)O)C(=O)O,-3.99,1,-3.494088,0.53116155
+"benzenemethanol, 2-hydroxy-5-methyl-",Cc1ccc(O)c(CO)c1,-0.3143,1,-0.74418163,0.29348326
+niflumic acid,O=C(O)c1cccnc1Nc1cccc(C(F)(F)F)c1,-4.1718,1,-3.825882,0.49147362
+"3,4-hexanedione, dioxime",CC/C(N=O)=C(/CC)NO,-2.5525,1,-1.1456387,0.67110384
+n-nitrosomethylvinylamine,C=CN(C)N=O,-0.4579,1,-0.17961249,0.25729162
+"phosphonic diamide, p-phenyl-",NP(N)(=O)c1ccccc1,-1.1482,1,-0.40927935,0.5889246
+"1,3-propanediamine, n-phenyl-",NCCCNc1ccccc1,-1.6543,1,-1.1950352,0.1517554
+nitralin,CCCN(CCC)c1c([N+](=O)[O-])cc(S(C)(=O)=O)cc1[N+](=O)[O-],-5.7601,1,-4.373611,0.6367686
+"propanoic acid, 2,2'-dithiobis-",O=C(O)CCSSCCC(=O)O,-0.9301,1,-1.6523955,0.30891618
+"acetamide, 2-chloro-n-(chloroacetyl)-",O=C(CCl)NC(=O)CCl,-2.2304,1,-0.47002953,0.2691869
+"benzoic acid, 4,5-dimethoxy-2-nitro-",COc1cc(C(=O)[O-])c([N+](=O)[O-])cc1OC,-0.7543,1,-2.5812938,0.31543168
+"benzeneacetonitrile, .alpha.-(diethylamino)-",CCN(CC)C(C#N)c1ccccc1,-0.9738,1,-2.008058,0.32015553
+"ethane, 1,1'-oxybis[2-[(2-chloroethyl)sulfonyl]-",O=S(=O)(CCCl)CCOCCS(=O)(=O)CCCl,-1.9408,1,-1.7581053,0.25469512
+"1,4-benzenedicarboxylic acid, 2-methoxy-",COc1cc(C(=O)O)ccc1C(=O)O,-1.9916,1,-2.5859566,0.46772707
+"acetamide, n-(4-chloro-2-methylphenyl)-",CC(=O)Nc1ccc(Cl)cc1C,-2.3097,1,-2.49091,0.450541
+"propanamide, 2-hydroxy-n-pentyl-",CCCCCNC(=O)C(C)O,-0.3825,1,-0.68752164,0.32785156
+"phosphonic acid, 3-(nitrophenyl)-",O=[N+]([O-])c1cccc(P(=O)(O)O)c1,0.6835,1,-1.0658624,0.33392352
+"propionic acid, 3-methoxy-, propyl ester",CCCOC(=O)CCOC,-0.6598,1,-0.3586648,0.31235105
+"1h-pyrrole, 2,3-dihydro-1,5-dimethyl-",CC1=CCCN1C,0.1265,1,-0.124153614,0.3428011
+n-hexyl-lactamide,CCCCCCNC(=O)C(C)O,-0.9487,1,-1.1907718,0.2558332
+2-acetoxy-propionic acid butyl ester,CCCCOC(=O)C(C)OC(C)=O,-0.7536,1,-1.8462454,0.21437839
+"phenol, 2-methyl-5-nitro-",Cc1ccc([N+](=O)[O-])cc1O,-2.1851,1,-2.586734,0.19355047
+"l-glutamic acid, n,n-bis(2-cyanoethyl)-",N#CCCN(CCC#N)C(CCC(=O)O)C(=O)O,-0.2275,1,-0.6059227,0.46327835
+"2-butenedioic acid, 2-propyl-, (e)-",CCC/C(=C\C(=O)O)C(=O)O,-1.1538,1,-0.6412473,0.35771352
+"2,6-di-sec-butylphenol",CC[C@H](C)c1cccc([C@H](C)CC)c1O,-5.0593,1,-3.9721515,0.32627442
+3-methyl-3-heptanol,CCCCC(C)(O)CC,-1.7356,1,-1.1269583,0.27357742
+"2-pyrrolidinecarboxamide, 5-oxo-n-phenyl-",O=C1CCC(C(=O)Nc2ccccc2)N1,-1.3278,1,-2.0736794,0.44957852
+"naphtho[1,2-c]furan-1(3h)-one",O=C1OCc2ccc3ccccc3c21,-3.3062,1,-3.6567333,0.12867591
+endrocide (endox) (coumatetralyl),O=c1c(C2CCCc3ccccc32)c(O)oc2ccccc12,-4.8638,1,-4.8106465,0.59590644
+"ethanol, 2-mercapto-, 1-acetate",CC(=O)OCCS,-1.5,1,-0.34427333,0.29798353
+"propanoic acid, 3-phosphono-",O=C(O)CCP(=O)(O)O,0.5007,1,0.33120626,0.12059181
+"ethanamine, 2,2'-thiobis[n,n-diethyl-",CCN(CC)CCSCCN(CC)CC,-2.3663,1,-1.4733853,0.67967707
+"methanamine, n-chloro-",CNCl,0.2806,1,0.45978457,0.36574283
+c.i. disperse orange 13,O=C1C=CC(=NNc2ccc(N=Nc3ccccc3)c3ccccc23)C=C1,-6.0092,1,-6.878289,0.16208108
+"benzenesulfonamide, 3-amino-4-methyl-",Cc1ccc(S(N)(=O)=O)cc1N,-1.9169,1,-1.8703864,0.23522568
+"lactamide, n-octyl-",CCCCCCCCNC(=O)C(C)O,-2.2827,1,-2.4291816,0.32212546
+"propanoic acid, 2-(acetyloxy)-, methyl ester",COC(=O)C(C)OC(C)=O,-0.2617,1,-0.27105683,0.3374689
+"urea, 1-methyl-1-p-tolyl-",Cc1ccc(N(C)C(N)=O)cc1,-0.423,1,-1.8006289,0.18903232
+"2,4-dimethyl-1-pentanol",CC(C)CC(C)CO,-1.6007,1,-1.4670266,0.29552186
+"benzamide, 4-(aminosulfonyl)-",NC(=O)c1ccc(S(N)(=O)=O)cc1,-2.3015,1,-2.1193936,0.3317536
+"9-acridinol, 9,10-dihydro-10-methyl-9-phenyl-",CN1c2ccccc2C(O)(c2ccccc2)c2ccccc21,-3.9031,1,-4.5579286,0.35400444
+"dl-aspartic acid, n,n-bis(2-cyanoethyl)-",N#CCCN(CCC#N)C(CC(=O)O)C(=O)O,-1.5337,1,-0.6822189,0.4514807
+trichothecin,C/C=C\C(=O)O[C@@H]1C[C@H]2O[C@@H]3C=C(C)C(=O)C[C@]3(C)[C@]1(C)[C@@]21CO1,-2.9196,1,-4.0425596,0.46557945
+"l-serine, n-l-seryl-",NC(CO)C(=O)NC(CO)C(=O)O,-0.5847,1,0.035631083,0.30840346
+"phthalic acid, 3-nitro-, 2-propyl ester",CC(C)OC(=O)c1cccc([N+](=O)[O-])c1C(=O)[O-],-2.3466,1,-2.478197,0.28485668
+"phthalic acid, 3-nitro-, isopentyl ester",CC(C)CCOC(=O)c1cccc([N+](=O)[O-])c1C(=O)[O-],-3.0689,1,-2.9937878,0.50694287
+"phosphinic acid, mesityl-",Cc1cc(C)c([PH](=O)O)c(C)c1,-2.7896,1,-1.4672819,0.42646
+"guanidine, n-methyl-n,n'-dinitro-",CN(/C(N)=N/[N+](=O)[O-])[N+](=O)[O-],-0.6104,1,-2.0782695,0.3692887
+glutamic acid,NC(CCC(=O)O)C(=O)O,-0.9916,1,-0.44415727,0.13392049
+"acetamide, n,n'-(phenylmethylene)bis-",CC(=O)NC(NC(C)=O)c1ccccc1,-1.3144,1,-1.610534,0.30950105
+"phosphinic acid, dibutyl-, ethyl ester",CCCCP(=O)(CCCC)OCC,-1.2005,1,-1.7098286,0.17246069
+4-chloro-5-methyl-2-nitrophenol,Cc1cc(O)c([N+](=O)[O-])cc1Cl,-4.3901,1,-3.2804062,0.25617832
+"chloramben, methyl ester",COC(=O)c1cc(Cl)cc(N)c1Cl,-3.2634,1,-3.6839974,0.32370457
+"butanediamide, n,n,n',n'-tetramethyl-",CN(C)C(=O)CCC(=O)N(C)C,0.5035,1,0.81845075,0.33857593
+endrin aldehyde,O=CC1CC2C3C1C1(Cl)C(Cl)(Cl)C3(Cl)C3(Cl)C2C13Cl,-7.2006,1,-5.2637353,0.4929263
+"benzenamine, n-ethyl-2,4,6-trinitro-",CCNc1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-],-3.4085,1,-3.4150994,0.2919938
+"acetic acid, [2-methoxy-4-(1-propenyl)phenoxy]-",C/C=C/c1ccc(OCC(=O)[O-])c(OC)c1,-1.5826,1,-2.530054,0.39412323
+phenylethanolamine,NCC(O)c1ccccc1,-0.4764,1,-0.7267622,0.29672962
+pretilchlor,CCCOCCN(C(=O)CCl)c1c(CC)cccc1CC,-3.795,1,-3.4659724,0.24418965
+"1,1,1-trichloropropane",CCC(Cl)(Cl)Cl,-1.8898,1,-2.3421462,0.19093321
+"ethanol, 2-(octyloxy)-",CCCCCCCCOCCO,-2.125,1,-1.5355502,0.6384857
+methamidophos,COP(N)(=O)SC,0.8504,1,0.20404229,0.40527207
+"l-tyrosine, n-acetyl-3,5-dibromo-",CC(=O)N[C@@H](Cc1cc(Br)c(O)c(Br)c1)C(=O)O,-2.1830000000000003,1,-2.103775,0.31594384
+"phenol, 2,3,4,6-tetrachloro-5-methyl-",Cc1c(Cl)c(O)c(Cl)c(Cl)c1Cl,-4.6021,1,-4.0468917,0.48010275
+azadirachtin,C/C=C(\C)C(=O)O[C@H]1C[C@@H](OC(C)=O)[C@@]2(C(=O)OC)CO[C@H]3[C@@H](O)[C@@](C)([C@]45O[C@@]4(C)[C@H]4C[C@@H]5O[C@@H]5OC=C[C@@]54O)[C@@H]4[C@@](O)(C(=O)OC)OC[C@@]14[C@@H]32,-3.4428,1,-4.511423,0.608787
+landrin,CNC(=O)Oc1cc(C)cc(C)c1C,-1.9851,1,-2.7849765,0.34688488
+"propane, 1,2,2,3-tetrachloro-",ClCC(Cl)(Cl)CCl,-2.5785,1,-2.691125,0.22718734
+periplocin,COC1C(O)[C@H](O[C@H]2CC[C@]3(C)C4CC[C@]5(C)[C@@H](C6=CC(=O)OC6)CC[C@]5(O)C4CC[C@]3(O)C2)OC(CO[C@@H]2C(O)C[C@@H](O)OC2C)[C@H]1O,-1.94,1,-4.449599,0.5608652
+bromofenoxim,O=C1C(Br)=CC(=CNOc2ccc([N+](=O)[O-])cc2[N+](=O)[O-])C=C1Br,-6.6637,1,-5.2481065,0.50715894
+n-nitrososarcosine,CN(CC(=O)O)N=O,0.9278,1,0.14633656,0.29972893
+kitazine,CCOP(=O)(OCC)SCc1ccccc1,-2.4155,1,-2.3898418,0.1940722
+"1-butanamine, n-ethyl-",CCCCNCC,-0.4405,1,-0.59809273,0.45027617
+pyrazophos,CCOC(=O)c1cn2nc(OP(=S)(OCC)OCC)cc2nc1C,-4.9489,1,-4.8346305,0.14453876
+guazatine free base,NC(N)=NCCCCCCCCNCCCCCCCCN=C(N)N,0.3322,1,-1.0719961,1.0205164
+"propanoic acid, 2-hydroxy-, 2-butoxy-1-methyl-2-",CCCCOC(=O)C(C)OC(=O)C(C)O,-1.3752,1,-0.90259874,0.31371474
+dechlorane plus,ClC1=C(Cl)C2(Cl)C3CCC4C(CCC3C1(Cl)C2(Cl)Cl)C1(Cl)C(Cl)=C(Cl)C4(Cl)C1(Cl)Cl,-13.1719,1,-10.636394,0.5233544
+delmadinone acetate,CC(=O)OC1(C(C)=O)CCC2C3C=C(Cl)C4=CC(=O)C=CC4(C)C3CCC21C,-4.9453,1,-5.531453,0.27862972
+sec-butylamine,CCC(C)N,0.1851,1,0.33320957,0.17685153
+"propanoic acid, 3-ethoxy-, methyl ester",CCOCCC(=O)OC,-0.0719,1,-0.106686115,0.27818966
+fenazaflor,O=C(Oc1ccccc1)n1c(C(F)(F)F)nc2cc(Cl)c(Cl)cc21,-4.4603,1,-5.775035,0.5116087
+"1,1,2,3,3-pentachloropropane",ClC(Cl)C(Cl)C(Cl)Cl,-2.7223,1,-2.335505,0.38692904
+"benzoic acid, 4-hydroxy-3-iodo-, propyl ester",CCCOC(=O)c1ccc(O)c(I)c1,-3.6865,1,-3.5357544,0.1226899
+"2-naphthol, 3-(2-imidazolin-2-yl)-",Oc1cc2ccccc2cc1C1=NCCN1,-3.3015,1,-3.3500075,0.5416024
+"l-glutamic acid, n-l-leucyl-",CC(C)C[C@H](N)C(=O)N[C@@H](CCC(=O)O)C(=O)O,-0.8969,1,-0.82096577,0.20290548
+"hydantoin, 5-methyl-5-(2-piperidinoethyl)-",CC1(CCN2CCCCC2)NC(=O)NC1=O,-0.8213,1,-1.608082,0.58512014
+"3,4,5-trichloroveratrole",COc1cc(Cl)c(Cl)c(Cl)c1OC,-4.3701,1,-4.5739703,0.49081448
+"butanoic acid, 2-(ethylamino)-",CCNC(CC)C(=O)O,-0.4189,1,0.040408134,0.40335923
+"acetone, 4-(p-nitrophenyl)semicarbazone",CC(C)=NNC(=O)Nc1ccc([N+](=O)[O-])cc1,-3.5952,1,-3.3556023,0.51143545
+bensultap,CN(C)C(CSS(=O)(=O)c1ccccc1)CSS(=O)(=O)c1ccccc1,-5.76,1,-3.6281152,0.6677933
+"phenol, 4-amino-2,6-dinitro-",Nc1cc([N+](=O)[O-])c(O)c([N+](=O)[O-])c1,-2.3853,1,-2.5871086,0.47742742
+fentiazac,O=C(O)Cc1sc(-c2ccccc2)nc1-c1ccc(Cl)cc1,-4.9644,1,-4.0883975,0.4784586
+"1-pentene, 5-isothiocyanato-",C=CCCCN=C=S,-2.9004,1,-2.6727443,0.40409735
+"hydrazinecarboximidamide, n-nitro-",N=C(NN)N[N+](=O)[O-],-1.6458,1,-0.7810614,0.16581886
+albuterol,CC(C)(C)NCC(O)c1ccc(O)c(CO)c1,-1.2298,1,-1.2330824,0.4149513
+"3-heptanol, 2-methyl-",CCCCC(O)C(C)C,-1.8122,1,-1.6912689,0.24625377
+"3-heptanol, 5-methyl-",CCC(C)CC(O)CC,-1.8602,1,-1.5318348,0.15285453
+ethylisopentylcarbinol,CCC(O)CCC(C)C,-1.9272,1,-1.4548738,0.2521628
+"2,5-selenophenedicarboxylic acid, tetrahydro-",O=C(O)C1CCC(C(=O)O)[Se]1,-0.545,1,-0.55478257,0.15396725
+ethyl isopropylamine,CCNC(C)C,1.0597,1,0.3759621,0.22233917
+"a-(2,2,2-trichloroethyl)styrene",C=C(CC(Cl)(Cl)Cl)c1ccccc1,-4.2822,1,-4.9318724,0.3547713
+"2-butanol, 3,3-dimethyl-, (.+-.)-",CC(O)C(C)(C)C,-0.6238,1,-0.39825243,0.27846873
+"acetamide, n-(4-propoxyphenyl)-",CCCOc1ccc(NC(C)=O)cc1,-3.0557,1,-2.5944986,0.21405424
+1-hexyl nitrate,CCCCCCO[N+](=O)[O-],-3.1265,1,-3.2394245,0.3886042
+"1,2-pentanediol, 1-phenyl-2-propyl-",CCCC(O)(CCC)C(O)c1ccccc1,-2.648,1,-1.9578787,0.34731382
+"1,2-hexanediol, 2-butyl-1phenyl-",CCCCC(O)(CCCC)C(O)c1ccccc1,-3.2225,1,-2.467691,0.26701555
+chloraniformethane,O=CNC(Nc1ccc(Cl)c(Cl)c1)C(Cl)(Cl)Cl,-3.3228,1,-4.693692,0.30964023
+"1,2,4-thiadiazolidine-3,5-dithione",S=c1[nH]sc(=S)[nH]1,-1.7618,1,-2.404705,0.46172997
+"2-butanol, 3-chloro-2-methyl-",CC(Cl)C(C)(C)O,-0.2926,1,-0.40333566,0.3052139
+"4-heptanol, 2-methyl-",CCCC(O)CC(C)C,-1.9079,1,-1.629537,0.3140373
+"acetic acid, 1-(3,4-dichlorophenyl)-2,2,2-trichl",CC(=O)OC(c1ccc(Cl)c(Cl)c1)C(Cl)(Cl)Cl,-3.8279,1,-5.071707,0.41969192
+"1,2,3-thiadiazole-4-carboxylic acid, 5-methyl-",Cc1snnc1C(=O)O,-0.4598,1,-1.2290437,0.2038338
+"phosphonic acid, (1,6-hexanediylbis(nitrilobis(m",O=P(O)(O)CN(CCCCCCN(CP(=O)(O)O)CP(=O)(O)O)CP(=O)(O)O,-1.5161,1,-0.21547818,0.31514576
+2-methyl-4-bromoacetanilide,CC(=O)Nc1ccc(Br)cc1C,-1.756,1,-2.6896987,0.45217577
+"acetamide-2-chloro-n-(2,6-dimethylphenyl)-n-((2-",Cc1cccc(C)c1N(COCC(C)C)C(=O)CCl,-3.6822,1,-3.6450615,0.32423782
+"hexanedioic acid, 3-butyl-",CCCCC(CCC(=O)O)CC(=O)O,-1.3974,1,-1.5556681,0.12959583
+"4(1h)-pteridinone, 6,7-diphenyl-",O=c1nc[nH]c2nc(-c3ccccc3)c(-c3ccccc3)nc12,-3.1766,1,-5.0292635,0.15510435
+"phenol, 2-iodo-6-methyl-",Cc1cccc(I)c1O,-1.8378,1,-2.114975,0.17714398
+chlormephos,CCOP(=S)(OCC)SCCl,-3.5924,1,-3.2154732,0.3687202
+mcpa-thioethyl,CCSC(=O)COc1ccc(Cl)cc1C,-5.027,1,-3.9317315,0.3842385
+profluralin,CCCN(CC1CC1)c1c([N+](=O)[O-])cc(C(F)(F)F)cc1[N+](=O)[O-],-6.5407,1,-6.0272875,0.19510666
+"phosphoric acid, diethyl 2-methylpropyl ester",CCOP(=O)(OCC)OCC(C)C,-1.1765,1,-0.7544454,0.18584226
+"pentanoic acid, 4-oxo-3-(phenylmethylene)-",CC(=O)C(=Cc1ccccc1)CC(=O)O,-1.6111,1,-2.005279,0.33868682
+"butanoic acid, 1,2-ethanediylbis(oxy-2,1-ethaned",CCCC(=O)OCCOCCOCCOC(=O)CCC,-1.5598,1,-1.7172735,0.6618197
+"3-pyridinecarboxamide, n-[(phenylamino)carbonyl]",O=C(NC(=O)c1cccnc1)Nc1ccccc1,-3.3825,1,-3.335886,0.21064168
+diisooctyl phthalate,CC(C)CCCCCOC(=O)c1ccccc1C(=O)OCCCCCC(C)C,-6.6375,1,-6.662122,0.31549308
+"2h-purine-2-thione, 1,3-dihydro-",S=c1ncc2[nH]cnc2[nH]1,-2.5803,1,-2.1132712,0.26066512
+dinitramine,CCN(CC)c1c([N+](=O)[O-])cc(C(F)(F)F)c(N)c1[N+](=O)[O-],-5.4668,1,-5.2636976,0.599258
+benzo(a)fluorene,c1ccc2c(c1)Cc1c-2ccc2ccccc12,-6.678,1,-6.624707,0.26948473
+metrizamide,CC(=O)Nc1c(I)c(C(=O)NC2C(O)[C@H](O)C(CO)O[C@@H]2O)c(I)c(N(C)C(C)=O)c1I,-0.1982,1,-1.7456799,0.6547629
+procymidone,CC12CC1(C)C(=O)N(c1cc(Cl)cc(Cl)c1)C2=O,-4.8003,1,-4.8532505,0.11136199
+methyl phenylsulfonyl acetate,COC(=O)CS(=O)(=O)c1ccccc1,-1.1406,1,-1.925284,0.18534808
+dipropylene glycol methyl ether,COC(C)COC(C)CO,0.8292,1,0.32822284,0.29479676
+butocarboxim,CNC(=O)O/N=C(/C)C(C)SC,-0.7353,1,-1.2860091,0.5034374
+butoxycarboxim,CNC(=O)O/N=C(\C)C(C)S(C)(=O)=O,-0.0267,1,-0.93818617,0.31565574
+"dl-alanine, n-(2-chlorophenyl)-",CC(Nc1ccccc1Cl)C(=O)O,-2.3271,1,-1.9717525,0.27441984
+bilanafos,C[C@H](NC(=O)[C@H](C)NC(=O)[C@@H](N)CCP(C)(=O)O)C(=O)O,0.4904,1,-0.12353349,0.1925122
+isothioate,COP(=S)(OC)SCCSC(C)C,-3.4288,1,-3.857566,0.2188136
+1-hexadecanol,CCCCCCCCCCCCCCCCO,-6.7697,1,-5.241284,0.11047401
+tiocarbazil,CCC(C)N(C(=O)SCc1ccccc1)C(C)CC,-5.0484,1,-4.363111,0.35845336
+"benzamide, 2-amino-3,5-dichloro-",NC(=O)c1cc(Cl)cc(Cl)c1N,-2.0814,1,-3.1215844,0.19066595
+metoprolol,COCCc1ccc(OCC(O)CNC(C)C)cc1,-1.1992,1,-1.1990383,0.25001487
+"pyrido[3,2-d]pyrimidin-4(1h)-one",O=c1nc[nH]c2cccnc12,-2.0656,1,-1.636549,0.22559187
+1-chloro-2-nitropropane,C[C@@H](CCl)[N+](=O)[O-],-1.1887,1,-1.1645777,0.10173158
+"d-glutamine, n2-l-leucyl-",CC(C)C[C@H](N)C(=O)N[C@H](CCC(N)=O)C(=O)O,-1.5687,1,-0.98644984,0.1599746
+"acetic acid, (2-bromo-4,6-dimethylphenoxy)-",Cc1cc(C)c(OCC(=O)O)c(Br)c1,-3.1234,1,-3.0366533,0.25052568
+"ethane, 1,1-bis(methylsulfonyl)-",CC(S(C)(=O)=O)S(C)(=O)=O,-1.4188,1,-0.39545822,0.47952545
+Diethatyl-ethyl,CCOC(=O)CN(C(=O)CCl)c1c(CC)cccc1CC,-3.4727,1,-3.358335,0.1624147
+pendimethalin,CCC(CC)Nc1c([N+](=O)[O-])cc(C)c(C)c1[N+](=O)[O-],-5.9721,1,-5.191861,0.5547113
+"acetamide, n-(4-ethoxy-2-methylphenyl)-",CCOc1ccc(NC(C)=O)c(C)c1,-1.839,1,-2.4184206,0.22754343
+kinoprene,C#CCOC(=O)/C=C(C)/C=C/CC(C)CCCC(C)C,-4.7239,1,-5.962485,0.34910995
+azacyclohexadecan-2-one,O=C1CCCCCCCCCCCCCCN1,-2.8739999999999997,1,-4.274604,0.5788691
+"hexanamide, n,n'-1,2-ethanediylbis-",CCCCCC(=O)NCCNC(=O)CCCCC,-3.1079,1,-2.4435627,0.52202415
+"1,3-benzenedicarboxylic acid, 4-sulfo-",O=C(O)c1ccc(S(=O)(=O)O)c(C(=O)O)c1,0.6087,1,-1.1536219,0.23501194
+1-(3-Chlorophthalimido)cyclohexanecarboxamide,NC(=O)C1(N2C(=O)c3cccc(Cl)c3C2=O)CCCCC1,-4.0097,1,-4.321046,0.28560394
+mefluidide,CC(=O)Nc1cc(NS(=O)(=O)C(F)(F)F)c(C)cc1C,-3.2365,1,-3.5185905,0.27716577
+"benzamide, n-(2-amino-1,1-dimethyl-2-oxoethyl)-",CC(C)(NC(=O)c1ccccc1)C(N)=O,-1.6154,1,-1.7240741,0.468346
+"1,2,3-trichloro-4-methoxybenzene",COc1ccc(Cl)c(Cl)c1Cl,-4.2918,1,-4.402717,0.24731232
+chlorethoxyfos,CCOP(=S)(OCC)OC(Cl)C(Cl)(Cl)Cl,-5.5263,1,-4.693254,0.5977329
+"1,3-benzenediol, 5-(methylthio)-",CSc1cc(O)cc(O)c1,-1.7957,1,-1.5084964,0.2642483
+"1,3-benzenediol, 5-(butylthio)-",CCCCSc1cc(O)cc(O)c1,-2.5191,1,-2.5482717,0.3770086
+bitertanol,CC(C)(C)C(O)C(Oc1ccc(-c2ccccc2)cc1)n1cncn1,-4.8292,1,-4.82863,0.43604875
+dimethipin,CC1=C(C)S(=O)(=O)CCS1(=O)=O,-1.66,1,-1.5224918,0.71962917
+buthidazole,CN1CC(O)N(c2nnc(C(C)(C)C)s2)C1=O,-1.8773,1,-2.292912,0.47747532
+pyridate,CCCCCCCCSC(=O)Oc1cc(Cl)nnc1-c1ccccc1,-5.4025,1,-6.042957,0.3216051
+"2-heptanol, 4-methyl-",CCCC(C)CC(C)O,-1.8779,1,-1.5870565,0.16421653
+"benzenesulfonic acid, 3-amino-2,4,6-tribromo-",Nc1c(Br)cc(Br)c(S(=O)(=O)O)c1Br,-0.4888,1,-2.589047,0.18423651
+ofurace,Cc1cccc(C)c1N(C(=O)CCl)C1CCOC1=O,-3.2855,1,-2.9144611,0.22263777
+"phosphorothioic acid, o-(dichloro(methylthio)phe",CCOP(=S)(OCC)Oc1cc(Cl)c(Cl)c(SC)c1,-6.0807,1,-6.3601446,0.3992791
+"o-diselenane-3,6-dicarboxylic acid, trans-(+)-",O=C(O)[C@H]1CC[C@H](C(=O)O)[Se][Se]1,-2.1053,1,-1.0603536,0.37890294
+"benzeneacetic acid, .alpha.-(ethylthio)-",CCSC(C(=O)O)c1ccccc1,-1.5686,1,-2.0392053,0.07107865
+tifatol,Cc1ccc(N=c2sccn2C)c(C)c1,-3.1630000000000003,1,-3.0862887,0.3607044
+"benzeneacetonitrile, alpha-((cyanomethoxy)imino)",N#CCO/N=C(\C#N)c1ccccc1,-3.2899,1,-3.2005036,0.6815938
+"pentanamide, 2-bromo-2-propyl-",CCCC(Br)(CCC)C(N)=O,-1.8281,1,-2.0132556,0.36734626
+"ethanamine, n,2-dichloro-n-(2-chloroethyl)-",ClCCN(Cl)CCCl,-1.9203,1,-1.5217676,0.78541523
+cycloprothrin,CCOc1ccc(C2(C(=O)OC(C#N)c3cccc(Oc4ccccc4)c3)CC2(Cl)Cl)cc1,-6.7243,1,-8.463366,0.74672127
+"1-piperazinecarboxylic acid, 4,4'-methylenebis-,",CCOC(=O)N1CCN(CN2CCN(C(=O)OCC)CC2)CC1,-0.8443,1,-0.010327148,0.5923022
+"benzoic acid, 2-(diethylamino)-2-oxoethyl ester",CCN(CC)C(=O)COC(=O)c1ccccc1,-2.0706,1,-2.0406263,0.10243945
+4(1h)-pteridinethione,S=c1nc[nH]c2nccnc12,-2.6471,1,-2.2467945,0.41229722
+"pentanamide, n-(aminocarbonyl)-2-bromo-",CCCC(Br)C(=O)NC(N)=O,-1.4278,1,-1.6541965,0.28145012
+metazachlor,Cc1cccc(C)c1N(Cn1cccn1)C(=O)CCl,-2.8102,1,-3.0037591,0.49892873
+"urea, (1,1-diethylpropyl)-",CCC(CC)(CC)NC(N)=O,-1.8191,1,-1.6680863,0.5546375
+hydramethylnon,CC1(C)CN=C(NN=C(/C=C/c2ccc(C(F)(F)F)cc2)/C=C/c2ccc(C(F)(F)F)cc2)NC1,-7.916,1,-5.189782,1.3272976
+azafenidin,C#CCOc1cc(-n2nc3n(c2=O)CCCC3)c(Cl)cc1Cl,-4.3251,1,-5.2058535,0.41553614
+buprofezin,CC(C)N1C(=O)N(c2ccccc2)CSC1=NC(C)(C)C,-5.5307,1,-4.552382,0.30616987
+"ethanol, 2-bromo-2,2-dichloro-",OCC(Cl)(Cl)Br,-0.4424,1,-0.35951644,0.31078634
+"2-propenoic acid, 2,3,3-tribromo-",O=C(O)C(Br)=C(Br)Br,-1.3593,1,-1.2366047,0.19830652
+"2-propenoic acid, 2,3-dibromo-3-iodo-",O=C(O)C(Br)=C(Br)I,-1.0197,1,-1.387139,0.21848623
+"1,2-benzenediol, 4-(1-propenyl)-",CC=Cc1ccc(O)c(O)c1,-1.3505,1,-1.8431419,0.19464858
+"propanoic acid, 2-hydroxy-, 2-(hexyloxy)-1-methy",CCCCCCOC(=O)C(C)OC(=O)C(C)O,-2.4884,1,-2.2010362,0.4940147
+"methanedisulfonic acid, chloro-",O=S(=O)(O)C(Cl)S(=O)(=O)O,0.6765,1,0.50947493,0.33174488
+bromobutide,CC(C)(NC(=O)C(Br)C(C)(C)C)c1ccccc1,-4.9455,1,-4.295951,0.3795663
+"l-alanine, n-(chloroacetyl)-, ethyl ester",CCOC(=O)[C@H](C)NC(=O)CCl,-0.4628,1,-0.67854095,0.2705769
+glufosinate-ammonium,CP(=O)(O)CCC(N)C(=O)[O-].[NH4+],0.8397,2,0.4588352,0.22286196
+"4(1h)-pteridinone, hydrazone",NN=c1nc[nH]c2nccnc12,-1.8632,1,-1.9960909,0.24624927
+"butanamide, n,n,2-triethyl-",CCC(CC)C(=O)N(CC)CC,-1.0876,1,-1.6975358,0.49470714
+"5,8-quinolinedione, dioxime",ON=C1C=CC(=NO)c2ncccc21,-3.7998,1,-2.6829314,0.45657504
+inabenfide,O=C(Nc1ccc(Cl)cc1C(O)c1ccccc1)c1ccncc1,-5.5299,1,-4.065627,0.3771592
+"1-butanol, 3-ethoxy-",CCOC(C)CCO,-0.3736,1,0.2113843,0.28197855
+bifenthrin,Cc1c(COC(=O)C2C(/C=C(\Cl)C(F)(F)F)C2(C)C)cccc1-c1ccccc1,-6.6262,1,-7.1951876,0.32868797
+"2-propenoic acid, 3-bromo-2,3-diiodo-",O=C(O)C(I)=C(Br)I,-1.2891,1,-1.6507995,0.30548203
+phosmethylan,CCCC(=O)N(CSP(=S)(OC)OC)c1ccccc1Cl,-5.204,1,-4.664963,0.30922315
+clomeprop,Cc1c(Cl)ccc(OC(C)C(=O)Nc2ccccc2)c1Cl,-7.0057,1,-4.8144684,0.30558956
+"1-pentanesulfinothioic acid, s-pentyl ester",CCCCCSS(=O)CCCCC,-3.1711,1,-3.7490025,0.35045508
+"benzenemethanol, 2,4-dichloro-, propanoate",CCC(=O)OCc1ccc(Cl)cc1Cl,-3.0665,1,-4.1740546,0.3877666
+flusilazole,C[Si](Cn1cncn1)(c1ccc(F)cc1)c1ccc(F)cc1,-3.7665,1,-4.7746186,0.34646112
+imibenconazole,Clc1ccc(CSC(Cn2cncn2)=Nc2ccc(Cl)cc2Cl)cc1,-5.3842,1,-5.8416166,0.62156874
+fluazuron,O=C(NC(=O)c1c(F)cccc1F)Nc1ccc(Cl)c(Oc2ncc(C(F)(F)F)cc2Cl)c1,-7.4033,1,-6.5139494,0.35663393
+"carbamic acid, (3,4-diethoxyphenyl)-, 1-methylet",CCOc1ccc(NC(=O)OC(C)C)cc1OCC,-4.0022,1,-3.8905907,0.3989911
+cinmethylin,Cc1ccccc1COC1CC2(C(C)C)CCC1(C)O2,-3.6391,1,-4.278192,0.6608695
+(+)(r)-6-hydroxy-4-methyl-caproaldehyde,C[C@@H](CCO)CCC=O,-1.0732,1,-0.64915204,0.2464418
+"2(3h)-pteridinone, 3-methyl-",Cn1cc2nccnc2nc1=O,-0.9089,1,-1.1095356,0.34469953
+"pyrimido[5,4-d]pyrimidine-2,4,8(3h)-trione, 1,7-",Cn1cnc2c(=O)n(C)c(=O)n(C)c2c1=O,-1.985,1,-1.1891874,0.24293336
+"butanoic acid, 2,2-dibromo-",CCC(Br)(Br)C(=O)O,-0.8722,1,-0.7608042,0.23229855
+cyproconazole,CC(C1CC1)C(O)(Cn1cncn1)c1ccc(Cl)cc1,-3.3189,1,-3.8668504,0.22457393
+flurtamone,CNC1=C(c2cccc(C(F)(F)F)c2)C(=O)C(c2ccccc2)O1,-3.9788,1,-4.8179717,0.61412656
+"propanamide, 2-hydroxy-n-tetradecyl-",CCCCCCCCCCCCCCNC(=O)C(C)O,-3.9784,1,-4.8603387,0.4513306
+"phosphoric acid, dibutyl 4-ethoxybutyl ester",CCCCOP(=O)(OCCCC)OCCCCOCC,-2.6468,1,-2.6713428,0.4980693
+"butanoic acid, 2,2,4-trichloro-",O=C(O)C(Cl)(Cl)CCCl,-0.5831,1,-0.5019208,0.33724564
+"phthalic acid, 4-nitro-, 2-methyl ester",COC(=O)c1cc([N+](=O)[O-])ccc1C(=O)[O-],-1.7209999999999999,1,-2.407931,0.23991306
+"undecanoic acid, 11-[(6-aminohexyl)amino]-",NCCCCCCNCCCCCCCCCCC(=O)O,-2.3017,1,-3.0170295,0.3234369
+pefurazoate,C=CCCCOC(=O)C(CC)N(Cc1ccco1)C(=O)n1ccnc1,-2.8919,1,-3.0473719,0.36512417
+"acetamide, 2-(benzoyloxy)-n-methyl-",CNC(=O)COC(=O)c1ccccc1,-1.7178,1,-1.4236263,0.4384463
+"acetamide, 2-(benzoyloxy)-n-propyl-",CCCNC(=O)COC(=O)c1ccccc1,-2.5387,1,-2.2641084,0.1485677
+"acetamide, 2-(benzoyloxy)-n,n-bis(2-propenyl)-",C=CCN(CC=C)C(=O)COC(=O)c1ccccc1,-2.5626,1,-2.4715426,0.09759352
+tebuconazole,CC(C)(C)C(O)(CCc1ccc(Cl)cc1)Cn1cncn1,-3.932,1,-4.0016465,0.4042508
+azacyclononadecan-2-one,O=C1CCCCCCCCCCCCCCCCCN1,-2.8474,1,-5.3595433,0.5887849
+fenbuconazole,N#CC(CCc1ccc(Cl)cc1)(Cn1cncn1)c1ccccc1,-6.2264,1,-4.6682444,0.33811188
+"butanamide, 4-(benzoyloxy)-n,n-dimethyl-",CN(C)C(=O)CCCOC(=O)c1ccccc1,-1.2286,1,-1.7915977,0.3968042
+"propanamide, 2-[[(benzoyloxy)acetyl]amino]-",CC(NC(=O)COC(=O)c1ccccc1)C(N)=O,-2.7172,1,-1.674435,0.24362347
+bromuconazole,Clc1ccc(C2(Cn3cncn3)CC(Br)CO2)c(Cl)c1,-3.8775,1,-4.033933,0.32157218
+sec-butyl ethylamine,CCNC(C)CC,-0.21,1,-0.11502089,0.32980925
+"2-furansulfonamide, 4-(4-methoxybenzoyl)-",COc1ccc(C(=O)c2coc(S(N)(=O)=O)c2)cc1,-4.1481,1,-3.3138452,0.48045233
+flupoxam,NC(=O)c1nc(-c2ccccc2)n(-c2ccc(Cl)c(COCC(F)(F)C(F)(F)F)c2)n1,-5.6635,1,-4.593104,0.47209245
+tebufenpyrad,CCc1nn(C)c(C(=O)NCc2ccc(C(C)(C)C)cc2)c1Cl,-5.1086,1,-4.3122325,0.5882258
+fenazaquin,CC(C)(C)c1ccc(CCOc2ncnc3ccccc23)cc1,-6.1439,1,-5.352696,0.5633258
+cafenstrole,CCN(CC)C(=O)n1cnc(S(=O)(=O)c2c(C)cc(C)cc2C)n1,-5.1467,1,-3.5451515,0.12476202
+carfentrazone-ethyl,CCOC(=O)C(Cl)Cc1cc(-n2nc(C)n(C(F)F)c2=O)c(F)cc1Cl,-4.2727,1,-5.503558,0.48484647
+"4-Chlorophenyl-2-(1H-1,2,4-triazol-yl)cycloheptanol",OC1(c2ccc(Cl)cc2)CCCCCC1n1cncn1,-3.3681,1,-3.744159,0.3818957
+"benzenesulfonamide, 4-(4-hydroxybutyl)-",NS(=O)(=O)c1ccc(CCCCO)cc1,-1.1931,1,-1.4583817,0.23746113
+imidacloprid,O=[N+]([O-])NC1=NCCN1Cc1ccc(Cl)nc1,-2.6223,1,-2.215724,0.4332425
+oxasulfuron,Cc1cc(C)nc(NC(=O)NS(=O)(=O)c2ccccc2C(=O)OC2COC2)n1,-3.8930000000000002,1,-3.538438,0.2842732
+etoxazole,CCOc1cc(C(C)(C)C)ccc1C1COC(c2c(F)cccc2F)=N1,-6.6782,1,-5.8118167,0.5467428
+fentrazamide,CCN(C(=O)n1nnn(-c2ccccc2Cl)c1=O)C1CCCCC1,-5.1821,1,-5.06362,0.32613182
+3-methylpentane,CCC(C)CC,-3.6826,1,-4.0096726,0.27160826
+"dibenz(a,h)anthracene",c1ccc2c(c1)ccc1cc3c(ccc4ccccc43)cc12,-8.6679,1,-8.556524,0.5456344
+dibenzothiophene,c1ccc2c(c1)sc1ccccc12,-5.0981,1,-5.2757306,0.35380247
+benzo[ghi]perylene,c1cc2ccc3ccc4ccc5cccc6c(c1)c2c3c4c56,-9.0265,1,-8.501446,0.49863535
+triphenylene,c1ccc2c(c1)c1ccccc1c1ccccc21,-6.7447,1,-6.967675,0.30233377
+"dibenzo[a,j]anthracene",c1ccc2c(c1)ccc1cc3ccc4ccccc4c3cc12,-8.4318,1,-8.537086,0.49854445
+cumene,CC(C)c1ccccc1,-3.2924,1,-3.614306,0.1864075
+n-butylbenzene,CCCCc1ccccc1,-4.0559,1,-3.7373874,0.3019421
+isobutylbenzene,CC(C)Cc1ccccc1,-4.1235,1,-3.8486607,0.46646583
+octylbenzene,CCCCCCCCc1ccccc1,-6.46,1,-5.0329833,0.4549592
+pentachloronitrobenzene,O=[N+]([O-])c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,-5.8269,1,-5.743396,0.45477927
+p-fluorobenzyl chloride,Fc1ccc(CCl)cc1,-2.5442,1,-3.2841957,0.51281095
+p-difluorobenzene,Fc1ccc(F)cc1,-1.9709,1,-1.9225576,0.32153854
+o-dibromobenzene,Brc1ccccc1Br,-3.5,1,-3.8196118,0.31703982
+"2,3,4-trichloronitrobenzene",O=[N+]([O-])c1ccc(Cl)c(Cl)c1Cl,-3.94,1,-4.2950773,0.2701607
+"2,4,6-trichloronitrobenzene",O=[N+]([O-])c1c(Cl)cc(Cl)cc1Cl,-4.5591,1,-4.1054873,0.3126427
+"3,5-dichloroaniline",Nc1cc(Cl)cc(Cl)c1,-2.3153,1,-2.4139435,0.2903591
+pentachlorophenol,Oc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,-4.2793,1,-3.8775907,0.58384836
+"2,6-dimethoxyphenol",COc1cccc(OC)c1O,-0.9525,1,-1.5457737,0.24893926
+"2,4-dimethylphenol",Cc1ccc(O)c(C)c1,-1.1909999999999998,1,-1.0938038,0.28902552
+p-bromophenol,Oc1ccc(Br)cc1,-1.092,1,-1.4921532,0.16158445
+"2,3-dichlorophenol",Oc1cccc(Cl)c1Cl,-1.6559,1,-1.89031,0.35399634
+"2,4-dibromophenol",Oc1ccc(Br)cc1Br,-2.1225,1,-2.3863444,0.17848124
+isobutyricacid,CC(C)C(=O)O,0.2777,1,0.4958926,0.32244974
+2-methyl-4-chlorophenoxyacetic acid,Cc1cc(Cl)ccc1OCC(=O)O,-2.503,1,-2.4281895,0.16229679
+pimelic acid,O=C(O)CCCCCC(=O)O,-0.5056,1,-1.0500493,0.37698975
+undecanoic acid,CCCCCCCCCCC(=O)O,-3.5525,1,-4.031947,0.14796208
+"3,4-dichlorophenoxyacetic acid",O=C(O)COc1ccc(Cl)c(Cl)c1,-2.6846,1,-2.6661506,0.28945544
+2-iodobenzoic acid,O=C(O)c1ccccc1I,-2.7308,1,-2.2428994,0.20856565
+o-toluic acid,Cc1ccccc1C(=O)O,-2.0621,1,-1.6126041,0.15278056
+p-fluorobenzoic acid,O=C(O)c1ccc(F)cc1,-2.0673,1,-2.1736703,0.11473818
+m-bromobenzoic acid,O=C(O)c1cccc(Br)c1,-2.699,1,-2.4529643,0.13887982
+4-iodobenzoic acid,O=C(O)c1ccc(I)cc1,-3.9631,1,-3.1570961,0.25208238
+"2,2-dimethyl-1-propanol",CC(C)(C)CO,-0.4012,1,-0.5841402,0.27711076
+p-methyl benzyl alcohol,Cc1ccc(CO)cc1,-1.1999,1,-1.3177036,0.20630184
+3-hexanol,CCCC(O)CC,-0.8025,1,-0.70187,0.298236
+2-hexanol,CCCCC(C)O,-0.8726,1,-0.78818333,0.07637872
+methylene iodide,ICI,-2.3345,1,-2.94303,0.21122244
+2-chloropropane,CC(C)Cl,-1.4037,1,-1.6554636,0.12324633
+pentachloroethane,ClC(Cl)C(Cl)(Cl)Cl,-2.6248,1,-2.5541298,0.36297825
+"1,3-dichloropropane",ClCCCCl,-1.6137,1,-1.3547469,0.23318341
+1-bromoheptane,CCCCCCCBr,-4.431,1,-4.573772,0.2920584
+1-iodoheptane,CCCCCCCI,-4.8102,1,-4.874764,0.19166242
+ethyl methacrylate,C=C(C)C(=O)OCC,-1.3251,1,-0.978319,0.16964102
+acetoacetic ester,CCOC(=O)CC(C)=O,-0.073,1,-0.022172641,0.15183732
+di-i-propyl phthalate,CC(C)OC(=O)c1ccccc1C(=O)OC(C)C,-2.8773,1,-3.6785846,0.41586846
+5-methyl-2-hexanone,CC(=O)CCC(C)C,-1.3252,1,-1.100809,0.26107907
+3-methyl-2-butanone,CC(=O)C(C)C,-0.1513,1,-0.10123511,0.22400455
+benzonitrile,N#Cc1ccccc1,-1.7123,1,-1.6261594,0.7327433
+propionitrile,CCC#N,0.2718,1,0.024545193,0.37723634
+acrylonitrile,C=CC#N,0.1474,1,-0.24535275,0.29781502
+"1,5-hexadiene",C=CCCC=C,-2.6867,1,-2.7674332,0.36540604
+indazole,c1ccc2[nH]ncc2c1,-2.1554,1,-1.4538534,0.4286192
+hexachlorobutadiene,ClC(Cl)=C(Cl)C(Cl)=C(Cl)Cl,-4.9111,1,-4.996795,0.16987287
+"1,3,5-trinitrobenzene",O=[N+]([O-])c1cc([N+](=O)[O-])cc([N+](=O)[O-])c1,-2.8846,1,-2.5169487,0.22113867
+"1,3-dino2 2-methyl benzene",Cc1c([N+](=O)[O-])cccc1[N+](=O)[O-],-3.0003,1,-2.8883653,0.2678161
+"1,2-dino2 4-methyl benzene",Cc1ccc([N+](=O)[O-])c([N+](=O)[O-])c1,-3.2604,1,-3.3124835,0.17951207
+butyramide,CCCC(N)=O,0.2721,1,0.027665377,0.24232963
+"glycerol 1,3-dinitrate",O=[N+]([O-])OCC(O)CO[N+](=O)[O-],-0.366,1,-1.3495218,0.4086294
+diethyl ether,CCOCC,-0.0889,1,-0.34650165,0.23543748
+di(n-propyl) ether,CCCOCCC,-1.3192,1,-1.6342382,0.3500991
+2-hexyloxyethanol,CCCCCCOCCO,-1.1694,1,-0.7632825,0.54672116
+di-n-butyl ether,CCCCOCCCC,-2.6376,1,-2.5483365,0.4537403
+n-nitrosodiethylamine,CCN(CC)N=O,0.0161,1,-0.10613565,0.2558505
+n-nitrosodibutylamine,CCCCN(CCCC)N=O,-2.0955,1,-1.7510026,0.5182039
+n-nitrosoethyl-n-butylamine,CCCCN(CC)N=O,-1.0354,1,-0.94568634,0.36517042
+benzamide,NC(=O)c1ccccc1,-0.953,1,-0.9983827,0.22847816
+formanilide,O=CNc1ccccc1,-0.6785,1,-1.6462721,0.34775394
+3-methylacetanilide,CC(=O)Nc1cccc(C)c1,-2.0909999999999997,1,-1.7748687,0.30155754
+n-(ethylaminomethyl)benzamide,CCNCNC(=O)c1ccccc1,-0.0749,1,-1.0539095,0.3474402
+benzylurea,NC(=O)NCc1ccccc1,-0.9462,1,-1.3999363,0.28159752
+m-methylbenzenesulfonamide,Cc1cccc(S(N)(=O)=O)c1,-1.3409,1,-1.5936778,0.20267032
+cyclophosphamide,O=P1(N(CCCl)CCCl)NCCCO1,-0.8147,1,-0.53432596,0.6731624
+dimethoate,CNC(=O)CSP(=S)(OC)OC,-0.9624,1,-1.0039043,0.60451645
+"2,4-dichlorophenoxyacetic acid",O=C(O)COc1ccc(Cl)cc1Cl,-2.5139,1,-2.6395078,0.2977752
+naled,COP(=O)(OC)OC(Br)C(Cl)(Cl)Br,-2.2797,1,-2.0715919,0.3562753
+diuron,CN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,-3.7443,1,-3.2496955,0.1292363
+linuron,CON(C)C(=O)Nc1ccc(Cl)c(Cl)c1,-3.5213,1,-3.493625,0.122052774
+neburon,CCCCN(C)C(=O)Nc1ccc(Cl)c(Cl)c1,-4.7584,1,-3.8047607,0.16606797
+o-butyl carbamate,CCCCOC(N)=O,-0.6571,1,-0.76724905,0.109548986
+propanil,CCC(=O)Nc1ccc(Cl)c(Cl)c1,-2.9864,1,-3.4087658,0.2677518
+n-methyl-m-tolylcarbamate,CNC(=O)Oc1cccc(C)c1,-1.8030000000000002,1,-1.9900377,0.28994665
+chlorothanonil,N#Cc1c(Cl)c(Cl)c(Cl)c(C#N)c1Cl,-5.6466,1,-5.6437216,0.725399
+n-methyl-2-isopropylphenylcarbam,CNC(=O)Oc1ccccc1C(C)C,-2.6841,1,-2.4407964,0.26965812
+cyanophos,COP(=S)(OC)Oc1ccc(C#N)cc1,-3.7232,1,-3.2711487,0.20565398
+metobromuron,CON(C)C(=O)Nc1ccc(Br)cc1,-2.895,1,-2.9531834,0.15023847
+bromophos ethyl,CCOP(=S)(OCC)Oc1cc(Cl)c(Br)cc1Cl,-5.9521,1,-6.3194327,0.3718682
+terbufos,CCOP(=S)(OCC)SCSC(C)(C)C,-4.755,1,-4.8156414,0.499329
+edifenphos,CCOP(=O)(Sc1ccccc1)Sc1ccccc1,-3.3305,1,-3.9026248,0.2965944
+isofenphos,CCOP(=S)(NC(C)C)Oc1ccccc1C(=O)OC(C)C,-4.1939,1,-4.3925285,0.4385775
+acetaldehyde,CC=O,1.3561,1,0.55446005,0.24382344
+dimethyl disulfide,CSSC,-1.4969,1,-1.5647557,0.43394542
+"2,2-bipyridine",c1ccc(-c2ccccn2)nc1,-1.4206,1,-0.17486623,0.5924984
+"1,7-phenanthroline",c1cnc2c(c1)ccc1ncccc12,-2.6806,1,-2.4189477,0.33260214
+benzo(f)quinoline,c1ccc2c(c1)ccc1ncccc12,-3.3574,1,-4.096827,0.15167798
+"n,n-diethylformamide",CCN(C=O)CC,0.995,1,0.22514062,0.42600167
+"benzenamine, n-hydroxy-4-methyl-",Cc1ccc(NO)cc1,-0.7894,1,-1.6308224,0.31131965
+disulfoton sulfoxide,CCOP(=S)(OCC)SCCS(=O)CC,-1.8609,1,-3.070928,0.14028773
+phorate sulfoxide,CCOP(=O)(OCC)SCS(=O)CC,-1.5124,1,-0.67726433,0.34715623
+"phosphorodithioic acid, s-[2-(et-so)et] o,o-dime",CCS(=O)CCSP(=S)(OC)OC,-0.9137,1,-2.4151073,0.2967104
+aphidan,CCS(=O)CSP(=S)(OC(C)C)OC(C)C,-2.3074,1,-3.3831127,0.10424198
+diethyl sulfone,CCS(=O)(=O)CC,0.0433,1,-0.7200973,0.17064533
+ethyl benzenesulfonate,CCOS(=O)(=O)c1ccccc1,-2.1308,1,-1.9531491,0.24589474
+"carbamic acid, sulfamoyl-, 2-ethylbutyl ester",CCC(CC)COC(=O)NS(N)(=O)=O,-1.7487,1,-1.6056817,0.47086823
+"carbamic acid, sulfamoyl-, 2-ethylhexyl ester",CCCCC(CC)COC(=O)NS(N)(=O)=O,-2.4019999999999997,1,-2.321005,0.5485317
+bentazone,CC(C)N1C(=O)c2ccccc2NS1(=O)=O,-2.6817,1,-2.8677955,0.2027936
+"3-pyrazoline-5-thione, 1,3-dimethyl-2-phenyl-",Cc1cc(=S)n(C)n1-c1ccccc1,-1.6668,1,-2.2955565,0.30981332
+"S-(1,2-Dichlorovinyl)-L-cysteine",N[C@@H](CS/C(Cl)=C/Cl)C(=O)O,-1.4895,1,-1.9012417,0.31003377
+tetraethylsilane,CC[Si](CC)(CC)CC,-5.6475,1,-4.995372,0.85052854
+2(3h)-thiophenone,O=C1CC=CS1,-0.2225,1,-0.76915526,0.5349617
+hexanebis(thioic) acid,O=C(S)CCCCC(=O)S,-1.7326,1,-1.4739412,0.65748084
+"propanoic acid,2-[(meo-carbonyl)oxy]-, me ester",COC(=O)OC(C)C(=O)OC,-0.6003,1,-0.42911166,0.38191122
+chlorthiamid,NC(=S)c1c(Cl)cccc1Cl,-2.3363,1,-2.8789153,0.4492533
+"thiocyanic acid, 2-oxopropyl ester",CC(=O)CSC#N,-0.2162,1,-0.126761,0.68022466
+pyributicarb,COc1cccc(N(C)C(=S)Oc2cccc(C(C)(C)C)c2)n1,-6.013999999999999,1,-5.945508,0.31050524
+endosulfan sulfate,O=S1(=O)OCC2C(CO1)C1(Cl)C(Cl)=C(Cl)C2(Cl)C1(Cl)Cl,-5.945,1,-5.3865776,0.41869548
+propargite,C#CCOS(=O)OC1CCCCC1Oc1ccc(C(C)(C)C)cc1,-5.8457,1,-5.591926,0.4315815
+"1,3,2-dioxathiolane, 2-oxide",O=S1OCCO1,0.2214,1,0.32902956,0.51433146
+sulfotepp,CCOP(=S)(OCC)OP(=S)(OCC)OCC,-4.0312,1,-3.980227,0.44687948
+tropic acid,O=C(O)C(CO)c1ccccc1,-0.9305,1,-0.69986725,0.13435046
+1-bromooctane,CCCCCCCCBr,-5.0631,1,-5.066169,0.1746909
+alpha-glucose pentaacetate,CC(=O)OC[C@@H](OC(C)=O)[C@@H](OC(C)=O)[C@H](OC(C)=O)[C@H](C=O)OC(C)=O,-2.4154,1,-2.1728399,0.19903482
+chloramphenicol,O=C(NC(CO)C(O)c1ccc([N+](=O)[O-])cc1)C(Cl)Cl,-2.1114,1,-2.5577939,0.2139963
+tubercidin,Nc1ncnc2c1ccn2C1OC(CO)C(O)C1O,-1.9515,1,-1.4952123,0.07930155
+erythritol,OCC(O)C(O)CO,0.6985,1,0.66532886,0.39305502
+allopurinol,O=c1ncnc2[nH][nH]cc1-2,-2.3788,1,-1.3835208,0.3274821
+carbutamide,CCCCNC(=O)NS(=O)(=O)c1ccc(N)cc1,-2.1782,1,-2.7802548,0.28420225
+o-aminophenol,Nc1ccccc1O,-0.7369,1,-0.752355,0.1650708
+"2-amino-4,6-dinitrophenol",Nc1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,-2.4862,1,-2.52263,0.34940073
+3-nitroaniline,Nc1cccc([N+](=O)[O-])c1,-2.0611,1,-1.9555838,0.24370538
+4-nitroaniline,Nc1ccc([N+](=O)[O-])cc1,-2.2782,1,-2.1193624,0.33996856
+"4,6-dinitro-o-cresol",Cc1cc([N+](=O)[O-])cc([N+](=O)[O-])c1O,-3.0003,1,-2.718733,0.15946895
+"3-amino-2,5-dichlorobenzoic acid",Nc1cc(Cl)cc(C(=O)O)c1Cl,-2.4688,1,-2.6224034,0.2603799
+"2,6-dihydroxybenzoic acid",O=C(O)c1c(O)cccc1O,-1.2074,1,-1.0789697,0.2142363
+methyl p-aminobenzoate,COC(=O)c1ccc(N)cc1,-1.5974,1,-2.183309,0.29036725
+"benzoic acid,4-amino,octyl ester",CCCCCCCCOC(=O)c1ccc(N)cc1,-5.3999,1,-4.6335998,0.1697457
+"1,1-diethoxyethane",CCOC(C)OCC,-0.4291,1,-1.1071895,0.20395525
+dl-phenylalanine,NC(Cc1ccccc1)C(=O)O,-1.0657,1,-0.9063795,0.12078303
+isophthalic acid,O=C(O)c1cccc(C(=O)O)c1,-3.2204,1,-2.077055,0.16900791
+"1-octanesulfonamide, n-(octylsulfonyl)-",CCCCCCCCS(=O)(=O)NS(=O)(=O)CCCCCCCC,-3.9145,1,-3.3175387,0.41327772
+bromoacetamide,NC(=O)CBr,0.0643,1,-0.01899395,0.17486957
+"butanamide, 2-chloro-2-ethyl-",CCC(Cl)(CC)C(N)=O,-1.0289,1,-1.1211292,0.118290216
+"propanamide, 2,3-dichloro-",NC(=O)C(Cl)CCl,-0.5138,1,-0.7680525,0.34283382
+propachlor,CC(C)N(C(=O)CCl)c1ccccc1,-2.4806,1,-2.439459,0.3305253
+acetochlor,CCOCN(C(=O)CCl)c1c(C)cccc1CC,-3.0827,1,-3.0391564,0.19616155
+glycine,NCC(=O)O,0.92,1,0.47926712,0.2445811
+tert-butyl  carbamate,CC(C)(C)OC(N)=O,0.1,1,-1.0469084,0.20481041
+"1,3-diethyl-2-thiourea;  n,n'-diethylthiourea",CCNC(=S)NCC,-1.46,1,-0.8257743,0.503269
+glutaric  acid;  pentanedioic  acid,O=C(O)CCCC(=O)O,1.0,1,0.30167937,0.42342815
+succinic  acid;  butanedioic acid,O=C(O)CCC(=O)O,-0.17,1,0.2152152,0.29597038
+phenol,Oc1ccccc1,-0.04,1,-0.5392643,0.2481408
+l(+)-arginine,N=C(N)NCCCC(N)C(=O)O,0.0,1,-0.5573872,0.38273755
+"1,2,4,5-tetramethylbenzene;  durene",Cc1cc(C)c(C)cc1C,-3.84,1,-3.9563603,0.42839438
+benzyl  carbamate,NC(=O)OCc1ccccc1,-0.35,1,-1.4979054,0.28730792
+methidathion,COc1nn(CSP(=S)(OC)OC)c(=O)s1,-3.1,1,-2.8313098,0.46292752
+cymoxanil,CCNC(=O)NC(=O)/C(C#N)=N/OC,-2.3,1,-1.4812524,0.60872984
+4-nitrophenol,O=[N+]([O-])c1ccc(O)cc1,-0.94,1,-2.0891545,0.20146172
+hexamethylbenzene,Cc1c(C)c(C)c(C)c(C)c1C,-5.23,1,-5.252028,0.48425052
+3-nitrophenol,O=[N+]([O-])c1cccc(O)c1,-1.07,1,-1.8263988,0.12708925
+"5,5-(spirocyclohexyl)thiobarbituric  acid;  5,5-spiropentamethylene-2-thiobarbituric acid",O=C1NC(=S)NC(=O)C12CCCCC2,-3.46,1,-3.1281574,0.27054965
+"spiro-5,5-cyclooctylbarbituric  acid;  spiro-5,5-heptamethylenebarbituric acid",O=C1NC(=O)C2(CCCCCCC2)C(=O)N1,-2.98,1,-3.3149724,0.2553437
+2-anisic  acid;  2-methoxybenzoic  acid,COc1ccccc1C(=O)O,-1.6,1,-1.8165131,0.5335885
+acephate;  orthene,COP(=O)(NC(C)=O)SC,0.54,1,0.14925107,0.3175691
+5-aminosalicylic  acid;  mesalamine;  mesalazine,Nc1ccc(O)c(C(=O)O)c1,-2.26,1,-1.8831728,0.37159076
+methyl  4-methoxybenzoate,COC(=O)c1ccc(OC)cc1,-2.34,1,-2.3938687,0.26443714
+"2,5-dihydroxybenzoic   acid;  gentisic  acid",O=C(O)c1cc(O)ccc1O,-0.85,1,-1.4886584,0.25379357
+"spiro-5,5-decamethylenebarbituric acid",O=C1NC(=O)C2(CCCCCCCCCC2)C(=O)N1,-4.59,1,-4.630066,0.40036124
+"4-isothiocyanato-n,n-dimethylaniline",CN(C)c1ccc(N=C=S)cc1,-4.13,1,-3.6466408,0.29060847
+2-bromobenzoic acid,O=C(O)c1ccccc1Br,-2.05,1,-2.1185791,0.19044481
+hippuric  acid;  n-benzoylglycine,O=C(O)CNC(=O)c1ccccc1,-1.69,1,-1.350909,0.2513425
+4-isothiocyanatobenzoic acid,O=C(O)c1ccc(N=C=S)cc1,-3.98,1,-3.2662234,0.24087326
+3-isothiocyanatobenzoic acid,O=C(O)c1cccc(N=C=S)c1,-3.25,1,-2.7756994,0.1896435
+5-bromosalicylic acid,O=C(O)c1cc(Br)ccc1O,-2.65,1,-2.4096043,0.19400243
+4-iodophenyl  isothiocyanate;  4-isothiocyanatoiodobenzene,S=C=Nc1ccc(I)cc1,-4.05,1,-4.2123847,0.10106256
+monolinuron;  3-(4-chlorophenyl)-1-methoxy-1-methylurea,CON(C)C(=O)Nc1ccc(Cl)cc1,-2.47,1,-2.7841878,0.14911692
+"dicamba;  2-methoxy-3,6-dichlorobenzoic acid",COc1c(Cl)ccc(Cl)c1C(=O)O,-1.7,1,-2.6635528,0.1797737
+barban;  (3-chlorophenyl)carbamic acid 4-chloro-2-butynyl ester,O=C(Nc1cccc(Cl)c1)OCC#CCCl,-4.24,1,-4.494672,0.21608399
+sulfacetamide;  n1-(acetyl)sulfanilamide,CC(=O)NS(=O)(=O)c1ccc(N)cc1,-1.41,1,-2.1167636,0.28314734
+metoclopramide,CCN(CC)CCNC(=O)c1cc(Cl)c(N)cc1OC,-3.18,1,-2.5137877,0.33664498
+methyl 2-(4-chlorophenylsulfonyl)acetate;  2-(4-chlorophenylsulfonyl)acetic acid methyl ester,COC(=O)CS(=O)(=O)c1ccc(Cl)cc1,-2.38,1,-2.7949119,0.3375467
+phenazine;  dibenzopyrazine,c1ccc2nc3ccccc3nc2c1,-3.7,1,-3.0643783,0.5878333
+cyprodinil;  4-cyclopropyl-6-methyl-2-phenylaminopyrimidine,Cc1cc(C2CC2)nc(Nc2ccccc2)n1,-4.05,1,-3.6947474,0.21086541
+isopropyl  2-(4-chlorophenylsulfonyl)acetate; 2-(4-chlorophenylsulfonyl)acetic acid isopropyl ester,CC(C)OC(=O)CS(=O)(=O)c1ccc(Cl)cc1,-2.41,1,-3.1238384,0.31215632
+methyl 2-(4-bromobenzenesulfonyl)acetate;  2-(4-bromobenzenesulfonyl)acetic acid methyl ester,COC(=O)CS(=O)(=O)c1ccc(Br)cc1,-2.48,1,-2.8348231,0.27596518
+"4-hydroxy-5,6-dihydro-4h-2-sulfamoylthieno[2,3-b]thiopyran",NS(=O)(=O)c1cc2c(s1)SCCC2O,-2.59,1,-2.039193,0.2597723
+parathion-methyl;  methylparathion,COP(=S)(OC)Oc1ccc([N+](=O)[O-])cc1,-3.68,1,-3.4601007,0.5006907
+pelrinone,Cc1nc(=O)c(C#N)c(NCc2cccnc2)[nH]1,-2.35,1,-2.7874725,0.3001328
+"5,6-dihydro-2-sulfamoylthieno[3,2-b]thiopyran-7-one",NS(=O)(=O)c1cc2c(s1)C(=O)CCS2,-3.49,1,-2.5106301,0.09067458
+"7-hydroxy-6,7-dihydro-5h-2-sulfamoylthieno[3,2-b]thiopyran",NS(=O)(=O)c1cc2c(s1)C(O)CCS2,-2.25,1,-2.1436374,0.23013265
+entacapone,CCN(CC)C(=O)/C(C#N)=C\c1cc(O)c(O)c([N+](=O)[O-])c1,-4.26,1,-3.0067794,0.56928426
+thiamphenicol,CS(=O)(=O)c1ccc(C(O)C(CO)NC(=O)C(Cl)Cl)cc1,-2.15,1,-1.8630584,0.24786747
+"4-hydroxy-7-oxo-4,5,6,7-tetrahydro-2-sulfamoylthieno[2,3-b]thiopyran",NS(=O)(=O)c1cc2c(s1)S(=O)CCC2O,-1.35,1,-1.8733492,0.15655462
+fentanyl,CCC(=O)N(c1ccccc1)C1CCN(CCc2ccccc2)CC1,-3.82,1,-3.2806935,0.3864648
+testosterone  phenylpropionate,CC12CCC(=O)C=C1CCC1C2CCC2(C)C(OC(=O)CCc3ccccc3)CCC12,-5.27,1,-5.7507453,0.40152282
+quinidine,C=CC1CN2CCC1C(C(O)c1ccnc3ccc(OC)cc13)C2,-3.36,1,-2.873897,0.22366425
+buparvaquone,CC(C)(C)C1CCC(CC2=C(O)C(=O)c3ccccc3C2=O)CC1,-7.04,1,-5.923107,0.42501014
+oxycarboxin,CC1=C(C(=O)Nc2ccccc2)S(=O)(=O)CCO1,-2.43,1,-2.6265616,0.4228597
+"7-hydroxy-4-oxo-4,5,6,7-tetrahydro-2-sulfamoylthieno[3,2-b]thiopyran",NS(=O)(=O)c1cc2c(s1)C(O)CCS2=O,-1.57,1,-1.9155471,0.15097886
+"5,6-dihydro-2-sulfamoylthieno[3,2-b]thiopyran-4,4-dioxide-7-one",NS(=O)(=O)c1cc2c(s1)C(=O)CCS2(=O)=O,-3.67,1,-2.0456805,0.20112006
+terazosin,COc1cc2nc(N3CCN(C(=O)C4CCCO4)CC3)nc(N)c2cc1OC,-1.8,1,-3.2599335,0.11721009
+quizalofop-p-tefuryl,CC(Oc1ccc(Oc2cnc3cc(Cl)ccc3n2)cc1)C(=O)OC1CCCO1,-5.02,1,-5.4047937,0.3664104
+celecoxib,Cc1ccc(-c2cc(C(F)(F)F)nn2-c2ccc(S(N)(=O)=O)cc2)cc1,-4.74,1,-3.6984658,0.6872252
+meloxicam,Cc1cnc(NC(=O)C2=C(O)c3ccccc3S(=O)(=O)N2C)s1,-1.92,1,-3.79393,0.34337536
+flufenoxuron;  cascade,O=C(NC(=O)c1c(F)cccc1F)Nc1ccc(Oc2ccc(C(F)(F)F)cc2Cl)cc1F,-8.09,1,-6.924422,0.49926537
+methotrexate,CN(Cc1cnc2nc(N)nc(N)c2n1)c1ccc(C(=O)NC(CCC(=O)O)C(=O)O)cc1,-4.0,1,-2.7871172,0.37940228
+"ethyl  2,2-diethylmalonurate",CCOC(=O)C(CC)(CC)C(=O)NC(N)=O,-2.08,1,-2.1450973,0.40379483
+"isopropyl  2,2-diethylmalonurate",CCC(CC)(C(=O)NC(N)=O)C(=O)OC(C)C,-2.77,1,-2.5988247,0.45972186
+"methoxymethyl  2,2-diethylmalonurate",CCC(CC)(C(=O)NC(N)=O)C(=O)OCOC,-2.17,1,-1.7611624,0.46041206
+n-(hydroxymethyl)benzamide,O=C(NCO)c1ccccc1,-0.52,1,-1.4410251,0.29387397
+4-ethylbenzoic  acid,CCc1ccc(C(=O)O)cc1,-2.52,1,-2.6240187,0.28602937
+n-(dimethylaminomethyl)benzamide,CN(C)CNC(=O)c1ccccc1,0.42,1,-0.6971997,0.2405819
+4-hydroxy-3-methoxycinnamic.acid;  ferulic.acid,COc1cc(/C=C/C(=O)O)ccc1O,-3.05,1,-2.6131835,0.234867
+methyl acetylsalicylate;  2-acetoxybenzoic acid methyl ester,COC(=O)c1ccccc1OC(C)=O,-1.84,1,-1.8498579,0.38200742
+oxprenolol,C=CCOc1ccccc1OCC(O)CNC(C)C,-0.32,1,-1.8885314,0.36432987
+"(n,n-dimethyl)carbamoylmethyl  salicylate; 2-(2-hydroxybenzoyloxy)-n,n-dimethylacetamide",CN(C)C(=O)COC(=O)c1ccccc1O,-1.71,1,-1.7516639,0.26641902
+"dimethachlor;  2-chloro-n-(2,6-dimethylphenyl)-n-(2-methoxyethyl)acetamide",COCCN(C(=O)CCl)c1c(C)cccc1C,-2.09,1,-2.3801932,0.33188385
+"2-benzoyloxy-n,n-diisopropylacetamide;  n,n-diisopropyl-2-benzoyloxyacetamide",CC(C)N(C(=O)COC(=O)c1ccccc1)C(C)C,-3.34,1,-3.1559436,0.25635448
+"2-benzoyloxy-n,n-di(2-hydroxyethyl)acetamide;  n,n-di(2-hydroxyethyl)-2-(benzoyloxy)acetamide",O=C(OCC(=O)N(CCO)CCO)c1ccccc1,0.43,1,-0.8669933,0.23665057
+2-benzoyloxy-n-[(tris-hydroxymethyl)methyl]acetamide,O=C(COC(=O)c1ccccc1)NC(CO)(CO)CO,-1.27,1,-0.88708514,0.46278143
+ethoxycarbonylmetyl  acetylsalicylate;  2-(2-acetoxybenzoyloxy)acetic acid ethyl ester,CCOC(=O)COC(=O)c1ccccc1OC(C)=O,-2.58,1,-2.468918,0.30014408
+metalaxyl;  apron   (racemate),COCC(=O)N(c1c(C)cccc1C)C(C)C(=O)OC,-1.6,1,-1.9357837,0.336367
+"n1,n1,n4-trimethyl-n4-propanoylsulfanilamide",CCC(=O)N(C)c1ccc(S(=O)(=O)N(C)C)cc1,-2.48,1,-2.29338,0.27535278
+"n1,n1,n4-trimethyl-n4-(butanoyl)sulfanilamide",CCCC(=O)N(C)c1ccc(S(=O)(=O)N(C)C)cc1,-2.16,1,-2.5473332,0.25150496
+phenyl  5-fluorouracil-1-carboxylate;  1-phenyloxycarbonyl-5-fluorouracil,O=C(Oc1ccccc1)n1cc(F)c(=O)[nH]c1=O,-2.44,1,-2.8123627,0.4414559
+phenyl  5-fluorouracil-3-carboxylate;  3-phenyloxycarbonyl-5-fluorouracil,O=C(Oc1ccccc1)n1c(=O)[nH]cc(F)c1=O,-3.22,1,-2.6189904,0.38386312
+n-2-(2-acetoxybenzoyloxy)acetylglycine ethyl ester,CCOC(=O)CNC(=O)COC(=O)c1ccccc1OC(C)=O,-1.87,1,-2.0953774,0.36446685
+dicapthon;  dicaptan,COP(=S)(OC)Oc1ccc([N+](=O)[O-])cc1Cl,-4.68,1,-4.204658,0.4782021
+3-(phenoxycarboxymethyl)-5-fluorouracil; 3-(phenoxycarbonyloxymethyl)-5-fluorouracil,O=C(OCn1c(=O)[nH]cc(F)c1=O)Oc1ccccc1,-2.45,1,-2.9372268,0.6487296
+n-methyl-n-(2-(2'-acetoxy)benzoyloxy)acetylglycine ethyl ester,CCOC(=O)CN(C)C(=O)COC(=O)c1ccccc1OC(C)=O,-2.55,1,-1.9857079,0.42992723
+1-(benzoyloxymethyl)allopurinol,O=C(OCn1ncc2c(=O)[nH]cnc21)c1ccccc1,-4.05,1,-3.5716324,0.40288192
+coumatetralyl,O=c1oc2ccccc2c(O)c1C1CCCc2ccccc21,-4.86,1,-4.949488,0.43744335
+"entacapone analog (2 c); (e)-2-cyano-n,n-diethyl-3-(3-tert-butylaminocarbonyloxy-4-hydroxy-5-nitrophenyl)propenamide",CCN(CC)C(=O)/C(C#N)=C\c1cc(OC(=O)NC(C)(C)C)c(O)c([N+](=O)[O-])c1,-3.53,1,-4.1478963,0.5971698
+"13h-dibenzo[a,i]carbazole",c1ccc2c(c1)ccc1c3ccc4ccccc4c3[nH]c21,-7.41,1,-7.460163,0.6120438
+acyclovir  ester  x;  omega-acyclovir (4-morpholin-4-ylmethyl)benzoate,Nc1nc2c(ncn2COCCOC(=O)c2ccc(CN3CCOCC3)cc2)c(=O)[nH]1,-2.75,1,-2.7809818,0.2759598
+dithianon,N#Cc1sc2c(=O)c3ccccc3c(=O)c=2sc1C#N,-6.33,1,-6.451261,0.71750015
+paclitaxel;  taxol a,CC(=O)OC1C(=O)C2(C)C(O)CC3OCC3(OC(C)=O)C2C(OC(=O)c2ccccc2)C2(O)CC(OC(=O)C(O)C(NC(=O)c3ccccc3)c3ccccc3)C(C)=C1C2(C)C,-6.33,1,-4.631675,0.80973065
+"hexamethylethane;  2,2,3,3-tetramethylbutane",CC(C)(C)C(C)(C)C,-4.87,1,-4.985036,0.4298892
+dl-isovaline;  dl-2-amino-2-methylbutanoic acid,CCC(C)(N)C(=O)O,0.38,1,0.15894914,0.17632584
+3-bromocrotonic  acid (trans);  3-bromo-(e)-2-butenoic acid,C/C(Br)=C/C(=O)O,-0.6,1,-0.5810112,0.14857084
+"2-bromo-2,2-diethylacetamide",CCC(Br)(CC)C(N)=O,-1.44,1,-1.2774304,0.20716932
+dimethylglyoxime,CC(=N/O)/C(C)=N/O,-2.16,1,-0.33540455,0.43497428
+3-iodocrotonic  acid (trans);  3-iodo-(e)-2-butenoic acid,C/C(I)=C/C(=O)O,-1.16,1,-0.8403586,0.109826855
+pentadecanoic acid,CCCCCCCCCCCCCCC(=O)O,-4.31,1,-5.3800592,0.27358234
+vinyl stearate;  octadecanoic acid vinyl ester,C=COC(=O)CCCCCCCCCCCCCCCCC,-6.15,1,-6.609109,0.5327486
+phenylglyoxal (monohydrate),O=CC(=O)c1ccccc1,-0.74,1,-1.506212,0.3305955
+dopamine;  3-hydroxytyramine,NCCc1ccc(O)c(O)c1,0.12,1,-0.6186602,0.22596975
+"2,5-dimethylbenzoic  acid",Cc1ccc(C)c(C(=O)O)c1,-2.92,1,-2.2365592,0.11198147
+4-amino-n-methyl-benzamide,CNC(=O)c1ccc(N)cc1,-1.24,1,-1.4622476,0.5080473
+3-isothiocyanatophenol,Oc1cccc(N=C=S)c1,-1.99,1,-2.2997773,0.3967259
+benzoylformic  acid;  phenylglyoxylic  acid,O=C(O)C(=O)c1ccccc1,-0.37,1,-1.3138915,0.25755253
+6-methylsalicylic acid; 2-hydroxy-6-methylbenzoic acid,Cc1cccc(O)c1C(=O)O,-2.04,1,-1.31583,0.27405497
+n-hydroxymethyl-4-methoxybenzamide,COc1ccc(C(=O)NCO)cc1,-1.22,1,-1.871536,0.5052054
+"(z)-3-chloro-(e)-3-phenylpropenoic acid (cis-cl, trans-c6h5)",O=C(O)/C=C(\Cl)c1ccccc1,-2.77,1,-2.2316043,0.2891924
+n-hydroxymethyl-3-methoxybenzamide,COc1cccc(C(=O)NCO)c1,-1.29,1,-1.4435459,0.4692388
+2-mercapto-3-phenylpropionic  acid;  2-mercapto-3-phenylpropanoic acid,O=C(O)C(S)Cc1ccccc1,-1.56,1,-1.9532274,0.35863963
+4-acetylphenyl acetate;  acetic acid 4-acetylphenyl ester;  4-acetoxyacetophenone,CC(=O)Oc1ccc(C(C)=O)cc1,-1.52,1,-2.229314,0.3114155
+4-acetoxybenzamide;  4-carbamoylphenyl  acetate,CC(=O)Oc1ccc(C(N)=O)cc1,-1.64,1,-2.036085,0.16023391
+"1,3-diisothiocyanatobenzene",S=C=Nc1cccc(N=C=S)c1,-4.7,1,-3.9171596,0.44684285
+4-hydroxyisophthalic  acid,O=C(O)c1ccc(O)c(C(=O)O)c1,-1.78,1,-2.0942314,0.16549799
+3-hydroxyphthalic acid,O=C(O)c1cccc(O)c1C(=O)O,-2.11,1,-1.6150999,0.23141788
+"2,5-dichlorophenoxyacetic acid",O=C(O)COc1cc(Cl)ccc1Cl,-2.62,1,-2.527053,0.24998277
+"2,6-dichlorophenoxyacetic  acid",O=C(O)COc1c(Cl)cccc1Cl,-2.15,1,-2.5015702,0.30095783
+4-toluenesulfonic acid hydrazide,Cc1ccc(S(=O)(=O)NN)cc1,-1.48,1,-1.8882515,0.21834196
+4-aminotoluene-2-sulfonic acid,Cc1ccc(N)cc1S(=O)(=O)O,-1.62,1,-1.4781892,0.34881273
+propyl  4-acetylaminobenzoate;  4-acetylaminobenzoic acid propyl ester,CCCOC(=O)c1ccc(NC(C)=O)cc1,-3.29,1,-2.939176,0.2788604
+l-dopa methyl ester,COC(=O)C(N)Cc1ccc(O)c(O)c1,0.48,1,-1.1812288,0.18369268
+pteridine-2-thione,S=c1ncc2nccnc2[nH]1,-2.68,1,-2.1464016,0.32358238
+4-[(ethoxycarbonyloxy)methoxy]acetanilide,CCOC(=O)OCOc1ccc(NC(C)=O)cc1,-2.43,1,-2.778966,0.3669236
+butyl  4-acetylaminobenzoate;  4-acetylaminobenzoic acid butyl ester,CCCCOC(=O)c1ccc(NC(C)=O)cc1,-3.46,1,-3.2656434,0.31270358
+"6,7-pteridinedione",O=c1[nH]c2cncnc2[nH]c1=O,-2.69,1,-2.5128157,0.36495468
+4-(propoxycarbonyloxy)acetanilide,CCCOC(=O)Oc1ccc(NC(C)=O)cc1,-2.57,1,-2.840957,0.1398335
+acetaminophen hexanoate,CCCCCC(=O)Oc1ccc(NC(C)=O)cc1,-4.14,1,-3.3692234,0.32719287
+"2,3,5-trichlorophenoxyacetic  acid",O=C(O)COc1cc(Cl)cc(Cl)c1Cl,-3.0,1,-3.1063323,0.16104302
+cycloxydim,CCC/C(=N\OCC)C1=C(O)CC(C2CCCSC2)CC1=O,-3.58,1,-4.1854477,0.71098393
+"2-benzoyloxy-n,n-(diethyl)propionamide;  2-benzoyloxy-n,n-(diethyl)propanoic acid amide",CCN(CC)C(=O)C(C)OC(=O)c1ccccc1,-2.28,1,-2.180713,0.29181662
+2-{[4-(2-chloroacetyl)phenyl]hydrazono}malononitrile,N#CC(C#N)=NNc1ccc(C(=O)CCl)cc1,-3.19,1,-4.1081176,0.1597274
+4-hexyloxycarbonyloxyacetanilide,CCCCCCOC(=O)Oc1ccc(NC(C)=O)cc1,-4.32,1,-4.01203,0.12859844
+thiophenobarbital;  5-ethyl-5-phenyl-2-thiobarbituric  acid,CCC1(c2ccccc2)C(=O)NC(=S)NC1=O,-3.58,1,-3.1867156,0.29317978
+l-dopa cyclohexyl ester,NC(Cc1ccc(O)c(O)c1)C(=O)OC1CCCCC1,-1.27,1,-2.1182752,0.2113938
+"1,2,3,6,7,8-hexahydropyrene",c1cc2c3c(ccc4c3c1CCC4)CCC2,-5.96,1,-5.6679544,0.49653593
+"n1,n1-diethylsulfanilamide",CCN(CC)S(=O)(=O)c1ccc(N)cc1,-2.63,1,-2.544972,0.476583
+epristeride; skf-105657,CC(C)(C)NC(=O)C1CCC2C3CC=C4C=C(C(=O)O)CCC4(C)C3CCC12C,-8.76,1,-5.0682607,0.5359759
+"2,4,6,7-pteridinetetraone",O=c1[nH]c(=O)c2[nH]c(=O)c(=O)[nH]c2[nH]1,-4.06,1,-3.7460003,0.58964795
+cyclacillin;  wy-4508;   6-(1-aminocyclohexanecarboxamido)penicillanic acid,CC1(C)SC2C(NC(=O)C3(N)CCCCC3)C(=O)N2C1C(=O)O,-1.04,1,-3.2555122,0.5487047
+isoxsuprine,CC(COc1ccccc1)NC(C)C(O)c1ccc(O)cc1,-1.53,1,-2.6020877,0.42358625
+"n,n-(dicyclohexyl)acetamido  benzoate;  analog 29",O=C(OCC(=O)N(C1CCCCC1)C1CCCCC1)c1ccccc1,-5.06,1,-4.5501833,0.3527424
+"1,5-diphenylthiocarbazone;  dithizone",S=C(N=Nc1ccccc1)NNc1ccccc1,-6.61,1,-4.7403154,0.33449996
+thebainone,COc1ccc2c(c1O)C13CCN(C)C(C2)C1C=CC(=O)C3,-1.87,1,-1.7680485,0.40577027
+antazoline,c1ccc(CN(CC2=NCCN2)c2ccccc2)cc1,-2.6,1,-3.082746,0.29579037
+"9-[2-(indol-3-yl)ethyl]-1-oxa-3-oxo-4,9-diazaspiro[5,5]undecane",O=C1COC2(CCN(CCc3c[nH]c4ccccc34)CC2)CN1,-2.99,1,-2.5872192,0.5165815
+tropicamide,CCN(Cc1ccncc1)C(=O)C(CO)c1ccccc1,-1.7,1,-1.9190857,0.4606374
+etodolac,CCc1cccc2c3c([nH]c12)C(CC)(CC(=O)O)OCC3,-3.31,1,-3.2598166,0.22557226
+"1-[3-(aziridin-1-yl)-4,6-dinitrobenzoyl]piperidine",O=C(c1cc(N2CC2)c([N+](=O)[O-])cc1[N+](=O)[O-])N1CCCCC1,-3.17,1,-3.8324153,0.5167742
+"1,3-dipropyl-8-cyclopentylxanthine",CCCn1c(=O)c2[nH]c(C3CCCC3)nc2n(CCC)c1=O,-4.96,1,-4.4968762,0.40802476
+iopanoic acid,CCC(Cc1c(I)cc(I)c(N)c1I)C(=O)O,-4.58,1,-3.9550445,0.45203272
+"entacapone analog (2a);  (e)-2-cyano-n,n-diethyl-3-[3-n-ethylcarbamoyloxy-4-hydroxy-5-nitrophenyl]propenamide",CCNC(=O)Oc1cc(/C=C(/C#N)C(=O)N(CC)CC)cc([N+](=O)[O-])c1O,-3.18,1,-3.556839,0.73851347
+"1-(2,6-difluorophenyl)-1h,3h-thiazolo[3,4-a]benzimidazole;  nsc 625487",Fc1cccc(F)c1C1SCc2nc3ccccc3n21,-3.76,1,-5.3060503,0.527955
+"3,4'-ace-1,2-benzanthracene",c1ccc2cc3c(cc4c5c(cccc53)CC4)cc2c1,-2.97,1,-7.578044,0.30699268
+"oxaprozin;  4,5-diphenyl-2-oxazolepropanoic acid",O=C(O)CCc1nc(-c2ccccc2)c(-c2ccccc2)o1,-2.24,1,-3.3821716,0.6160967
+rs-82917;  7-(4-methylthiobenzoyl)benzofuran-5-yl-acetic acid,CSc1ccc(C(=O)c2cc(CC(=O)O)cc3ccoc23)cc1,-5.51,1,-4.8145766,0.2906655
+tmppt; tetramethylpyrimidopteridinetetrone,Cn1c(=O)c2nc3c(=O)n(C)c(=O)n(C)c3nc2n(C)c1=O,-3.31,1,-2.8951156,0.40095627
+"2-sulfamoyl-5-benzylsulfonylamido-1,3,4-thiadiazole; 5-benzylsulfonylamino-1,3,4-thiadiazole-2-sulfonamide",NS(=O)(=O)c1nnc(NS(=O)(=O)Cc2ccccc2)s1,-2.7,1,-2.1934714,0.06126071
+methyl alpha-(4-nitrophenylsulfonyl)cinnamate; 2-methoxycarbonyl-2-(4-nitrophenylsulfonyl)styrene,COC(=O)/C(=C/c1ccccc1)S(=O)(=O)c1ccc([N+](=O)[O-])cc1,-4.57,1,-5.0744333,0.40151125
+prosulfalin,CCCN(CCC)c1c([N+](=O)[O-])cc(S(=O)(=O)N=S(C)C)cc1[N+](=O)[O-],-4.86,1,-4.9615183,0.29785338
+"2-Amino-2-(4-aminophenyl)-N-[(2R,5S,6S)-3,3-dimethyl-7-oxo-2-(2H-tetrazol-5-yl)-4-thia-1-azabicyclo[3.2.0]hept-6-yl]acetamide",CC1(C)SC2C(NC(=O)C(N)c3ccc(N)cc3)C(=O)N2C1c1nnn[nH]1,-1.57,1,-3.1414218,0.34495735
+"2-sulfamoyl-5-pentafluorobenzoylamido-1,3,4-thiadiazole",NS(=O)(=O)c1nnc(NC(=O)c2c(F)c(F)c(F)c(F)c2F)s1,-1.37,1,-2.4591255,0.23100498
+n1-(4-sulfamoylbenzyl)-n3-[(1-carboxy-2-hydroxy-2-phenyl)ethyl]thiourea; 2-(4-sulfamoylbenzyl)thioureido-3-hydroxy-3-phenylpropanoic acid,NS(=O)(=O)c1ccc(CNC(=S)NC(C(=O)O)C(O)c2ccccc2)cc1,-1.29,1,-1.9614159,0.3226996
+norethindrone  biphenyl-4-carboxylate,C#CC1(OC(=O)c2ccc(-c3ccccc3)cc2)CCC2C3CCC4=CC(=O)CCC4C3CCC21C,-8.11,1,-7.4602294,0.30433208
+indapamide;  1-(3-aminosulfonyl-4-chloro)benzoylamino-2-methylindoline,CC1Cc2ccccc2N1NC(=O)c1ccc(Cl)c(S(N)(=O)=O)c1,-3.79,1,-3.7114882,0.31375518
+aztreonam,CC1C(NC(=O)/C(=N\OC(C)(C)C(=O)O)c2csc(N)n2)C(=O)N1S(=O)(=O)O,-1.64,1,-2.387019,0.04401195
+naproxen-derivat 3 i,COc1ccc2cc(C(C)C(=O)OC(C)OC(=O)C(N)Cc3ccccc3)ccc2c1,-3.5,1,-4.557607,0.38599327
+2-chloro-4-[(4'-acetylpiperazin-1'-yl)carbonyl)ethenyl]phenyl  indol-5''-yl  sulfide,CC(=O)N1CCN(C(=O)/C=C/c2ccc(Sc3ccc4[nH]ccc4c3)c(Cl)c2)CC1,-2.74,1,-4.3097305,0.8959392
+cefamandole,Cn1nnnc1SCC1=C(C(=O)O)N2C(=O)C(NC(=O)C(O)c3ccccc3)C2SC1,-0.14,1,-2.4777884,0.51981413
+benzyl-kni-727,CC(C)(C)NC(=O)C1N(C(=O)C(O)C(Cc2ccccc2)NC(=O)Cc2ccccc2)CSC1(C)C,-3.72,1,-3.966619,0.23298031
+2-sulfanilamido-4-(diphenyl-4-yl)thiazole,Nc1ccc(S(=O)(=O)Nc2nc(-c3ccc(-c4ccccc4)cc3)cs2)cc1,-5.61,1,-5.036989,0.18029225
+chlorfluazuron;  atabron,O=C(NC(=O)c1c(F)cccc1F)Nc1cc(Cl)c(Oc2ncc(C(F)(F)F)cc2Cl)c(Cl)c1,-8.65,1,-6.738539,0.4737776
+bromadiolone,O=c1oc2ccccc2c(O)c1C(CC(O)c1ccc(-c2ccc(Br)cc2)cc1)c1ccccc1,-4.45,1,-6.4118795,0.64570755
+iodipamide;  adipiodone,O=C(CCCCC(=O)Nc1c(I)cc(I)c(C(=O)O)c1I)Nc1c(I)cc(I)c(C(=O)O)c1I,-3.39,1,-3.680516,0.3419275
+"l-365,209, analog 2;  (cyclic hexapeptide)",CCC(C)C1NC(=O)C(Cc2ccccc2)NC(=O)C2CCCN2C(=O)C(Cc2ccccc2)N(C)C(=O)C2CCCCN2C(=O)C2CCCCN2C1=O,-5.57,1,-3.8657107,0.40402165
+"l-365,209  (analog 6 );  (cyclic hexapeptide)",CCC(C)C1NC(=O)C(Cc2ccccc2)NC(=O)C2CCCN2C(=O)C(Cc2ccccc2)N(C)C(=O)C(CCCN)NC(=O)C2CCC=NN2C1=O,-2.7,1,-2.9110277,0.6215989
+"l -365, 209,   analog 9 ;  (cyclic  hexapeptide)",CCC(C)C1NC(=O)C(Cc2c[nH]c3ccccc23)NC(=O)C2CCCN2C(=O)C(Cc2ccccc2)N(C)C(=O)C2CNCCN2C(=O)C2CCCCN2C1=O,-2.75,1,-3.740963,0.56216574
+"l-365,209 -analog 12,  (cyclic hexapeptide)",CCC(C)C1NC(=O)C(Cc2c[nH]c3ccccc23)NC(=O)C2CCCN2C(=O)C(Cc2c[nH]cn2)NC(=O)C2CCCCN2C(=O)C2CCC=NN2C1=O,-2.6,1,-4.145768,0.19101326
+bromoethene,C=CBr,-1.275,1,-1.176386,0.13904233
+ethyl vinyl ether,C=COCC,-0.858,1,-0.73745495,0.2599895
+dichlorvos,COP(=O)(OC)OC=C(Cl)Cl,-1.344,1,-0.8907496,0.39868087
+chlormequat chloride,C[N+](C)(C)CCCl.[Cl-],0.799,2,0.15563202,0.54217774
+benzotrifluoride,FC(F)(F)c1ccccc1,-2.511,1,-2.7384465,0.7479214
+c.i. disperse yellow 42,O=[N+]([O-])c1cc(S(=O)(=O)Nc2ccccc2)ccc1Nc1ccccc1,-6.269,1,-5.7482467,0.38819662
+"propanal, 2,3-dihydroxy-, ()-",O=CC(O)CO,-0.489,1,1.0310258,0.09579191
+biotin,O=C(O)CCCCC1SCC2NC(=O)NC21,-3.0460000000000003,1,-1.896568,0.25865418
+"butanedioic acid, mercapto-",O=C(O)CC(S)C(=O)O,0.522,1,-0.39132538,0.3997977
+fluoroethene,C=CF,-0.276,1,-0.5507172,0.5319798
+"propane, 1-bromo-2-methyl-",CC(C)CBr,-2.432,1,-2.874415,0.42936006
+2-nitropropane,CC(C)[N+](=O)[O-],-0.615,1,-0.34406585,0.55885166
+"benzene, 2-chloro-1,3,5-trinitro-",O=[N+]([O-])c1cc([N+](=O)[O-])c(Cl)c([N+](=O)[O-])c1,-2.6689999999999996,1,-3.1434362,0.15901497
+"1,2,4,5-benzenetetracarboxylic acid",O=C(O)c1cc(C(=O)O)c(C(=O)O)cc1C(=O)O,-1.2590000000000001,1,-1.7078342,0.6058302
+"1,2-dibromo-3-chloropropane",ClCC(Br)CBr,-2.374,1,-2.6849437,0.24633531
+"1,2,3-propanetricarboxylic acid",O=C(O)CC(CC(=O)O)C(=O)O,0.275,1,0.09231572,0.22423273
+"benzene, 1,1'- oxybis(methylene) bis-",c1ccc(COCc2ccccc2)cc1,-3.695,1,-3.8416886,0.27338237
+"thiourea, 2-propenyl-",C=CCNC(N)=S,-0.294,1,-0.3553678,0.3824278
+divinyl ether,C=COC=C,-1.261,1,-0.92677176,0.3467253
+"1,2-ethanediamine, n-(2-aminoethyl)-n'- 2-",NCCNCCNCCNCCN,0.723,1,0.31205803,0.49149308
+sulfonal,CCS(=O)(=O)C(C)(C)S(=O)(=O)CC,-1.9269999999999998,1,-1.7752635,0.21929589
+"1,3-propanediol, 2-(hydroxymethyl)-2-nitro-",O=[N+]([O-])C(CO)(CO)CO,0.821,1,0.38957062,0.3395633
+narceine,COc1ccc(C(=O)Cc2c(CCN(C)C)cc3c(c2OC)OCO3)c(C(=O)O)c1OC,-2.535,1,-2.456383,0.6232864
+"1,2-difluorobenzene",Fc1ccccc1F,-2.0,1,-1.7015003,0.42669675
+proscillaridin,CC1OC(O[C@@H]2C=C3CC[C@@H]4[C@H](CC[C@]5(C)[C@@H](c6ccc(=O)oc6)CC[C@]45O)[C@@]3(C)CC2)C(O)C(O)C1O,-3.955,1,-4.773986,1.0853399
+methanedisulfonic acid,O=S(=O)(O)CS(=O)(=O)O,0.754,1,0.27288222,0.4558876
+"propane, 1-chloro-2-methyl-",CC(C)CCl,-2.0,1,-2.3851314,0.16481051
+isobutyl urethane,CCOC(=O)NCC(C)C,-0.768,1,-1.1560402,0.2979613
+"glycine, n-acetyl-",CC(=O)NCC(=O)O,-0.649,1,-0.060112525,0.3974655
+"1,2,3-benzenetricarboxylic acid",O=C(O)c1cccc(C(=O)O)c1C(=O)O,-0.8370000000000001,1,-1.5755814,0.17729603
+"benzene, 1-bromo-4-iodo-",Brc1ccc(I)cc1,-4.452,1,-4.4311323,0.22702253
+"2,3-dimethyl-2-butanol",CC(C)C(C)(C)O,-0.41100000000000003,1,-0.26329082,0.20048541
+"2,3,3-trimethyl-2-butanol",CC(C)(C)C(C)(C)O,-0.723,1,-1.0362017,0.44562924
+"propanedioic acid, 2,2-dimethyl-",CC(C)(C(=O)O)C(=O)O,-0.16699999999999998,1,0.4132173,0.50822216
+"butanedioic acid, 2,2-dimethyl-",CC(C)(CC(=O)O)C(=O)O,-0.32,1,-0.119043306,0.29751712
+3-methyl-3-hexanol,CCCC(C)(O)CC,-1.001,1,-0.62466514,0.22870173
+"2,4,6-trinitroanisole",COc1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-],-3.085,1,-3.1564803,0.37188995
+"ethanamine, n-ethyl-n-methyl-",CC[NH+](C)CC,0.713,1,0.5838287,0.26010102
+5-nonanol,CCCCC(O)CCCC,-2.49,1,-2.1155028,0.2816689
+"pentane, 2-chloro-",CCCC(C)Cl,-2.63,1,-2.4585176,0.29723814
+2-nonanol,CCCCCCCC(C)O,-2.7439999999999998,1,-2.9098384,0.19043271
+4-nonanol,CCCCCC(O)CCC,-2.591,1,-2.4475312,0.2835271
+"dl-2,3-dimethylsuccinic acid",C[C@H](C(=O)[O-])[C@@H](C)C(=O)[O-],-0.688,1,-0.27842492,0.15962805
+butachlor,CCCCOCN(C(=O)CCl)c1c(CC)cccc1CC,-4.1930000000000005,1,-4.103394,0.091331705
+3-chlorophthalic acid,O=C(O)c1cccc(Cl)c1C(=O)O,-0.976,1,-1.7249935,0.14901067
+"2,2-dimethylbutane",CCC(C)(C)C,-3.55,1,-3.9729562,0.42057893
+"1,2,4-trimethylbenzene",Cc1ccc(C)c(C)c1,-3.31,1,-3.1553082,0.24718152
+dichloromethane,ClCCl,-0.63,1,-1.1111212,0.30237868
+chlorodibromomethane,ClC(Br)Br,-1.9,1,-1.8813248,0.12991068
+"2,3-dichloro-2-methylbutane",CC(Cl)C(C)(C)Cl,-2.69,1,-2.7872436,0.19904472
+pentachlorobutadiene,ClC(Cl)=CC(Cl)=C(Cl)Cl,-4.23,1,-3.9185405,0.26607972
+2-ethyl-1-butanol,CCC(CC)CO,-1.17,1,-1.067009,0.3684405
+propanal,CCC=O,0.58,1,0.26104492,0.13575111
+1-hexen-3-one,C=CC(=O)CCC,-0.83,1,-0.7902185,0.051020097
+phenylacetic_acid,O=C(O)Cc1ccccc1,-0.89,1,-1.1554289,0.110386945
+propyl_acetate,CCCOC(C)=O,-0.72,1,-0.3403902,0.19291885
+methyl_acrylate,C=CC(=O)OC,-0.22,1,-0.13374119,0.15874553
+methyl_methacrylate,C=C(C)C(=O)OC,-0.8,1,-0.48257208,0.22470763
+diethyl_phthalate,CCOC(=O)c1ccccc1C(=O)OCC,-2.35,1,-2.652712,0.36168277
+heptylamine,CCCCCCCN,-1.85,1,-0.4971622,0.53853977
+quanidinoacetic_acid,N=C(N)NCC(=O)O,-1.51,1,-0.22747979,0.23046914
+3-chloropropionitrile,N#CCCCl,-0.29,1,-0.2055242,0.27236506
+3-pentenenitrile,CC=CCC#N,-0.96,1,-0.6108211,0.5297431
+4-aminoacetanilide,CC(=O)Nc1ccc(N)cc1,-0.98,1,-1.42987,0.38175732
+4-bromoacetanilide,CC(=O)Nc1ccc(Br)cc1,-3.08,1,-2.587231,0.3149726
+4-fluoroacetanilide,CC(=O)Nc1ccc(F)cc1,-1.78,1,-1.8596157,0.40452963
+hexyl-4-aminobenzoate,CCCCCCOC(=O)c1ccc(N)cc1,-3.95,1,-3.9700344,0.16593842
+stadacaine,CCCCOc1ccc(C(=O)OCCN(CC)CC)cc1,-3.84,1,-2.8721688,0.75744665
+tripelenamine,CN(C)CCN(Cc1ccccc1)c1ccccn1,-2.64,1,-2.3433778,0.3640493
+Parabanic_Acid,O=C1NC(=O)C(=O)N1,-0.4,1,-1.1144975,0.34587565
+"4,5,7-Trichloro-2,1,3-benzothiadiazole",Clc1cc(Cl)c2nsnc2c1Cl,-4.98,1,-4.536078,0.049259786
+Allicin,C=CCSS(=O)CC=C,-0.83,1,-2.0059304,0.2509651
+n-Amyl_Carbamate,CCCCCOC(N)=O,-1.47,1,-1.3176322,0.25627252
+tert-Amyl_Carbamate,CC(C)(C)COC(N)=O,-0.8,1,-1.3269124,0.38619524
+m-Aminoacetophenone,CC(=O)c1cccc(N)c1,-1.28,1,-1.5361528,0.35105821
+"5,5-Dimethyl-2,4-hexadione",CC(=O)CC(=O)C(C)(C)C,-1.63,1,-0.75134194,0.20108663
+Sulfapyrazine,Nc1ccc(S(=O)(=O)Nc2cnccn2)cc1,-3.7,1,-2.5899358,0.13380073
+Methyl_Laurate,CCCCCCCCCCCC(=O)OC,-4.69,1,-5.6743917,0.4057571
+"2-Phenyl-3,1-benzoxazin-4-one",O=c1nc(-c2ccccc2)oc2ccccc12,-4.61,1,-4.2572985,0.38689396
+Mepazine,CN1CCCC(CN2c3ccccc3Sc3ccccc32)C1,-4.74,1,-4.277213,0.35385546
+Pericyazine,N#Cc1ccc2c(c1)N(CCCN1CCC(O)CC1)c1ccccc1S2,-3.98,1,-4.72882,0.45039403
+tetrachloromethane,ClC(Cl)(Cl)Cl,-2.31,1,-2.4112995,0.13992736
+pentachlorobenzene,Clc1cc(Cl)c(Cl)c(Cl)c1Cl,-5.65,1,-5.8075166,0.24393481
+"2,3-dimethylbutanol",CC(C)C(C)CO,-0.39,1,-1.1711255,0.30976892
+anisole,COc1ccccc1,-1.85,1,-1.671212,0.2509261
+2-butoxyethanol,CCCCOCCO,-0.42,1,0.06535282,0.35990977
+salicylic_acid,O=C(O)c1ccccc1O,-1.82,1,-1.4515307,0.123023905
+n-octylamine,CCCCCCCCN,-2.75,1,-0.8309763,0.5618291
+tetrachloroguaiacol,COc1c(O)c(Cl)c(Cl)c(Cl)c1Cl,-4.02,1,-4.229301,0.5559604
+"6-Methyl-2,4-heptadione",CC(=O)CC(=O)CC(C)C,-1.6,1,-0.8483653,0.39425263
+8-Phenyl-7H-purine,C1=NC=NC2N=C(c3ccccc3)N=C12,-3.07,1,-2.6962473,0.33012104
+"2-(2,4,6-trichlorophenoxy)acetic acid",O=C(O)COc1c(Cl)cc(Cl)cc1Cl,-3.23,1,-3.1471202,0.30260494
+"6-methyl-3-oxa-13-azatetracyclo[7.7.1.0^{2,7}.0^{13,17}]heptadeca-1(17),2(7),5,8-tetraen-4-one",Cc1cc(=O)oc2c3c4c(cc12)CCCN4CCC3,-3.89,1,-3.8027465,0.47705942
+"N,N-dibromobenzenesulfonamide",O=S(=O)(c1ccccc1)N(Br)Br,-3.28,1,-3.056456,0.37536278
+"1,3,5-Trimethoxybenzene",COc1cc(OC)cc(OC)c1,-2.68,1,-2.0087514,0.323029
+phenothiazin-3-one,O=c1ccc2nc3ccccc3sc-2c1,-3.72,1,-3.4397042,0.41171998
+"5-amino-2-phenyl-4~{H}-1,2,4-triazol-3-one",Nc1nc(=O)n(-c2ccccc2)[nH]1,-2.47,1,-2.4924035,0.25273383
+N-diethylsulfinamoyl-N-ethylethanamine,CCN(CC)S(=O)N(CC)CC,-1.28,1,-1.1288506,0.350173
+2-(bis(2-cyanoethyl)amino)propanoic acid,CC(C(=O)O)N(CCC#N)CCC#N,-0.17,1,-0.18880062,0.40674514
+hydroxy-[5-[hydroxy(oxo)azaniumyl]oxypentoxy]-oxoazanium,O=[N+](O)OCCCCCO[N+](=O)O,-2.19,1,-2.6003065,0.1655285
+"N,N-Bis(2-cyanoethyl)leucine",CC(C)CC(C(=O)O)N(CCC#N)CCC#N,-1.14,1,-0.83087826,0.17049488
+"(2E)-2-(2,3,4,5-Tetrahydroxyhexylidene)hydrazinecarboxamide",CC(O)C(O)C(O)C(O)C=NNC(N)=O,-0.7,1,-0.9715726,0.25160772
+2-amino-3-[4-(2-amino-3-hydroxy-3-oxopropyl)sulfanylbutylsulfanyl]propanoic acid,NC(CSCCCCSCC(N)C(=O)O)C(=O)O,-3.62,1,-2.6999652,0.6311545
+2-[(1-hydroxy-1-oxopropan-2-yl)sulfanylmethylsulfanyl]propanoic acid,CC(SCSC(C)C(=O)O)C(=O)O,-1.82,1,-1.1892169,0.44178665
+2-[(2-amino-3-methylbutanoyl)amino]-3-methylbutanoic acid,CC(C)C(N)C(=O)NC(C(=O)O)C(C)C,-0.4,1,-0.9829159,0.17694215
+2-amino-3-(2-amino-3-hydroxy-3-oxopropyl)sulfanylpropanoic acid,NC(CSCC(N)C(=O)O)C(=O)O,-2.56,1,-1.7135843,0.70718
+"2,5-Di-S-allyl-3,4-dideoxy-2,5-dithiohexaric acid",C=CCSC(CCC(SCC=C)C(=O)O)C(=O)O,-2.2,1,-2.3160279,0.3643358
+decyl 2-hydroxypropanoate,CCCCCCCCCCOC(=O)C(C)O,-3.06,1,-3.857217,0.49375126
+N-pentanoylpentanehydrazide,CCCCC(=O)NNC(=O)CCCC,-2.16,1,-1.7565473,0.49525198
+ethyl 2-[[(~{E})-4-oxopent-2-en-2-yl]amino]acetate,CCOC(=O)CNC(C)=CC(C)=O,-0.59,1,-0.6222107,0.24411823
+"5,5-dimethyl-3-(phenylmethyl)imidazolidine-2,4-dione",CC1(C)NC(=O)N(Cc2ccccc2)C1=O,-1.8,1,-2.430942,0.29345572
+octyl 2-acetyloxypropanoate,CCCCCCCCOC(=O)C(C)OC(C)=O,-3.39,1,-4.39622,0.16600448
+[2-(carbamoyloxymethyl)-2-methylpentyl] carbamate,CCCC(C)(COC(N)=O)COC(N)=O,-1.74,1,-1.9827658,0.16792369
+"4-nitro-2,6,7-trioxa-1$l^{5}-phosphabicyclo[2.2.2]octane 1-oxide",O=[N+]([O-])C12COP(=O)(OC1)OC2,-0.81,1,-0.4551104,0.42843685
+2-hydroxyethyl N-[6-(2-hydroxyethoxycarbonylamino)hexyl]carbamate,O=C(NCCCCCCNC(=O)OCCO)OCCO,-0.92,1,-0.8837131,0.3525317
+1-[bis(butylsulfonyl)methylsulfonyl]butane,CCCCS(=O)(=O)C(S(=O)(=O)CCCC)S(=O)(=O)CCCC,-2.97,1,-2.7055082,0.5154379
+"3,4,5,6-tetrachlorobenzene-1,2-diol",Oc1c(O)c(Cl)c(Cl)c(Cl)c1Cl,-3.55,1,-2.7063422,0.5914464
+hydroxy-[8-[hydroxy(oxo)azaniumyl]oxyoctoxy]-oxoazanium,O=[N+](O)OCCCCCCCCO[N+](=O)O,-4.14,1,-3.7988389,0.36133367
+"4-Bromo-5-(4-bromophenyl)dihydro-2,3-furandione",O=C1OC(c2ccc(Br)cc2)C(Br)C1=O,-3.05,1,-3.8988914,0.42781138
+hydroxy-[6-[hydroxy(oxo)azaniumyl]oxyhexoxy]-oxoazanium,O=[N+](O)OCCCCCCO[N+](=O)O,-2.77,1,-2.9888704,0.19961783
+4-Amino-N-(3H-pyrrol-2-yl)benzenesulfonamide,Nc1ccc(S(=O)(=O)N=C2CC=CN2)cc1,-1.69,1,-2.7378273,0.37005085
+2-methyl-6-nitro-1H-quinazolin-4-one,Cc1nc(=O)c2cc([N+](=O)[O-])ccc2[nH]1,-2.22,1,-3.0575285,0.20320834
+"3-(2-methoxyphenoxy)propane-1,2-diol",COc1ccccc1OCC(O)CO,-0.73,1,-0.91189086,0.46583423
+N-Hydroxy-4-nitrobenzamide,O=C(NO)c1ccc([N+](=O)[O-])cc1,-1.94,1,-2.269957,0.49845102
+N-hydroxy-N-methyl-4-nitrobenzamide,CN(O)C(=O)c1ccc([N+](=O)[O-])cc1,-2.87,1,-1.91799,0.46601218
+"2-(1,5-dimethylpyrazol-3-yl)oxy-4,6-dimethylpyrimidine",Cc1cc(C)nc(Oc2cc(C)n(C)n2)n1,-1.52,1,-1.2860979,0.7121944
+2-(benzoylamino)-2-methylpropanoic acid,CC(C)(NC(=O)c1ccccc1)C(=O)O,-0.76,1,-1.7794796,0.15490897
+(4-aminophenyl)sulfonylurea,NC(=O)NS(=O)(=O)c1ccc(N)cc1,-1.97,1,-2.2237387,0.28740424
+ethyl 2-(benzoylamino)-2-methylpropanoate,CCOC(=O)C(C)(C)NC(=O)c1ccccc1,-1.19,1,-2.5962462,0.40374604
+"1,1-dimethyl-3-(4-propan-2-ylphenyl)urea",CC(C)c1ccc(NC(=O)N(C)C)cc1,-3.5,1,-3.010949,0.14241558
+"N-hydroxy-2,2-dipropyloctanamide",CCCCCCC(CCC)(CCC)C(=O)NO,-2.82,1,-4.385867,0.21535529
+"2-(3-hydroxy-2,5-dioxo-1-phenylpyrrolidin-3-yl)acetic acid",O=C(O)CC1(O)CC(=O)N(c2ccccc2)C1=O,-0.68,1,-1.6025261,0.2617842
+2-Ethyl-N-hydroxy-2-(4-methylbenzyl)butanamide,CCC(CC)(Cc1ccc(C)cc1)C(=O)NO,-3.35,1,-3.1640046,0.23947707
+2-(methyl-(phenylmethylsulfanylcarbothioyl)amino)acetic acid,CN(CC(=O)O)C(=S)SCc1ccccc1,-3.23,1,-2.6977947,0.25633547
+"diheptyl benzene-1,2-dicarboxylate",CCCCCCCOC(=O)c1ccccc1C(=O)OCCCCCCC,-8.56,1,-6.40671,0.24336766
+2-(2-chlorophenoxy)-3-oxobutanoic acid,CC(=O)C(Oc1ccccc1Cl)C(=O)O,-2.1,1,-2.0151947,0.4963478
+2-[(2-aminoacetyl)amino]-3-(4-hydroxyphenyl)propanoic acid,NCC(=O)NC(Cc1ccc(O)cc1)C(=O)O,-0.73,1,-1.189965,0.17772408
+4-(2-hydroxyphenyl)iminopentan-2-one,CC(=O)CC(C)=Nc1ccccc1O,-3.55,1,-1.5789385,0.29405716
+2-[(2-amino-2-phenylacetyl)amino]acetic acid,NC(C(=O)NCC(=O)O)c1ccccc1,-1.41,1,-0.80273485,0.18893199
+"4-aminonaphthalene-1,2-dione",NC1=CC(=O)C(=O)c2ccccc21,-3.84,1,-3.0991585,0.13600144
+3-(propan-2-ylideneamino)-1-(9H-xanthen-9-yl)urea,CC(C)=NNC(=O)NC1c2ccccc2Oc2ccccc21,-4.17,1,-3.9975624,0.36254942
+4-(hydroxy-phenylphosphoryl)benzoic acid,O=C(O)c1ccc(P(=O)(O)c2ccccc2)cc1,-4.07,1,-2.842894,0.24196757
+2-diethylaminopropyl 4-aminobenzoate,CCN(CC)C(C)COC(=O)c1ccc(N)cc1,-2.38,1,-1.8475087,0.2673025
+2-[bis(2-cyanoethyl)amino]-3-(4-hydroxyphenyl)propanoic acid,N#CCCN(CCC#N)C(Cc1ccc(O)cc1)C(=O)O,-1.68,1,-1.7206188,0.40110153
+2-phenylsulfonylpropanoic acid,CC(C(=O)O)S(=O)(=O)c1ccccc1,-0.89,1,-1.431676,0.20456542
+2-(carboxymethylsulfanyl)-2-phenylacetic acid,O=C(O)CSC(C(=O)O)c1ccccc1,-1.23,1,-1.4376347,0.19327731
+2-methyl-4-oxo-4-(phenylamino)butanoic acid,CC(CC(=O)Nc1ccccc1)C(=O)O,0.39,1,-2.0544832,0.23921698
+2-(carboxymethylamino)-3-(4-hydroxyphenyl)propanoic acid,O=C(O)CNC(Cc1ccc(O)cc1)C(=O)O,-2.59,1,-1.4327062,0.17932934
+"2,2'-(1,2-Ethanediyldisulfanediyl)bis(phenylacetic acid)",O=C(O)C(SCCSC(C(=O)O)c1ccccc1)c1ccccc1,-3.41,1,-3.3079548,0.56283426
+"1-(1,5-dimethyl-3-oxo-2-phenylpyrazol-4-yl)-3-phenylurea",Cc1c(NC(=O)Nc2ccccc2)c(=O)n(-c2ccccc2)n1C,-2.3,1,-3.7389455,0.7332432
+1-(4-hydroxy-3-methylphenyl)-3-methylbutan-1-one,Cc1cc(C(=O)CC(C)C)ccc1O,-1.98,1,-2.7857418,0.3070436
+propyl 3-chloro-4-hydroxybenzoate,CCCOC(=O)c1ccc(O)c(Cl)c1,-3.38,1,-3.0424976,0.15801795
+2-(4-chloro-2-methylphenoxy)ethanethioic S-acid,Cc1cc(Cl)ccc1OCC(O)=S,-3.16,1,-2.9085228,0.41715196
+"2-(2,4-dichlorophenoxy)ethanethioic S-acid",OC(=S)COc1ccc(Cl)cc1Cl,-2.69,1,-3.0619044,0.41979784
+hexyl 3-chloro-4-hydroxybenzoate,CCCCCCOC(=O)c1ccc(O)c(Cl)c1,-4.09,1,-4.335027,0.15582718
+Hexyl 3-bromo-4-hydroxybenzoate,CCCCCCOC(=O)c1ccc(O)c(Br)c1,-4.22,1,-4.318038,0.22633003
+"3-(2,3-dimethoxyphenoxy)propane-1,2-diol",COc1cccc(OCC(O)CO)c1OC,-3.0,1,-0.97949344,0.61816937
+"3,4,5-Trichloro-2,6-dimethoxyphenol",COc1c(O)c(OC)c(Cl)c(Cl)c1Cl,-3.41,1,-3.985141,0.56826466
+4-hydroxy-5-methoxyphthalic acid,COc1cc(C(=O)O)c(C(=O)O)cc1O,-1.21,1,-2.1786819,0.3117611
+Octyl 3-bromo-4-hydroxybenzoate,CCCCCCCCOC(=O)c1ccc(O)c(Br)c1,-4.52,1,-4.87962,0.32342452
+octyl 4-hydroxy-3-iodobenzoate,CCCCCCCCOC(=O)c1ccc(O)c(I)c1,-4.67,1,-5.1290064,0.25891852
+Butyl 4-acetamidobenzoate,CCN(CC)C(C)C(C)OC(=O)c1ccc(N)cc1,-3.42,1,-2.3635206,0.4693654
+2-Hydroxy-3-phenoxy-N-phenylpropanamide,O=C(Nc1ccccc1)C(O)COc1ccccc1,-2.41,1,-3.1858482,0.2930041
+"4-amino-~{N}-[1,3-dihydroxy-2-(hydroxymethyl)propan-2-yl]benzenesulfonamide",Nc1ccc(S(=O)(=O)NC(CO)(CO)CO)cc1,-1.4,1,-1.1650727,0.37556082
+2-[(2-benzamido-2-methylpropanoyl)amino]acetic acid,CC(C)(NC(=O)c1ccccc1)C(=O)NCC(=O)O,-0.56,1,-1.960049,0.20437059
+"3,5-Dichloro-2,6-dimethoxyphenol",COc1c(Cl)cc(Cl)c(OC)c1O,-2.96,1,-2.9095416,0.7328241
+decylsulfanylmethanimidamide,CCCCCCCCCCSC(=N)N,-2.71,1,-1.9986702,0.7086105
+di(phenyl)-piperidin-4-ylmethanol,OC(c1ccccc1)(c1ccccc1)C1CCNCC1,-1.39,1,-2.7142365,0.28585044
+"N,N'-dicyclohexylethane-1,2-diamine",C1CCC(NCCNC2CCCCC2)CC1,-0.98,1,-2.083272,0.59223217
+1-(4-chloronaphthalen-1-yl)-2-piperidin-1-ylethanol,OC(CN1CCCCC1)c1ccc(Cl)c2ccccc12,-1.55,1,-3.3454506,0.15688772
+"N,N'-Bis(2-methylphenyl)-2-oxomalonamide",Cc1ccccc1NC(=O)C(=O)C(=O)Nc1ccccc1C,-2.2,1,-4.5303946,0.2782623
+di(phenyl)-piperidin-2-ylmethanol,OC(c1ccccc1)(c1ccccc1)C1CCCCN1,-1.9,1,-2.6531096,0.3153453
+1-phenylsulfanylethanesulfonic acid,CC(Sc1ccccc1)S(=O)(=O)O,-0.49,1,-1.2252846,0.30264583
+1-[4-[2-(diaminomethylidene)hydrazinyl]naphthalen-1-yl]iminoguanidine,N=C(N)NN=C1C=CC(=NNC(=N)N)c2ccccc21,-3.29,1,-3.4269745,0.51246935
+4-hydroxy-2-methylbenzenesulfonic acid,Cc1cc(O)ccc1S(=O)(=O)O,-0.29,1,-0.9454535,0.20978223
+N-Dichloracetyl-DL-serin-methylester,COC(=O)C(CO)NC(=O)C(Cl)Cl,-0.06,1,-0.56651485,0.25632346
+"1-[[4-(1,3-benzothiazol-2-yl)phenyl]methyl-ethoxyphosphoryl]pyrrolidin-2-one",CCOP(=O)(Cc1ccc(-c2nc3ccccc3s2)cc1)N1CCCC1=O,-3.73,1,-4.2895966,0.55243576
+"O2-butyl O1-(2-ethylhexyl) benzene-1,2-dicarboxylate",CCCCOC(=O)c1ccccc1C(=O)OCC(CC)CCCC,-7.22,1,-6.1245203,0.42631465
+4-oxo-4-[(4-sulfamoylphenyl)amino]butanoic acid,NS(=O)(=O)c1ccc(NC(=O)CCC(=O)O)cc1,-2.03,1,-1.7891194,0.21138299
+"Octane-1,2-diyldinitrate",CCCCCCC(CO[N+](=O)O)O[N+](=O)O,-4.33,1,-3.7882469,0.26078093
+"2-(1,1-dioxothiazinan-2-yl)acetic acid",O=C(O)CN1CCCCS1(=O)=O,-0.59,1,-0.7920699,0.36338556
+"N-(4-aminophenyl)-1,3-dihydrobenzo[de]isoquinoline-2-carboximidamide",NC(=Nc1ccc(N)cc1)N1Cc2cccc3cccc(c23)C1,-1.83,1,-2.516492,0.3414147
+4-[4-[(phenylmethylamino)methyl]benzoyl]thiophene-2-sulfonamide,NS(=O)(=O)c1cc(C(=O)c2ccc(CNCc3ccccc3)cc2)cs1,-3.37,1,-2.338659,0.29885373
+5-hexoxy-2-[(~{Z})-~{N}-hydroxy-~{C}-methylcarbonimidoyl]phenol,CCCCCCOc1ccc(C(C)=NO)c(O)c1,-4.15,1,-3.439881,0.28568223
+5-decoxy-2-[(~{Z})-~{N}-hydroxy-~{C}-methylcarbonimidoyl]phenol,CCCCCCCCCCOc1ccc(C(C)=NO)c(O)c1,-4.89,1,-4.3064117,0.22381201
+5-decoxy-2-[(~{E})-~{C}-ethyl-~{N}-hydroxycarbonimidoyl]phenol,CCCCCCCCCCOc1ccc(C(CC)=NO)c(O)c1,-4.06,1,-4.5169077,0.31941643
+N-hydroxy-2-(pyridin-2-ylmethylideneamino)benzamide,O=C(NO)c1ccccc1N=Cc1ccccn1,-3.21,1,-3.3532608,0.6527279
+(4-acetamidophenyl) dihydrogen phosphate,CC(=O)Nc1ccc(OP(=O)(O)O)cc1,0.13,1,-1.7949293,0.5059464
+N-Cyclohexyl-N-hydroxycyclopentanecarboxamide,O=C(C1CCCC1)N(O)C1CCCCC1,-3.16,1,-2.718987,0.40840298
+4-(heptyl-methylamino)diazenylbenzoic acid,CCCCCCCN(C)N=Nc1ccc(C(=O)O)cc1,-3.39,1,-3.0784705,0.35784355
+4-[4-(morpholin-4-ylmethyl)benzoyl]thiophene-2-sulfonamide,NS(=O)(=O)c1cc(C(=O)c2ccc(CN3CCOCC3)cc2)cs1,-1.52,1,-2.2273831,0.365669
+"5-[(pyridin-2-ylmethylamino)methyl]thieno[3,2-d]furan-2-sulfonamide",NS(=O)(=O)c1cc2cc(CNCc3ccccn3)sc2o1,-1.33,1,-1.8927476,0.42461532
+2-amino-2-(4-hydroxyphenyl)acetic acid,NC(C(=O)O)c1ccc(O)cc1,-0.53,1,-1.6221573,0.25268584
+4-chloro-N-(4-chlorophenyl)sulfonylbenzenesulfonamide,O=S(=O)(NS(=O)(=O)c1ccc(Cl)cc1)c1ccc(Cl)cc1,-2.48,1,-4.0219436,0.3464361
+"2,5-dihydroxy-2-methyl-5-propan-2-ylhexanedioic acid",CC(C)C(O)(CCC(C)(O)C(=O)O)C(=O)O,-1.69,1,-0.5734841,0.4729451
+4-(Carboxysulfanyl)-3-phenylbutanoic acid,O=C(O)CC(CSC(=O)O)c1ccccc1,-1.24,1,-1.9310057,0.2567297
+N-(phenylmethyl)-7H-purin-6-amine,c1ccc(CNc2ncnc3[nH]cnc23)cc1,-3.6,1,-2.850701,0.42085186
+"8-(4-hydroxybutyl)-4H-thieno[3,2-c][1]benzoxepin-10-one",O=C1c2cc(CCCCO)ccc2OCc2ccsc21,-3.92,1,-3.6694062,0.5844827
+"2-[(2,2-dichloroacetyl)amino]-3-hydroxypropanoic acid",O=C(NC(CO)C(=O)O)C(Cl)Cl,-0.03,1,-0.20538792,0.28671458
+(2-oxocyclohexyl) 2-(6-methoxynaphthalen-2-yl)propanoate,COc1ccc2cc(C(C)C(=O)OC3CCCCC3=O)ccc2c1,-5.59,1,-5.0393004,0.25818446
+"(6-hydroxy-2,3,3a,5,6,6a-hexahydrofuro[2,3-d]furan-3-yl) 2-(6-methoxynaphthalen-2-yl)propanoate",COc1ccc2cc(C(C)C(=O)OC3COC4C(O)COC34)ccc2c1,-3.98,1,-3.92265,0.23131116
+N-[4-chloro-2-(trifluoromethyl)phenyl]-1-imidazol-1-yl-2-propoxyethanimine,CCCOCC(=Nc1ccc(Cl)cc1C(F)(F)F)n1ccnc1,-4.44,1,-4.445369,0.4058568
+3-(2-dimethylamino-2-iminoethyl)sulfanyl-6-(1-hydroxyethyl)-4-methyl-7-oxo-1-azabicyclo[3.2.0]hept-2-ene-2-carboxylic acid,CC(O)C1C(=O)N2C(C(=O)O)=C(SCC(=N)N(C)C)C(C)C12,-0.28,1,-1.8017172,0.4526884
+hydroxy-[1-[hydroxy(oxo)azaniumyl]oxyhexan-2-yloxy]-oxoazanium,CCCCC(CO[N+](=O)O)O[N+](=O)O,-3.1,1,-2.9447134,0.27105844
+1-ethyl-1-(4-methoxyphenyl)urea,CCN(C(N)=O)c1ccc(OC)cc1,-1.27,1,-1.660197,0.4340858
+hydroxy-[6-[hydroxy(oxo)azaniumyl]oxyhexan-2-yloxy]-oxoazanium,CC(CCCCO[N+](=O)O)O[N+](=O)O,-2.84,1,-3.0349388,0.102679685
+4-chloro-2-(furan-2-ylmethylamino)-5-sulfamoylbenzoic acid,NS(=O)(=O)c1cc(C(=O)O)c(NCc2ccco2)cc1Cl,-3.83,1,-2.9704814,0.46352416
+"2-(hydroxymethyl)-6-(2-naphthalen-1-ylethoxy)oxane-3,4,5-triol",OCC1OC(OCCc2cccc3ccccc23)C(O)C(O)C1O,-1.11,1,-2.295596,0.5255989
+"2-[(2,2-dimethyl-1,3-dioxolan-4-yl)methoxycarbonyl]benzoic acid",CC1(C)OCC(COC(=O)c2ccccc2C(=O)O)O1,-1.23,1,-2.463681,0.22747265
+4-(4-methylpiperazin-1-yl)butyl 2-(6-methoxynaphthalen-2-yl)propanoate,COc1ccc2cc(C(C)C(=O)OCCCCN3CCN(C)CC3)ccc2c1,-1.29,1,-2.5967586,0.4556855
+"Eburnamenine-14-carboxylic acid, ethyl ester, (3alpha,16alpha)-",CCOC(=O)C1=CC2(CC)CCCN3CCc4c(n1c1ccccc41)C32,-4.84,1,-4.3055325,0.61446303
+"4-[[4-(5-phenyl-1,3-oxazol-2-yl)phenyl]methyl]morpholine",c1ccc(-c2cnc(-c3ccc(CN4CCOCC4)cc3)o2)cc1,-4.35,1,-3.4902465,0.619273
+"(3,6-dihydroxy-1-methyl-2,3-dihydroindol-5-yl)iminourea",CN1CC(O)C2=CC(=NNC(N)=O)C(=O)C=C21,-2.72,1,-2.3050256,0.41284034
+"(1,5,8a-trimethyl-2,8-dioxo-3a,4,5,5a,9,9a-hexahydro-1H-azuleno[6,5-b]furan-9-yl) acetate",CC(=O)OC1C2C(CC(C)C3C=CC(=O)C31C)OC(=O)C2C,-2.19,1,-3.0790591,0.24598652
+2-[(4-fluorophenyl)sulfonylamino]-~{N}-(2-hydroxyoxolan-3-yl)-3-methylbutanamide,CC(C)C(NS(=O)(=O)c1ccc(F)cc1)C(=O)NC1CCOC1O,-2.38,1,-2.748619,0.23884296
+N-(2-hydroxyoxolan-3-yl)-4-methyl-2-(phenylcarbamothioylamino)pentanamide,CC(C)CC(NC(=S)Nc1ccccc1)C(=O)NC1CCOC1O,-2.37,1,-3.2504869,0.57841146
+"7-Chloro-2',4'-dihydroxy-4,6-dimethoxy-6'-methyl-3H-spiro[1-benzofuran-2,1'-cyclohexan]-3-one",COc1cc(OC)c2c(c1Cl)OC1(C2=O)C(C)CC(O)CC1O,-2.34,1,-3.368981,0.32764718
+"4-(3,14-dihydroxy-10,13-dimethyl-1,2,3,4,5,6,7,8,9,11,12,15,16,17-tetradecahydrocyclopenta[a]phenanthren-17-yl)-5H-furan-2-one",CC12CCC(O)CC1CCC1C2CCC2(C)C(C3=CC(=O)OC3)CCC12O,-4.57,1,-4.7304053,0.43329656
+"1-(1-phenylpyrazolo[4,5-b]quinoxalin-3-yl)propane-1,2,3-triol",OCC(O)C(O)c1nn(-c2ccccc2)c2nc3ccccc3nc12,-3.13,1,-3.249194,0.49678552
+"1,2,4,5-Tetrabromobenzene",Brc1cc(Br)c(Br)cc1Br,-6.98,1,-5.72379,0.31353125
+"1,2-Dichlorotetrafluoroethane",FC(F)(Cl)C(F)(F)Cl,-2.74,1,-3.2242217,0.16987361
+1-Propanol,CCCO,0.62,1,0.5469688,0.22016363
+"2,3,4-Trichlorophenol",Oc1ccc(Cl)c(Cl)c1Cl,-2.67,1,-2.572741,0.2729545
+"2,3,5,6-Tetrachlorophenol",Oc1c(Cl)c(Cl)cc(Cl)c1Cl,-3.37,1,-3.2280197,0.37488723
+2-Ethylbutanal,CCC(C=O)CC,-1.52,1,-1.0111496,0.25822178
+2-Methylheptane,CCCCCC(C)C,-5.08,1,-4.838643,0.30468142
+"3,4-Dimethylphenol",Cc1ccc(O)cc1C,-1.38,1,-1.4131178,0.29283622
+Acetonitrile,CC#N,0.26,1,0.40432796,0.14477883
+Amigdalin,N#CC(OC1OC(COC2OC(CO)C(O)C(O)C2O)C(O)C(O)C1O)c1ccccc1,-0.77,1,-1.7866809,0.69580656
+Chlorimuron-ethyl (ph 7),CCOC(=O)c1ccccc1S(=O)(=O)NN(C=O)c1nc(Cl)cc(OC)n1,-4.5760000000000005,1,-3.9111667,0.26288146
+Cyclopentyl-5-spirobarbituric acid,O=C1NC(=O)C2(CCCC2)C(=O)N1,-2.349,1,-2.1425698,0.1974968
+Diethyldisulfide,CCSSCC,-2.42,1,-2.7455246,0.44204015
+Dihexyl phthalate,CCCCCCOC(=O)c1ccccc1C(=O)OCCCCCC,-6.144,1,-6.0367765,0.34661958
+Diisopropylsulfide,CC(C)SC(C)C,-2.24,1,-2.7480006,0.43543983
+fluconazole,OC(Cn1cncn1)(Cn1cncn1)c1ccc(F)cc1F,-1.8,1,-2.4227796,0.73234737
+gentisin,COC1=CC2OC3C=CC(O)=CC3C(=O)C2C(O)=C1,-2.943,1,-2.6807532,0.45182914
+Khellin,COc1c2occc2c(OC)c2c(=O)cc(C)oc12,-3.0210000000000004,1,-3.1286266,0.8272986
+Methyl acetate,COC(C)=O,0.46,1,0.63706744,0.29260683
+Methyl butyrate,CCCOC(=O)CC,-0.82,1,-0.9216137,0.39342192
+Methyl hexanoate,CCCCCC(=O)OC,-1.87,1,-1.9670193,0.16916753
+Nitroethane,CC[N+](=O)[O-],-0.22,1,-0.14301157,0.48773134
+phthalamide,O=C1NC(=O)C2C=CC=CC12,-2.932,1,-1.5802094,0.43171155
+Picene,c1ccc2c(c1)ccc1c2ccc2c3ccccc3ccc21,-7.87,1,-8.42421,0.4308556
+Risocaine,CCCOC(=O)c1ccc(N)cc1,-2.452,1,-2.6305883,0.07668852
+Ethylenedichloride  ,ClCCCl,-1.08,1,-1.2327502,0.22551003
+Hexachlorobenzene  ,Clc1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,-7.56,1,-6.9738464,0.2860484
+2-Nitropropane  ,CCC(C)[N+](=O)[O-],-0.62,1,-1.0075258,0.28904834
+Propane  ,CCC,-2.84,1,-1.8847344,0.57340217
+"2,4,6-Trichloroanisole  ",COc1c(Cl)cc(Cl)cc1Cl,-4.2,1,-3.9362254,0.47948018
+"1,3,5-Trichlorobenzene  ",Clc1cc(Cl)cc(Cl)c1,-4.6,1,-4.051701,0.24839872
+Carbophenothion,CCOP(=S)(OCC)SCSc1ccc(Cl)cc1,-6.05,1,-5.8390927,0.3315969
+2_amino_5_bromobenzoic_acid,Nc1ccc(Br)cc1C(=O)O,-3.07,1,-2.797028,0.292255
+deprenyl,C#CCN(C)[C@H](C)Cc1ccccc1,-2.51,1,-2.116613,0.31079853
